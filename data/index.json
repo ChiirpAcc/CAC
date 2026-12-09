@@ -1,5 +1,5 @@
 {
-  "pushed_at": "2026-12-08T05:14:32",
+  "pushed_at": "2026-12-09T14:53:21",
   "files": [
     {
       "tab": "Waterfall Summary",
@@ -19,22 +19,22 @@
     {
       "tab": "QB Expenses",
       "file": "qb_expenses.json",
-      "rows": 2348
+      "rows": 2373
     },
     {
       "tab": "QB Accounts",
       "file": "qb_accounts.json",
-      "rows": 117
+      "rows": 118
     },
     {
       "tab": "Customer Waterfall",
       "file": "customer_waterfall.json",
-      "rows": 54329
+      "rows": 54331
     },
     {
       "tab": "Cash Detail",
       "file": "cash_detail.json",
-      "rows": 48491
+      "rows": 48524
     },
     {
       "tab": "Subscription Lifetimes",
@@ -54,32 +54,32 @@
     {
       "tab": "Lead Counts",
       "file": "lead_counts.json",
-      "rows": 99
+      "rows": 100
     },
     {
       "tab": "Marketing Monthly",
       "file": "marketing_monthly.json",
-      "rows": 1079
+      "rows": 1085
     },
     {
       "tab": "Webinars",
       "file": "webinars.json",
-      "rows": 44
+      "rows": 45
     },
     {
       "tab": "Setters",
       "file": "setters.json",
-      "rows": 339
+      "rows": 340
     },
     {
       "tab": "Event Leads",
       "file": "event_leads.json",
-      "rows": 4940
+      "rows": 4953
     },
     {
       "tab": "Event Deals",
       "file": "event_deals.json",
-      "rows": 796
+      "rows": 797
     }
   ],
   "missing_required": [],
