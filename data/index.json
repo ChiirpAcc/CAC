@@ -1,5 +1,5 @@
 {
-  "pushed_at": "2026-12-10T05:08:52",
+  "pushed_at": "2026-12-11T11:14:16",
   "files": [
     {
       "tab": "Waterfall Summary",
@@ -29,12 +29,12 @@
     {
       "tab": "Customer Waterfall",
       "file": "customer_waterfall.json",
-      "rows": 54331
+      "rows": 54338
     },
     {
       "tab": "Cash Detail",
       "file": "cash_detail.json",
-      "rows": 48549
+      "rows": 48590
     },
     {
       "tab": "Subscription Lifetimes",
@@ -59,7 +59,7 @@
     {
       "tab": "Marketing Monthly",
       "file": "marketing_monthly.json",
-      "rows": 1086
+      "rows": 1090
     },
     {
       "tab": "Webinars",
@@ -79,7 +79,7 @@
     {
       "tab": "Event Deals",
       "file": "event_deals.json",
-      "rows": 797
+      "rows": 802
     }
   ],
   "missing_required": [],
