@@ -1,5 +1,5 @@
 {
-  "pushed_at": "2026-12-11T11:14:16",
+  "pushed_at": "2026-12-11T17:23:26",
   "files": [
     {
       "tab": "Waterfall Summary",
@@ -9,17 +9,17 @@
     {
       "tab": "CAC Monthly",
       "file": "cac_monthly.json",
-      "rows": 35
+      "rows": 36
     },
     {
       "tab": "Serve Monthly",
       "file": "serve_monthly.json",
-      "rows": 34
+      "rows": 35
     },
     {
       "tab": "QB Expenses",
       "file": "qb_expenses.json",
-      "rows": 2373
+      "rows": 2449
     },
     {
       "tab": "QB Accounts",
@@ -59,7 +59,7 @@
     {
       "tab": "Marketing Monthly",
       "file": "marketing_monthly.json",
-      "rows": 1090
+      "rows": 1091
     },
     {
       "tab": "Webinars",
@@ -79,7 +79,7 @@
     {
       "tab": "Event Deals",
       "file": "event_deals.json",
-      "rows": 802
+      "rows": 803
     }
   ],
   "missing_required": [],
