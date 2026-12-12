@@ -1,9 +1,562 @@
 {
- "checked": "2026-11-16",
+ "checked": "2026-12-11",
  "setter": "Ryan Peterson",
  "portal": "23947290",
  "note": "HubSpot contacts whose Setter is Ryan Peterson, every source, plus demos whose deal names him as Setter; each demo is the first new-business deal on the contact, which HubSpot opens once the demo is held. Company names and record ids only.",
  "sets": [
+  {
+   "contactId": 616100893410,
+   "company": "Aidan’s Home Services",
+   "source": "2026 - Build It To Sell It",
+   "setOn": "2026-12-09",
+   "setBasis": "contact created",
+   "created": "2026-12-09",
+   "retargeted": null,
+   "demoScheduled": "2026-12-18",
+   "demo": null,
+   "firstDealIsRenewal": false,
+   "meeting": {
+    "on": "2026-12-18",
+    "outcome": "upcoming",
+    "shown": "Scheduled"
+   }
+  },
+  {
+   "contactId": 616115378891,
+   "company": "blue ribbon yard care",
+   "source": "2026 - Build It To Sell It",
+   "setOn": "2026-12-09",
+   "setBasis": "contact created",
+   "created": "2026-12-09",
+   "retargeted": null,
+   "demoScheduled": "2026-12-11",
+   "demo": {
+    "dealId": 381173225189,
+    "on": "2026-12-11",
+    "ranBy": null,
+    "outcome": "open",
+    "closedOn": null,
+    "amount": null,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false,
+   "meeting": {
+    "on": "2026-12-11",
+    "outcome": "completed",
+    "shown": "Completed"
+   }
+  },
+  {
+   "contactId": 616039726783,
+   "company": "Monaco Roofing",
+   "source": "2026 - Build It To Sell It",
+   "setOn": "2026-12-09",
+   "setBasis": "contact created",
+   "created": "2026-12-09",
+   "retargeted": null,
+   "demoScheduled": "2026-12-16",
+   "demo": null,
+   "firstDealIsRenewal": false,
+   "meeting": {
+    "on": "2026-12-16",
+    "outcome": "upcoming",
+    "shown": "Scheduled"
+   }
+  },
+  {
+   "contactId": 616039172818,
+   "company": "Mtn. Valley Heating and Air Conditioning",
+   "source": "Lennox",
+   "setOn": "2026-12-09",
+   "setBasis": "contact created",
+   "created": "2026-12-09",
+   "retargeted": null,
+   "demoScheduled": "2026-12-09",
+   "demo": {
+    "dealId": 380279449302,
+    "on": "2026-12-09",
+    "ranBy": null,
+    "outcome": "open",
+    "closedOn": null,
+    "amount": null,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false,
+   "meeting": {
+    "on": "2026-12-09",
+    "outcome": "completed",
+    "shown": "Completed"
+   }
+  },
+  {
+   "contactId": 616114201303,
+   "company": "Nemecek indoor and outdoor",
+   "source": "2026 - Build It To Sell It",
+   "setOn": "2026-12-09",
+   "setBasis": "contact created",
+   "created": "2026-12-09",
+   "retargeted": null,
+   "demoScheduled": "2026-12-15",
+   "demo": null,
+   "firstDealIsRenewal": false,
+   "meeting": {
+    "on": "2026-12-15",
+    "outcome": "upcoming",
+    "shown": "Scheduled"
+   }
+  },
+  {
+   "contactId": 616082329292,
+   "company": "Sontag roofing",
+   "source": "2026 - Build It To Sell It",
+   "setOn": "2026-12-09",
+   "setBasis": "contact created",
+   "created": "2026-12-09",
+   "retargeted": null,
+   "demoScheduled": "2026-12-16",
+   "demo": null,
+   "firstDealIsRenewal": false,
+   "meeting": {
+    "on": "2026-12-16",
+    "outcome": "upcoming",
+    "shown": "Scheduled"
+   }
+  },
+  {
+   "contactId": 616077353659,
+   "company": "Titan Roofing",
+   "source": "2026 - Build It To Sell It",
+   "setOn": "2026-12-09",
+   "setBasis": "contact created",
+   "created": "2026-12-09",
+   "retargeted": null,
+   "demoScheduled": "2026-12-28",
+   "demo": null,
+   "firstDealIsRenewal": false,
+   "meeting": {
+    "on": "2026-12-28",
+    "outcome": "upcoming",
+    "shown": "Scheduled"
+   }
+  },
+  {
+   "contactId": 615695828678,
+   "company": "HerbertRoofing",
+   "source": "2026 - Build It To Sell It",
+   "setOn": "2026-12-08",
+   "setBasis": "contact created",
+   "created": "2026-12-08",
+   "retargeted": null,
+   "demoScheduled": "2026-12-17",
+   "demo": null,
+   "firstDealIsRenewal": false,
+   "meeting": {
+    "on": "2026-12-17",
+    "outcome": "upcoming",
+    "shown": "Scheduled"
+   }
+  },
+  {
+   "contactId": 615675594460,
+   "company": "JM PRO Roofing",
+   "source": "2026 - Build It To Sell It",
+   "setOn": "2026-12-08",
+   "setBasis": "contact created",
+   "created": "2026-12-08",
+   "retargeted": null,
+   "demoScheduled": "2026-12-14",
+   "demo": null,
+   "firstDealIsRenewal": false,
+   "meeting": {
+    "on": "2026-12-14",
+    "outcome": "upcoming",
+    "shown": "Scheduled"
+   }
+  },
+  {
+   "contactId": 615698562752,
+   "company": "Morales Home Improvements",
+   "source": "2026 - Build It To Sell It",
+   "setOn": "2026-12-08",
+   "setBasis": "contact created",
+   "created": "2026-12-08",
+   "retargeted": null,
+   "demoScheduled": "2026-12-16",
+   "demo": null,
+   "firstDealIsRenewal": false,
+   "meeting": {
+    "on": "2026-12-16",
+    "outcome": "upcoming",
+    "shown": "Scheduled"
+   }
+  },
+  {
+   "contactId": 615720892142,
+   "company": "Spotless services",
+   "source": "2026 - Build It To Sell It",
+   "setOn": "2026-12-08",
+   "setBasis": "contact created",
+   "created": "2026-12-08",
+   "retargeted": null,
+   "demoScheduled": "2026-12-14",
+   "demo": null,
+   "firstDealIsRenewal": false,
+   "meeting": {
+    "on": "2026-12-14",
+    "outcome": "upcoming",
+    "shown": "Scheduled"
+   }
+  },
+  {
+   "contactId": 615146510047,
+   "company": "Alpha Roofing & Siding Inc",
+   "source": "2026 - Build It To Sell It",
+   "setOn": "2026-12-07",
+   "setBasis": "contact created",
+   "created": "2026-12-07",
+   "retargeted": null,
+   "demoScheduled": "2026-12-17",
+   "demo": null,
+   "firstDealIsRenewal": false,
+   "meeting": {
+    "on": "2026-12-17",
+    "outcome": "upcoming",
+    "shown": "Scheduled"
+   }
+  },
+  {
+   "contactId": 615172689640,
+   "company": "Anytime Roofing",
+   "source": "2026 - Build It To Sell It",
+   "setOn": "2026-12-07",
+   "setBasis": "contact created",
+   "created": "2026-12-07",
+   "retargeted": null,
+   "demoScheduled": "2026-12-16",
+   "demo": null,
+   "firstDealIsRenewal": false,
+   "meeting": {
+    "on": "2026-12-16",
+    "outcome": "upcoming",
+    "shown": "Scheduled"
+   }
+  },
+  {
+   "contactId": 615163304689,
+   "company": "Full house roofing",
+   "source": "2026 - Build It To Sell It",
+   "setOn": "2026-12-07",
+   "setBasis": "contact created",
+   "created": "2026-12-07",
+   "retargeted": null,
+   "demoScheduled": "2026-12-16",
+   "demo": null,
+   "firstDealIsRenewal": false,
+   "meeting": {
+    "on": "2026-12-16",
+    "outcome": "upcoming",
+    "shown": "Scheduled"
+   }
+  },
+  {
+   "contactId": 615164975845,
+   "company": "JC Roofing",
+   "source": "2026 - Build It To Sell It",
+   "setOn": "2026-12-07",
+   "setBasis": "contact created",
+   "created": "2026-12-07",
+   "retargeted": null,
+   "demoScheduled": "2026-12-15",
+   "demo": null,
+   "firstDealIsRenewal": false,
+   "meeting": {
+    "on": "2026-12-15",
+    "outcome": "upcoming",
+    "shown": "Scheduled"
+   }
+  },
+  {
+   "contactId": 615174574787,
+   "company": "Progress",
+   "source": "2026 - Build It To Sell It",
+   "setOn": "2026-12-07",
+   "setBasis": "contact created",
+   "created": "2026-12-07",
+   "retargeted": null,
+   "demoScheduled": "2027-01-11",
+   "demo": null,
+   "firstDealIsRenewal": false,
+   "meeting": {
+    "on": "2027-01-11",
+    "outcome": "upcoming",
+    "shown": "Scheduled"
+   }
+  },
+  {
+   "contactId": 574403187429,
+   "company": "Accurate Leak and Line",
+   "source": "2026 - HSF Freedom",
+   "setOn": "2026-12-04",
+   "setBasis": "set",
+   "created": "2026-10-21",
+   "retargeted": null,
+   "demoScheduled": "2026-12-10",
+   "demo": {
+    "dealId": 380380110553,
+    "on": "2026-12-10",
+    "ranBy": null,
+    "outcome": "open",
+    "closedOn": null,
+    "amount": null,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false,
+   "meeting": {
+    "on": "2026-12-10",
+    "outcome": "completed",
+    "shown": "Completed"
+   }
+  },
+  {
+   "contactId": 612460112575,
+   "company": "AIR CARE AIR CONDITIONING S.A.",
+   "source": "FieldEdge",
+   "setOn": "2026-12-03",
+   "setBasis": "contact created",
+   "created": "2026-12-03",
+   "retargeted": null,
+   "demoScheduled": "2026-12-07",
+   "demo": null,
+   "firstDealIsRenewal": false,
+   "meeting": {
+    "on": "2026-12-07",
+    "outcome": "no-show",
+    "shown": "still Scheduled"
+   }
+  },
+  {
+   "contactId": 612393686722,
+   "company": "South Cooling",
+   "source": "FieldEdge",
+   "setOn": "2026-12-03",
+   "setBasis": "contact created",
+   "created": "2026-12-03",
+   "retargeted": null,
+   "demoScheduled": "2026-12-04",
+   "demo": {
+    "dealId": 378775310028,
+    "on": "2026-12-04",
+    "ranBy": null,
+    "outcome": "open",
+    "closedOn": null,
+    "amount": null,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false,
+   "meeting": {
+    "on": "2026-12-04",
+    "outcome": "completed",
+    "shown": "Completed"
+   }
+  },
+  {
+   "contactId": 610948388551,
+   "company": "Anderson heating & AC",
+   "source": "FieldEdge",
+   "setOn": "2026-12-01",
+   "setBasis": "contact created",
+   "created": "2026-12-01",
+   "retargeted": null,
+   "demoScheduled": "2026-12-07",
+   "demo": null,
+   "firstDealIsRenewal": false,
+   "meeting": {
+    "on": "2026-12-07",
+    "outcome": "no-show",
+    "shown": "still Scheduled"
+   }
+  },
+  {
+   "contactId": 611095772890,
+   "company": "West Coast Generators",
+   "source": "FieldEdge",
+   "setOn": "2026-12-01",
+   "setBasis": "contact created",
+   "created": "2026-12-01",
+   "retargeted": null,
+   "demoScheduled": "2026-12-07",
+   "demo": {
+    "dealId": 379772874487,
+    "on": "2026-12-07",
+    "ranBy": null,
+    "outcome": "open",
+    "closedOn": null,
+    "amount": null,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false,
+   "meeting": {
+    "on": "2026-12-07",
+    "outcome": "completed",
+    "shown": "Completed"
+   }
+  },
+  {
+   "contactId": 594920819447,
+   "company": "Air Temp Service Company",
+   "source": "FieldEdge",
+   "setOn": "2026-11-30",
+   "setBasis": "contact created",
+   "created": "2026-11-30",
+   "retargeted": null,
+   "demoScheduled": "2026-12-03",
+   "demo": {
+    "dealId": 378247725769,
+    "on": "2026-12-03",
+    "ranBy": "Blake Fenn",
+    "outcome": "won",
+    "closedOn": "2026-12-10",
+    "amount": 1000,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false,
+   "meeting": {
+    "on": "2026-12-03",
+    "outcome": "completed",
+    "shown": "Completed"
+   }
+  },
+  {
+   "contactId": 603782891228,
+   "company": "Uncle Dads",
+   "source": "FieldEdge",
+   "setOn": "2026-11-20",
+   "setBasis": "contact created",
+   "created": "2026-11-20",
+   "retargeted": null,
+   "demoScheduled": "2026-11-23",
+   "demo": {
+    "dealId": 375497550542,
+    "on": "2026-11-23",
+    "ranBy": null,
+    "outcome": "open",
+    "closedOn": null,
+    "amount": null,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false,
+   "meeting": {
+    "on": "2026-11-23",
+    "outcome": "completed",
+    "shown": "Completed"
+   }
+  },
+  {
+   "contactId": 460952804085,
+   "company": "Stewart Heating and Air, Inc.",
+   "source": "FieldEdge",
+   "setOn": "2026-11-18",
+   "setBasis": "retargeted",
+   "created": "2026-03-24",
+   "retargeted": {
+    "event": "FieldEdge",
+    "how": "first form fill ever: FieldEdge Partner Form, 18 Nov; held 19 Nov"
+   },
+   "demoScheduled": "2026-11-19",
+   "demo": {
+    "dealId": 373085484758,
+    "on": "2026-11-19",
+    "ranBy": null,
+    "outcome": "won",
+    "closedOn": "2026-12-02",
+    "amount": 500,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false,
+   "meeting": {
+    "on": "2026-11-19",
+    "outcome": "completed",
+    "shown": "Completed"
+   }
+  },
+  {
+   "contactId": 599390064341,
+   "company": "Davis Air Conditioning",
+   "source": "FieldEdge",
+   "setOn": "2026-11-17",
+   "setBasis": "contact created",
+   "created": "2026-11-17",
+   "retargeted": null,
+   "demoScheduled": "2026-11-18",
+   "demo": {
+    "dealId": 372046014163,
+    "on": "2026-11-18",
+    "ranBy": null,
+    "outcome": "open",
+    "closedOn": null,
+    "amount": null,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false,
+   "meeting": {
+    "on": "2026-11-18",
+    "outcome": "completed",
+    "shown": "Completed"
+   }
+  },
+  {
+   "contactId": 599712173800,
+   "company": "Foster Heating & Air Conditioning Inc",
+   "source": "FieldEdge",
+   "setOn": "2026-11-17",
+   "setBasis": "contact created",
+   "created": "2026-11-17",
+   "retargeted": null,
+   "demoScheduled": "2026-11-20",
+   "demo": {
+    "dealId": 374660828892,
+    "on": "2026-11-20",
+    "ranBy": "Ky Decker",
+    "outcome": "won",
+    "closedOn": "2026-11-24",
+    "amount": 1000,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false,
+   "meeting": {
+    "on": "2026-11-20",
+    "outcome": "completed",
+    "shown": "Completed"
+   }
+  },
+  {
+   "contactId": 71988999790,
+   "company": "Hancock Refrigeration Co, Inc.",
+   "source": "FieldEdge",
+   "setOn": "2026-11-17",
+   "setBasis": "retargeted",
+   "created": "2024-10-25",
+   "retargeted": {
+    "event": "FieldEdge",
+    "how": "first form fill ever: FieldEdge Partner Form, 17 Nov; held 20 Nov"
+   },
+   "demoScheduled": "2026-11-20",
+   "demo": {
+    "dealId": 374097450716,
+    "on": "2026-11-20",
+    "ranBy": null,
+    "outcome": "won",
+    "closedOn": "2026-12-01",
+    "amount": 750,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false,
+   "meeting": {
+    "on": "2026-11-20",
+    "outcome": "completed",
+    "shown": "Completed"
+   }
+  },
   {
    "contactId": 597101026041,
    "company": "Team Leesburg Air LLC.",
@@ -13,8 +566,71 @@
    "created": "2026-11-16",
    "retargeted": null,
    "demoScheduled": null,
-   "demo": null,
-   "firstDealIsRenewal": false
+   "demo": {
+    "dealId": 377677109950,
+    "on": "2026-12-01",
+    "ranBy": null,
+    "outcome": "won",
+    "closedOn": "2026-12-08",
+    "amount": 1250,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false,
+   "meeting": {
+    "on": "2026-12-01",
+    "outcome": "completed",
+    "shown": "Completed"
+   }
+  },
+  {
+   "contactId": 594667701983,
+   "company": "CK's Lockshop & Security Center",
+   "source": "FieldEdge",
+   "setOn": "2026-11-13",
+   "setBasis": "contact created",
+   "created": "2026-11-13",
+   "retargeted": null,
+   "demoScheduled": "2026-11-24",
+   "demo": {
+    "dealId": 376313413329,
+    "on": "2026-11-24",
+    "ranBy": null,
+    "outcome": "open",
+    "closedOn": null,
+    "amount": null,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false,
+   "meeting": {
+    "on": "2026-11-24",
+    "outcome": "completed",
+    "shown": "Completed"
+   }
+  },
+  {
+   "contactId": 594667702009,
+   "company": "Island Breeze HVAC",
+   "source": "FieldEdge",
+   "setOn": "2026-11-13",
+   "setBasis": "contact created",
+   "created": "2026-11-13",
+   "retargeted": null,
+   "demoScheduled": "2026-11-19",
+   "demo": {
+    "dealId": 373100069609,
+    "on": "2026-11-19",
+    "ranBy": null,
+    "outcome": "open",
+    "closedOn": null,
+    "amount": null,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false,
+   "meeting": {
+    "on": "2026-11-19",
+    "outcome": "completed",
+    "shown": "Completed"
+   }
   },
   {
    "contactId": 594539299568,
@@ -25,8 +641,22 @@
    "created": "2026-11-13",
    "retargeted": null,
    "demoScheduled": null,
-   "demo": null,
-   "firstDealIsRenewal": false
+   "demo": {
+    "dealId": 373053186788,
+    "on": "2026-11-19",
+    "ranBy": null,
+    "outcome": "open",
+    "closedOn": null,
+    "amount": null,
+    "laterWonDealId": null,
+    "note": "deal opened on another contact of the same company (two deals, 373053186788 and 373112825547)"
+   },
+   "firstDealIsRenewal": false,
+   "meeting": {
+    "on": "2026-11-19",
+    "outcome": "completed",
+    "shown": "Completed (on two other contacts of the company)"
+   }
   },
   {
    "contactId": 591617770195,
@@ -62,12 +692,21 @@
    "created": "2026-11-10",
    "retargeted": null,
    "demoScheduled": null,
-   "demo": null,
+   "demo": {
+    "dealId": 376577230573,
+    "on": "2026-11-17",
+    "ranBy": "Blake Fenn",
+    "outcome": "won",
+    "closedOn": "2026-11-25",
+    "amount": 1000,
+    "laterWonDealId": null,
+    "note": "won on a deal under another contact of the company (Blake Fenn, 25 Nov); the demo deal 371242530504 is still open"
+   },
    "firstDealIsRenewal": false,
    "meeting": {
     "on": "2026-11-17",
-    "outcome": "upcoming",
-    "shown": "Scheduled"
+    "outcome": "completed",
+    "shown": "Completed"
    }
   },
   {
@@ -81,6 +720,31 @@
    "demoScheduled": null,
    "demo": {
     "dealId": 367811509999,
+    "on": "2026-11-12",
+    "ranBy": null,
+    "outcome": "open",
+    "closedOn": null,
+    "amount": null,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false,
+   "meeting": {
+    "on": "2026-11-12",
+    "outcome": "completed",
+    "shown": "Completed"
+   }
+  },
+  {
+   "contactId": 589522646724,
+   "company": "Airstream Plumbing & Heating",
+   "source": "FieldEdge",
+   "setOn": "2026-11-09",
+   "setBasis": "contact created",
+   "created": "2026-11-09",
+   "retargeted": null,
+   "demoScheduled": null,
+   "demo": {
+    "dealId": 367509104366,
     "on": "2026-11-12",
     "ranBy": null,
     "outcome": "open",
@@ -121,31 +785,6 @@
    }
   },
   {
-   "contactId": 589522646724,
-   "company": "Airstream Plumbing & Heating",
-   "source": "FieldEdge",
-   "setOn": "2026-11-09",
-   "setBasis": "contact created",
-   "created": "2026-11-09",
-   "retargeted": null,
-   "demoScheduled": null,
-   "demo": {
-    "dealId": 367509104366,
-    "on": "2026-11-12",
-    "ranBy": null,
-    "outcome": "open",
-    "closedOn": null,
-    "amount": null,
-    "laterWonDealId": null
-   },
-   "firstDealIsRenewal": false,
-   "meeting": {
-    "on": "2026-11-12",
-    "outcome": "completed",
-    "shown": "Completed"
-   }
-  },
-  {
    "contactId": 587158294202,
    "company": "J.D. Indoor Comfort, Inc.",
    "source": "FieldEdge",
@@ -154,12 +793,48 @@
    "created": "2026-11-06",
    "retargeted": null,
    "demoScheduled": null,
-   "demo": null,
+   "demo": {
+    "dealId": 371167875799,
+    "on": "2026-11-17",
+    "ranBy": null,
+    "outcome": "open",
+    "closedOn": null,
+    "amount": null,
+    "laterWonDealId": null
+   },
    "firstDealIsRenewal": false,
    "meeting": {
     "on": "2026-11-17",
-    "outcome": "upcoming",
-    "shown": "Rescheduled to 17 Nov"
+    "outcome": "completed",
+    "shown": "Completed (rescheduled to 17 Nov)"
+   }
+  },
+  {
+   "contactId": 25427431602,
+   "company": "JEM Plumbing, Inc",
+   "source": "FieldEdge",
+   "setOn": "2026-11-04",
+   "setBasis": "retargeted",
+   "created": "2024-05-29",
+   "retargeted": {
+    "event": "FieldEdge",
+    "how": "first form fill ever: FieldEdge Partner Form, 4 Nov; held 10 Nov"
+   },
+   "demoScheduled": null,
+   "demo": {
+    "dealId": 365603122928,
+    "on": "2026-11-10",
+    "ranBy": "Colton Lingmann",
+    "outcome": "won",
+    "closedOn": "2026-11-30",
+    "amount": 1000,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false,
+   "meeting": {
+    "on": "2026-11-10",
+    "outcome": "completed",
+    "shown": "Completed"
    }
   },
   {
@@ -186,34 +861,6 @@
    "firstDealIsRenewal": false,
    "meeting": {
     "on": "2026-11-09",
-    "outcome": "completed",
-    "shown": "Completed"
-   }
-  },
-  {
-   "contactId": 25427431602,
-   "company": "JEM Plumbing, Inc",
-   "source": "FieldEdge",
-   "setOn": "2026-11-04",
-   "setBasis": "retargeted",
-   "created": "2024-05-29",
-   "retargeted": {
-    "event": "FieldEdge",
-    "how": "first form fill ever: FieldEdge Partner Form, 4 Nov; held 10 Nov"
-   },
-   "demoScheduled": null,
-   "demo": {
-    "dealId": 365603122928,
-    "on": "2026-11-10",
-    "ranBy": null,
-    "outcome": "open",
-    "closedOn": null,
-    "amount": null,
-    "laterWonDealId": null
-   },
-   "firstDealIsRenewal": false,
-   "meeting": {
-    "on": "2026-11-10",
     "outcome": "completed",
     "shown": "Completed"
    }
@@ -247,23 +894,6 @@
    }
   },
   {
-   "contactId": 583134104287,
-   "company": "Reece windows and doors",
-   "source": "2026 - Qualified Remodeler Top 500",
-   "setOn": "2026-11-02",
-   "setBasis": "contact created",
-   "created": "2026-11-02",
-   "retargeted": null,
-   "demoScheduled": "2026-11-30",
-   "demo": null,
-   "firstDealIsRenewal": false,
-   "meeting": {
-    "on": "2026-11-30",
-    "outcome": "upcoming",
-    "shown": "Scheduled"
-   }
-  },
-  {
    "contactId": 583051504377,
    "company": "Pella Window & Door of GA",
    "source": "2026 - Qualified Remodeler Top 500",
@@ -289,6 +919,31 @@
    }
   },
   {
+   "contactId": 583134104287,
+   "company": "Reece windows and doors",
+   "source": "2026 - Qualified Remodeler Top 500",
+   "setOn": "2026-11-02",
+   "setBasis": "contact created",
+   "created": "2026-11-02",
+   "retargeted": null,
+   "demoScheduled": "2026-11-30",
+   "demo": {
+    "dealId": 377168951028,
+    "on": "2026-11-30",
+    "ranBy": null,
+    "outcome": "open",
+    "closedOn": null,
+    "amount": null,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false,
+   "meeting": {
+    "on": "2026-11-30",
+    "outcome": "completed",
+    "shown": "Completed"
+   }
+  },
+  {
    "contactId": 581345054396,
    "company": "ET&M REFRIGERATION",
    "source": "FieldEdge",
@@ -300,10 +955,10 @@
    "demo": {
     "dealId": 361160858305,
     "on": "2026-11-02",
-    "ranBy": null,
-    "outcome": "open",
-    "closedOn": null,
-    "amount": null,
+    "ranBy": "Ky Decker",
+    "outcome": "won",
+    "closedOn": "2026-11-30",
+    "amount": 1500,
     "laterWonDealId": null
    },
    "firstDealIsRenewal": false,
@@ -311,6 +966,23 @@
     "on": "2026-11-02",
     "outcome": "completed",
     "shown": "Completed"
+   }
+  },
+  {
+   "contactId": 579769882322,
+   "company": "American home design",
+   "source": "2026 - Qualified Remodeler Top 500",
+   "setOn": "2026-10-28",
+   "setBasis": "contact created",
+   "created": "2026-10-28",
+   "retargeted": null,
+   "demoScheduled": "2026-11-13",
+   "demo": null,
+   "firstDealIsRenewal": false,
+   "meeting": {
+    "on": "2026-11-13",
+    "outcome": "cancelled",
+    "shown": "the 13 Nov meeting was removed from HubSpot; no deal"
    }
   },
   {
@@ -336,40 +1008,6 @@
     "on": "2026-11-04",
     "outcome": "completed",
     "shown": "Completed"
-   }
-  },
-  {
-   "contactId": 579823789784,
-   "company": "Windows Direct USA",
-   "source": "2026 - Qualified Remodeler Top 500",
-   "setOn": "2026-10-28",
-   "setBasis": "contact created",
-   "created": "2026-10-28",
-   "retargeted": null,
-   "demoScheduled": "2026-11-06",
-   "demo": null,
-   "firstDealIsRenewal": false,
-   "meeting": {
-    "on": "2026-11-06",
-    "outcome": "no-show",
-    "shown": "still Scheduled"
-   }
-  },
-  {
-   "contactId": 579769882322,
-   "company": "American home design",
-   "source": "2026 - Qualified Remodeler Top 500",
-   "setOn": "2026-10-28",
-   "setBasis": "contact created",
-   "created": "2026-10-28",
-   "retargeted": null,
-   "demoScheduled": "2026-11-13",
-   "demo": null,
-   "firstDealIsRenewal": false,
-   "meeting": {
-    "on": "2026-11-13",
-    "outcome": "cancelled",
-    "shown": "the 13 Nov meeting was removed from HubSpot; no deal"
    }
   },
   {
@@ -400,62 +1038,37 @@
    }
   },
   {
-   "contactId": 579411914436,
-   "company": "Southwest style Inc",
+   "contactId": 579823789784,
+   "company": "Windows Direct USA",
    "source": "2026 - Qualified Remodeler Top 500",
-   "setOn": "2026-10-27",
+   "setOn": "2026-10-28",
    "setBasis": "contact created",
-   "created": "2026-10-27",
+   "created": "2026-10-28",
    "retargeted": null,
-   "demoScheduled": "2026-11-17",
+   "demoScheduled": "2026-11-06",
    "demo": null,
    "firstDealIsRenewal": false,
    "meeting": {
-    "on": "2026-11-17",
-    "outcome": "upcoming",
-    "shown": "Scheduled"
+    "on": "2026-11-06",
+    "outcome": "no-show",
+    "shown": "still Scheduled"
    }
   },
   {
-   "contactId": 579406029561,
-   "company": "Renewal by Andersen",
+   "contactId": 578054594292,
+   "company": "Aqua grip",
    "source": "2026 - Qualified Remodeler Top 500",
    "setOn": "2026-10-27",
    "setBasis": "contact created",
    "created": "2026-10-27",
    "retargeted": null,
-   "demoScheduled": "2026-11-17",
+   "demoScheduled": "2026-11-03",
    "demo": null,
    "firstDealIsRenewal": false,
    "meeting": {
-    "on": "2026-11-17",
-    "outcome": "upcoming",
-    "shown": "Scheduled"
-   }
-  },
-  {
-   "contactId": 579398712006,
-   "company": "Solatube Home",
-   "source": "2026 - Qualified Remodeler Top 500",
-   "setOn": "2026-10-27",
-   "setBasis": "contact created",
-   "created": "2026-10-27",
-   "retargeted": null,
-   "demoScheduled": "2026-11-11",
-   "demo": {
-    "dealId": 366632650453,
-    "on": "2026-11-11",
-    "ranBy": null,
-    "outcome": "open",
-    "closedOn": null,
-    "amount": null,
-    "laterWonDealId": null
-   },
-   "firstDealIsRenewal": false,
-   "meeting": {
-    "on": "2026-11-11",
-    "outcome": "completed",
-    "shown": "Completed"
+    "on": "2026-11-03",
+    "outcome": "no-show",
+    "shown": "still Scheduled"
    }
   },
   {
@@ -534,18 +1147,60 @@
    }
   },
   {
-   "contactId": 578057990849,
-   "company": "Yankee Home",
+   "contactId": 579406029561,
+   "company": "Renewal by Andersen",
    "source": "2026 - Qualified Remodeler Top 500",
    "setOn": "2026-10-27",
    "setBasis": "contact created",
    "created": "2026-10-27",
    "retargeted": null,
-   "demoScheduled": "2026-11-10",
+   "demoScheduled": "2026-11-17",
    "demo": null,
    "firstDealIsRenewal": false,
    "meeting": {
-    "on": "2026-11-10",
+    "on": "2026-11-17",
+    "outcome": "cancelled",
+    "shown": "the 17 Nov meeting is no longer in HubSpot; no deal"
+   }
+  },
+  {
+   "contactId": 579398712006,
+   "company": "Solatube Home",
+   "source": "2026 - Qualified Remodeler Top 500",
+   "setOn": "2026-10-27",
+   "setBasis": "contact created",
+   "created": "2026-10-27",
+   "retargeted": null,
+   "demoScheduled": "2026-11-11",
+   "demo": {
+    "dealId": 366632650453,
+    "on": "2026-11-11",
+    "ranBy": null,
+    "outcome": "open",
+    "closedOn": null,
+    "amount": null,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false,
+   "meeting": {
+    "on": "2026-11-11",
+    "outcome": "completed",
+    "shown": "Completed"
+   }
+  },
+  {
+   "contactId": 579411914436,
+   "company": "Southwest style Inc",
+   "source": "2026 - Qualified Remodeler Top 500",
+   "setOn": "2026-10-27",
+   "setBasis": "contact created",
+   "created": "2026-10-27",
+   "retargeted": null,
+   "demoScheduled": "2026-11-17",
+   "demo": null,
+   "firstDealIsRenewal": false,
+   "meeting": {
+    "on": "2026-11-17",
     "outcome": "no-show",
     "shown": "still Scheduled"
    }
@@ -568,18 +1223,18 @@
    }
   },
   {
-   "contactId": 578054594292,
-   "company": "Aqua grip",
+   "contactId": 578057990849,
+   "company": "Yankee Home",
    "source": "2026 - Qualified Remodeler Top 500",
    "setOn": "2026-10-27",
    "setBasis": "contact created",
    "created": "2026-10-27",
    "retargeted": null,
-   "demoScheduled": "2026-11-03",
+   "demoScheduled": "2026-11-10",
    "demo": null,
    "firstDealIsRenewal": false,
    "meeting": {
-    "on": "2026-11-03",
+    "on": "2026-11-10",
     "outcome": "no-show",
     "shown": "still Scheduled"
    }
@@ -610,18 +1265,21 @@
    }
   },
   {
-   "contactId": 570570848970,
-   "company": "KMP PLUMBING HEATING AND AIR",
+   "contactId": 21630948954,
+   "company": "A perfect climate",
    "source": "2026 - CertainPath Partner Jam",
    "setOn": "2026-10-15",
-   "setBasis": "contact created",
-   "created": "2026-10-15",
-   "retargeted": null,
+   "setBasis": "retargeted",
+   "created": "2024-05-15",
+   "retargeted": {
+    "event": "2026 - CertainPath Partner Jam",
+    "how": "Partner Jam form naming him, and a booking on the Partner Jam scheduler a minute later"
+   },
    "demoScheduled": null,
    "demo": null,
    "firstDealIsRenewal": false,
    "meeting": {
-    "on": "2026-11-03",
+    "on": "2026-10-23",
     "outcome": "no-show",
     "shown": "still Scheduled"
    }
@@ -644,6 +1302,23 @@
     "on": "2026-11-05",
     "outcome": "no-show",
     "shown": "still Scheduled (29 Oct, then 5 Nov)"
+   }
+  },
+  {
+   "contactId": 570570848970,
+   "company": "KMP PLUMBING HEATING AND AIR",
+   "source": "2026 - CertainPath Partner Jam",
+   "setOn": "2026-10-15",
+   "setBasis": "contact created",
+   "created": "2026-10-15",
+   "retargeted": null,
+   "demoScheduled": null,
+   "demo": null,
+   "firstDealIsRenewal": false,
+   "meeting": {
+    "on": "2026-11-03",
+    "outcome": "no-show",
+    "shown": "still Scheduled"
    }
   },
   {
@@ -675,12 +1350,12 @@
    }
   },
   {
-   "contactId": 21630948954,
-   "company": "A perfect climate",
+   "contactId": 492068408053,
+   "company": "CW Cummings Plb Co",
    "source": "2026 - CertainPath Partner Jam",
-   "setOn": "2026-10-15",
+   "setOn": "2026-10-14",
    "setBasis": "retargeted",
-   "created": "2024-05-15",
+   "created": "2026-05-26",
    "retargeted": {
     "event": "2026 - CertainPath Partner Jam",
     "how": "Partner Jam form naming him, and a booking on the Partner Jam scheduler a minute later"
@@ -689,7 +1364,7 @@
    "demo": null,
    "firstDealIsRenewal": false,
    "meeting": {
-    "on": "2026-10-23",
+    "on": "2026-10-29",
     "outcome": "no-show",
     "shown": "still Scheduled"
    }
@@ -712,23 +1387,31 @@
    }
   },
   {
-   "contactId": 492068408053,
-   "company": "CW Cummings Plb Co",
-   "source": "2026 - CertainPath Partner Jam",
-   "setOn": "2026-10-14",
+   "contactId": 138832032273,
+   "company": "24/7 Services Inc",
+   "source": "2026 - Pantheon",
+   "setOn": "2026-10-07",
    "setBasis": "retargeted",
-   "created": "2026-05-26",
+   "created": "2025-07-17",
    "retargeted": {
-    "event": "2026 - CertainPath Partner Jam",
-    "how": "Partner Jam form naming him, and a booking on the Partner Jam scheduler a minute later"
+    "event": "2026 - Pantheon",
+    "how": "Pantheon form naming him, and a booking on the Pantheon scheduler a minute later"
    },
    "demoScheduled": null,
-   "demo": null,
+   "demo": {
+    "dealId": 356419716845,
+    "on": "2026-10-21",
+    "ranBy": null,
+    "outcome": "open",
+    "closedOn": null,
+    "amount": null,
+    "laterWonDealId": null
+   },
    "firstDealIsRenewal": false,
    "meeting": {
-    "on": "2026-10-29",
-    "outcome": "no-show",
-    "shown": "still Scheduled"
+    "on": "2026-10-21",
+    "outcome": "completed",
+    "shown": "Completed"
    }
   },
   {
@@ -774,113 +1457,6 @@
    }
   },
   {
-   "contactId": 138832032273,
-   "company": "24/7 Services Inc",
-   "source": "2026 - Pantheon",
-   "setOn": "2026-10-07",
-   "setBasis": "retargeted",
-   "created": "2025-07-17",
-   "retargeted": {
-    "event": "2026 - Pantheon",
-    "how": "Pantheon form naming him, and a booking on the Pantheon scheduler a minute later"
-   },
-   "demoScheduled": null,
-   "demo": {
-    "dealId": 356419716845,
-    "on": "2026-10-21",
-    "ranBy": null,
-    "outcome": "open",
-    "closedOn": null,
-    "amount": null,
-    "laterWonDealId": null
-   },
-   "firstDealIsRenewal": false,
-   "meeting": {
-    "on": "2026-10-21",
-    "outcome": "completed",
-    "shown": "Completed"
-   }
-  },
-  {
-   "contactId": 565263258325,
-   "company": "PJ Fitzpatrick",
-   "source": "2026 - Pantheon",
-   "setOn": "2026-10-06",
-   "setBasis": "contact created",
-   "created": "2026-10-06",
-   "retargeted": null,
-   "demoScheduled": null,
-   "demo": {
-    "dealId": 355163790023,
-    "on": "2026-10-16",
-    "ranBy": null,
-    "outcome": "open",
-    "closedOn": null,
-    "amount": null,
-    "laterWonDealId": null
-   },
-   "firstDealIsRenewal": false,
-   "meeting": {
-    "on": "2026-10-16",
-    "outcome": "completed",
-    "shown": "Completed"
-   }
-  },
-  {
-   "contactId": 565069841090,
-   "company": "Hornback Plumbing",
-   "source": "2026 - Pantheon",
-   "setOn": "2026-10-06",
-   "setBasis": "contact created",
-   "created": "2026-10-06",
-   "retargeted": null,
-   "demoScheduled": null,
-   "demo": null,
-   "firstDealIsRenewal": false,
-   "meeting": {
-    "on": "2026-10-22",
-    "outcome": "no-show",
-    "shown": "still Scheduled"
-   }
-  },
-  {
-   "contactId": 565089950428,
-   "company": "Rooftop Chimney Sweeps",
-   "source": "2026 - Pantheon",
-   "setOn": "2026-10-06",
-   "setBasis": "contact created",
-   "created": "2026-10-06",
-   "retargeted": null,
-   "demoScheduled": null,
-   "demo": null,
-   "firstDealIsRenewal": false,
-   "meeting": {
-    "on": "2026-12-15",
-    "outcome": "upcoming",
-    "shown": "Scheduled"
-   }
-  },
-  {
-   "contactId": 319723830996,
-   "company": "Hanna Plumbing",
-   "source": "2026 - Pantheon",
-   "setOn": "2026-10-06",
-   "setBasis": "retargeted",
-   "created": "2025-11-11",
-   "retargeted": {
-    "event": "2026 - Pantheon",
-    "how": "Pantheon form naming him, and a booking on the Pantheon scheduler a minute later"
-   },
-   "demoScheduled": null,
-   "demo": null,
-   "firstDealIsRenewal": false,
-   "meeting": {
-    "on": "2026-10-23",
-    "outcome": "no-show",
-    "shown": "still Scheduled"
-   }
-  },
-  {
    "contactId": 247426927298,
    "company": "Blessing Co",
    "source": "2026 - Pantheon",
@@ -921,6 +1497,177 @@
    }
   },
   {
+   "contactId": 319723830996,
+   "company": "Hanna Plumbing",
+   "source": "2026 - Pantheon",
+   "setOn": "2026-10-06",
+   "setBasis": "retargeted",
+   "created": "2025-11-11",
+   "retargeted": {
+    "event": "2026 - Pantheon",
+    "how": "Pantheon form naming him, and a booking on the Pantheon scheduler a minute later"
+   },
+   "demoScheduled": null,
+   "demo": null,
+   "firstDealIsRenewal": false,
+   "meeting": {
+    "on": "2026-10-23",
+    "outcome": "no-show",
+    "shown": "still Scheduled"
+   }
+  },
+  {
+   "contactId": 565069841090,
+   "company": "Hornback Plumbing",
+   "source": "2026 - Pantheon",
+   "setOn": "2026-10-06",
+   "setBasis": "contact created",
+   "created": "2026-10-06",
+   "retargeted": null,
+   "demoScheduled": null,
+   "demo": null,
+   "firstDealIsRenewal": false,
+   "meeting": {
+    "on": "2026-10-22",
+    "outcome": "no-show",
+    "shown": "still Scheduled"
+   }
+  },
+  {
+   "contactId": 565263258325,
+   "company": "PJ Fitzpatrick",
+   "source": "2026 - Pantheon",
+   "setOn": "2026-10-06",
+   "setBasis": "contact created",
+   "created": "2026-10-06",
+   "retargeted": null,
+   "demoScheduled": null,
+   "demo": {
+    "dealId": 355163790023,
+    "on": "2026-10-16",
+    "ranBy": null,
+    "outcome": "open",
+    "closedOn": null,
+    "amount": null,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false,
+   "meeting": {
+    "on": "2026-10-16",
+    "outcome": "completed",
+    "shown": "Completed"
+   }
+  },
+  {
+   "contactId": 565089950428,
+   "company": "Rooftop Chimney Sweeps",
+   "source": "2026 - Pantheon",
+   "setOn": "2026-10-06",
+   "setBasis": "contact created",
+   "created": "2026-10-06",
+   "retargeted": null,
+   "demoScheduled": null,
+   "demo": null,
+   "firstDealIsRenewal": false,
+   "meeting": {
+    "on": "2026-12-15",
+    "outcome": "upcoming",
+    "shown": "Scheduled"
+   }
+  },
+  {
+   "contactId": 564233421549,
+   "company": "All Aloha Plumbing",
+   "source": "2026 - Pantheon",
+   "setOn": "2026-10-05",
+   "setBasis": "contact created",
+   "created": "2026-10-05",
+   "retargeted": null,
+   "demoScheduled": null,
+   "demo": null,
+   "firstDealIsRenewal": false,
+   "meeting": {
+    "on": "2026-10-15",
+    "outcome": "no-show",
+    "shown": "No show"
+   }
+  },
+  {
+   "contactId": 21884055180,
+   "company": "Aqua Systems",
+   "source": "2026 - Pantheon",
+   "setOn": "2026-10-05",
+   "setBasis": "retargeted",
+   "created": "2024-05-16",
+   "retargeted": {
+    "event": "2026 - Pantheon",
+    "how": "Pantheon form naming him, and a booking on the Pantheon scheduler a minute later (the meeting record is no longer in HubSpot)"
+   },
+   "demoScheduled": null,
+   "demo": null,
+   "firstDealIsRenewal": false,
+   "meeting": {
+    "on": "2026-10-05",
+    "outcome": "cancelled",
+    "shown": "booking removed from HubSpot"
+   }
+  },
+  {
+   "contactId": 564279645885,
+   "company": "Brick Township Heating & Air Conditioning",
+   "source": "2026 - Pantheon",
+   "setOn": "2026-10-05",
+   "setBasis": "contact created",
+   "created": "2026-10-05",
+   "retargeted": null,
+   "demoScheduled": null,
+   "demo": {
+    "dealId": 354552665836,
+    "on": "2026-10-15",
+    "ranBy": null,
+    "outcome": "open",
+    "closedOn": null,
+    "amount": null,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false,
+   "meeting": {
+    "on": "2026-10-15",
+    "outcome": "completed",
+    "shown": "Completed"
+   }
+  },
+  {
+   "contactId": 349339525818,
+   "company": "Climate Tech",
+   "source": "2026 - Pantheon",
+   "setOn": "2026-10-05",
+   "setBasis": "retargeted",
+   "created": "2025-12-10",
+   "retargeted": {
+    "event": "2026 - Pantheon",
+    "how": "Pantheon Upsell form naming him, and a booking on the upsell scheduler a minute later"
+   },
+   "demoScheduled": null,
+   "demo": {
+    "dealId": null,
+    "meetingId": 404969658063,
+    "on": "2026-10-13",
+    "ranBy": "Blake Fenn",
+    "outcome": "held, upsell",
+    "closedOn": null,
+    "amount": null,
+    "laterWonDealId": null,
+    "note": "held (Fellow recap): an existing customer on the $849 legacy plan, shown the upgrade; no new-business deal"
+   },
+   "firstDealIsRenewal": false,
+   "meeting": {
+    "on": "2026-10-13",
+    "outcome": "completed",
+    "shown": "Completed (upsell demo)"
+   }
+  },
+  {
    "contactId": 564691058401,
    "company": "DJ Cross Inc",
    "source": "2026 - Pantheon",
@@ -955,31 +1702,6 @@
    }
   },
   {
-   "contactId": 564279645885,
-   "company": "Brick Township Heating & Air Conditioning",
-   "source": "2026 - Pantheon",
-   "setOn": "2026-10-05",
-   "setBasis": "contact created",
-   "created": "2026-10-05",
-   "retargeted": null,
-   "demoScheduled": null,
-   "demo": {
-    "dealId": 354552665836,
-    "on": "2026-10-15",
-    "ranBy": null,
-    "outcome": "open",
-    "closedOn": null,
-    "amount": null,
-    "laterWonDealId": null
-   },
-   "firstDealIsRenewal": false,
-   "meeting": {
-    "on": "2026-10-15",
-    "outcome": "completed",
-    "shown": "Completed"
-   }
-  },
-  {
    "contactId": 564233994966,
    "company": "Nemmer Electric",
    "source": "2026 - Pantheon",
@@ -1005,20 +1727,23 @@
    }
   },
   {
-   "contactId": 564233421549,
-   "company": "All Aloha Plumbing",
+   "contactId": 138829733796,
+   "company": "RJ Groner",
    "source": "2026 - Pantheon",
    "setOn": "2026-10-05",
-   "setBasis": "contact created",
-   "created": "2026-10-05",
-   "retargeted": null,
+   "setBasis": "retargeted",
+   "created": "2025-07-17",
+   "retargeted": {
+    "event": "2026 - Pantheon",
+    "how": "Pantheon form naming him, and a booking on the Pantheon scheduler a minute later"
+   },
    "demoScheduled": null,
    "demo": null,
    "firstDealIsRenewal": false,
    "meeting": {
-    "on": "2026-10-15",
-    "outcome": "no-show",
-    "shown": "No show"
+    "on": "2026-11-19",
+    "outcome": "cancelled",
+    "shown": "the 19 Nov meeting is no longer in HubSpot; no deal"
    }
   },
   {
@@ -1039,82 +1764,64 @@
    }
   },
   {
-   "contactId": 349339525818,
-   "company": "Climate Tech",
-   "source": "2026 - Pantheon",
-   "setOn": "2026-10-05",
-   "setBasis": "retargeted",
-   "created": "2025-12-10",
-   "retargeted": {
-    "event": "2026 - Pantheon",
-    "how": "Pantheon Upsell form naming him, and a booking on the upsell scheduler a minute later"
-   },
-   "demoScheduled": null,
-   "demo": {
-    "dealId": null,
-    "meetingId": 404969658063,
-    "on": "2026-10-13",
-    "ranBy": "Blake Fenn",
-    "outcome": "held, upsell",
-    "closedOn": null,
-    "amount": null,
-    "laterWonDealId": null,
-    "note": "held (Fellow recap): an existing customer on the $849 legacy plan, shown the upgrade; no new-business deal"
-   },
-   "firstDealIsRenewal": false,
-   "meeting": {
-    "on": "2026-10-13",
-    "outcome": "completed",
-    "shown": "Completed (upsell demo)"
-   }
-  },
-  {
-   "contactId": 138829733796,
-   "company": "RJ Groner",
-   "source": "2026 - Pantheon",
-   "setOn": "2026-10-05",
-   "setBasis": "retargeted",
-   "created": "2025-07-17",
-   "retargeted": {
-    "event": "2026 - Pantheon",
-    "how": "Pantheon form naming him, and a booking on the Pantheon scheduler a minute later"
-   },
-   "demoScheduled": null,
-   "demo": null,
-   "firstDealIsRenewal": false,
-   "meeting": {
-    "on": "2026-11-19",
-    "outcome": "upcoming",
-    "shown": "Scheduled"
-   }
-  },
-  {
-   "contactId": 21884055180,
-   "company": "Aqua Systems",
-   "source": "2026 - Pantheon",
-   "setOn": "2026-10-05",
-   "setBasis": "retargeted",
-   "created": "2024-05-16",
-   "retargeted": {
-    "event": "2026 - Pantheon",
-    "how": "Pantheon form naming him, and a booking on the Pantheon scheduler a minute later (the meeting record is no longer in HubSpot)"
-   },
-   "demoScheduled": null,
-   "demo": null,
-   "firstDealIsRenewal": false,
-   "meeting": {
-    "on": "2026-10-05",
-    "outcome": "cancelled",
-    "shown": "booking removed from HubSpot"
-   }
-  },
-  {
    "contactId": 561876604645,
    "company": "Englewood Glass",
    "source": "2026 - CCN Elevate",
    "setOn": "2026-09-30",
    "setBasis": "contact created",
    "created": "2026-09-30",
+   "retargeted": null,
+   "demoScheduled": null,
+   "demo": null,
+   "firstDealIsRenewal": false
+  },
+  {
+   "contactId": 561171181247,
+   "company": "Coors Remodeling",
+   "source": "2026 - CCN Elevate",
+   "setOn": "2026-09-29",
+   "setBasis": "contact created",
+   "created": "2026-09-29",
+   "retargeted": null,
+   "demoScheduled": null,
+   "demo": {
+    "dealId": 353222058685,
+    "on": "2026-10-06",
+    "ranBy": null,
+    "outcome": "open",
+    "closedOn": null,
+    "amount": null,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false
+  },
+  {
+   "contactId": 559876215489,
+   "company": "Five Star Contractors",
+   "source": "2026 - CCN Elevate",
+   "setOn": "2026-09-29",
+   "setBasis": "contact created",
+   "created": "2026-09-29",
+   "retargeted": null,
+   "demoScheduled": null,
+   "demo": {
+    "dealId": 353214510824,
+    "on": "2026-10-08",
+    "ranBy": null,
+    "outcome": "open",
+    "closedOn": null,
+    "amount": null,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false
+  },
+  {
+   "contactId": 561100298942,
+   "company": "Grossing Roofing",
+   "source": "2026 - CCN Elevate",
+   "setOn": "2026-09-29",
+   "setBasis": "contact created",
+   "created": "2026-09-29",
    "retargeted": null,
    "demoScheduled": null,
    "demo": null,
@@ -1141,38 +1848,6 @@
    "firstDealIsRenewal": false
   },
   {
-   "contactId": 561171181247,
-   "company": "Coors Remodeling",
-   "source": "2026 - CCN Elevate",
-   "setOn": "2026-09-29",
-   "setBasis": "contact created",
-   "created": "2026-09-29",
-   "retargeted": null,
-   "demoScheduled": null,
-   "demo": {
-    "dealId": 353222058685,
-    "on": "2026-10-06",
-    "ranBy": null,
-    "outcome": "open",
-    "closedOn": null,
-    "amount": null,
-    "laterWonDealId": null
-   },
-   "firstDealIsRenewal": false
-  },
-  {
-   "contactId": 561100298942,
-   "company": "Grossing Roofing",
-   "source": "2026 - CCN Elevate",
-   "setOn": "2026-09-29",
-   "setBasis": "contact created",
-   "created": "2026-09-29",
-   "retargeted": null,
-   "demoScheduled": null,
-   "demo": null,
-   "firstDealIsRenewal": false
-  },
-  {
    "contactId": 560913123023,
    "company": "Roofing and More",
    "source": "2026 - CCN Elevate",
@@ -1182,26 +1857,6 @@
    "retargeted": null,
    "demoScheduled": null,
    "demo": null,
-   "firstDealIsRenewal": false
-  },
-  {
-   "contactId": 559876215489,
-   "company": "Five Star Contractors",
-   "source": "2026 - CCN Elevate",
-   "setOn": "2026-09-29",
-   "setBasis": "contact created",
-   "created": "2026-09-29",
-   "retargeted": null,
-   "demoScheduled": null,
-   "demo": {
-    "dealId": 353214510824,
-    "on": "2026-10-08",
-    "ranBy": null,
-    "outcome": "open",
-    "closedOn": null,
-    "amount": null,
-    "laterWonDealId": null
-   },
    "firstDealIsRenewal": false
   },
   {
@@ -1385,6 +2040,18 @@
    "firstDealIsRenewal": false
   },
   {
+   "contactId": 104047488902,
+   "company": "Blands Mechanical ",
+   "source": "2026 - Lennox Live - Anaheim",
+   "setOn": "2026-04-14",
+   "setBasis": "demo date",
+   "created": "2025-03-06",
+   "retargeted": null,
+   "demoScheduled": "2026-04-14",
+   "demo": null,
+   "firstDealIsRenewal": false
+  },
+  {
    "contactId": 469010533068,
    "company": "Laughlin Electric",
    "source": "2026 - Certain Path Spring Expo",
@@ -1402,18 +2069,6 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
-  },
-  {
-   "contactId": 104047488902,
-   "company": "Blands Mechanical ",
-   "source": "2026 - Lennox Live - Anaheim",
-   "setOn": "2026-04-14",
-   "setBasis": "demo date",
-   "created": "2025-03-06",
-   "retargeted": null,
-   "demoScheduled": "2026-04-14",
-   "demo": null,
    "firstDealIsRenewal": false
   },
   {
@@ -1597,30 +2252,6 @@
    "firstDealIsRenewal": false
   },
   {
-   "contactId": 427539235567,
-   "company": "Wethervane Home Services",
-   "source": "2026 - EGIA Epic Tradeshow",
-   "setOn": "2026-02-25",
-   "setBasis": "demo date",
-   "created": "2026-02-13",
-   "retargeted": null,
-   "demoScheduled": "2026-02-25",
-   "demo": null,
-   "firstDealIsRenewal": false
-  },
-  {
-   "contactId": 425725404918,
-   "company": "JBI Services,LLC",
-   "source": "2026 - EGIA Epic Tradeshow",
-   "setOn": "2026-02-25",
-   "setBasis": "demo date",
-   "created": "2026-02-12",
-   "retargeted": null,
-   "demoScheduled": "2026-02-25",
-   "demo": null,
-   "firstDealIsRenewal": false
-  },
-  {
    "contactId": 102658308886,
    "company": "BPM Heating & Cooling",
    "source": "2026 - EGIA Epic Tradeshow",
@@ -1653,14 +2284,26 @@
    "firstDealIsRenewal": false
   },
   {
-   "contactId": 426144551647,
-   "company": "Thompson Heating and Cooling",
-   "source": "Lemon Seed Marketing",
-   "setOn": "2026-02-19",
+   "contactId": 425725404918,
+   "company": "JBI Services,LLC",
+   "source": "2026 - EGIA Epic Tradeshow",
+   "setOn": "2026-02-25",
+   "setBasis": "demo date",
+   "created": "2026-02-12",
+   "retargeted": null,
+   "demoScheduled": "2026-02-25",
+   "demo": null,
+   "firstDealIsRenewal": false
+  },
+  {
+   "contactId": 427539235567,
+   "company": "Wethervane Home Services",
+   "source": "2026 - EGIA Epic Tradeshow",
+   "setOn": "2026-02-25",
    "setBasis": "demo date",
    "created": "2026-02-13",
    "retargeted": null,
-   "demoScheduled": "2026-02-19",
+   "demoScheduled": "2026-02-25",
    "demo": null,
    "firstDealIsRenewal": false
   },
@@ -1679,9 +2322,21 @@
     "ranBy": "Parker Joos",
     "outcome": "won",
     "closedOn": "2026-03-23",
-    "amount": 1250.0,
+    "amount": 1250,
     "laterWonDealId": null
    },
+   "firstDealIsRenewal": false
+  },
+  {
+   "contactId": 426144551647,
+   "company": "Thompson Heating and Cooling",
+   "source": "Lemon Seed Marketing",
+   "setOn": "2026-02-19",
+   "setBasis": "demo date",
+   "created": "2026-02-13",
+   "retargeted": null,
+   "demoScheduled": "2026-02-19",
+   "demo": null,
    "firstDealIsRenewal": false
   },
   {
@@ -1693,18 +2348,6 @@
    "created": "2026-02-12",
    "retargeted": null,
    "demoScheduled": "2026-02-18",
-   "demo": null,
-   "firstDealIsRenewal": false
-  },
-  {
-   "contactId": 425684442873,
-   "company": "Leisure Comfort",
-   "source": "2026 - EGIA Epic Tradeshow",
-   "setOn": "2026-02-17",
-   "setBasis": "demo date",
-   "created": "2026-02-12",
-   "retargeted": null,
-   "demoScheduled": "2026-02-17",
    "demo": null,
    "firstDealIsRenewal": false
   },
@@ -1729,14 +2372,14 @@
    "firstDealIsRenewal": false
   },
   {
-   "contactId": 427550953188,
-   "company": "Summers of Anderson/ Muncie",
+   "contactId": 425684442873,
+   "company": "Leisure Comfort",
    "source": "2026 - EGIA Epic Tradeshow",
-   "setOn": "2026-02-13",
-   "setBasis": "contact created",
-   "created": "2026-02-13",
+   "setOn": "2026-02-17",
+   "setBasis": "demo date",
+   "created": "2026-02-12",
    "retargeted": null,
-   "demoScheduled": null,
+   "demoScheduled": "2026-02-17",
    "demo": null,
    "firstDealIsRenewal": false
   },
@@ -1756,6 +2399,18 @@
    "contactId": 427560615659,
    "company": "Richards Heating & Air",
    "source": "LAB",
+   "setOn": "2026-02-13",
+   "setBasis": "contact created",
+   "created": "2026-02-13",
+   "retargeted": null,
+   "demoScheduled": null,
+   "demo": null,
+   "firstDealIsRenewal": false
+  },
+  {
+   "contactId": 427550953188,
+   "company": "Summers of Anderson/ Muncie",
+   "source": "2026 - EGIA Epic Tradeshow",
    "setOn": "2026-02-13",
    "setBasis": "contact created",
    "created": "2026-02-13",
@@ -1789,18 +2444,6 @@
    "firstDealIsRenewal": false
   },
   {
-   "contactId": 404426922690,
-   "company": "Gentech Ltd",
-   "source": "2026 - Generac Annual Conference",
-   "setOn": "2026-02-06",
-   "setBasis": "demo date",
-   "created": "2026-01-29",
-   "retargeted": null,
-   "demoScheduled": "2026-02-06",
-   "demo": null,
-   "firstDealIsRenewal": false
-  },
-  {
    "contactId": 404401109721,
    "company": "Generator Super Center",
    "source": "2026 - Generac Annual Conference",
@@ -1821,6 +2464,18 @@
    "firstDealIsRenewal": false
   },
   {
+   "contactId": 404426922690,
+   "company": "Gentech Ltd",
+   "source": "2026 - Generac Annual Conference",
+   "setOn": "2026-02-06",
+   "setBasis": "demo date",
+   "created": "2026-01-29",
+   "retargeted": null,
+   "demoScheduled": "2026-02-06",
+   "demo": null,
+   "firstDealIsRenewal": false
+  },
+  {
    "contactId": 25427174975,
    "company": "Dr HVAC Ltd.",
    "source": "LAB",
@@ -1835,7 +2490,7 @@
     "ranBy": "Colton Lingmann",
     "outcome": "won",
     "closedOn": "2026-02-02",
-    "amount": 1500.0,
+    "amount": 1500,
     "laterWonDealId": null
    },
    "firstDealIsRenewal": false
@@ -1930,7 +2585,7 @@
     "ranBy": "Colton Lingmann",
     "outcome": "lost",
     "closedOn": "2026-02-26",
-    "amount": 699.0,
+    "amount": 699,
     "laterWonDealId": null
    },
    "firstDealIsRenewal": false
@@ -1970,9 +2625,21 @@
     "ranBy": "Colton Lingmann",
     "outcome": "won",
     "closedOn": "2026-04-27",
-    "amount": 850.0,
+    "amount": 850,
     "laterWonDealId": null
    },
+   "firstDealIsRenewal": false
+  },
+  {
+   "contactId": 12660485685,
+   "company": "Hey Bo LLC dba Hey Bo Garage Doors",
+   "source": "Garage Door Freedom",
+   "setOn": "2025-10-09",
+   "setBasis": "set",
+   "created": "2024-04-15",
+   "retargeted": null,
+   "demoScheduled": "2025-10-31",
+   "demo": null,
    "firstDealIsRenewal": false
   },
   {
@@ -1990,21 +2657,9 @@
     "ranBy": "Colton Lingmann",
     "outcome": "later won",
     "closedOn": "2026-01-26",
-    "amount": 899.0,
+    "amount": 899,
     "laterWonDealId": "275199159996"
    },
-   "firstDealIsRenewal": false
-  },
-  {
-   "contactId": 12660485685,
-   "company": "Hey Bo LLC dba Hey Bo Garage Doors",
-   "source": "Garage Door Freedom",
-   "setOn": "2025-10-09",
-   "setBasis": "set",
-   "created": "2024-04-15",
-   "retargeted": null,
-   "demoScheduled": "2025-10-31",
-   "demo": null,
    "firstDealIsRenewal": false
   },
   {
@@ -2022,7 +2677,7 @@
     "ranBy": "Parker Joos",
     "outcome": "won",
     "closedOn": "2025-10-08",
-    "amount": 899.0,
+    "amount": 899,
     "laterWonDealId": null
    },
    "firstDealIsRenewal": false
@@ -2042,7 +2697,7 @@
     "ranBy": "Colton Lingmann",
     "outcome": "lost",
     "closedOn": "2026-01-27",
-    "amount": 899.0,
+    "amount": 899,
     "laterWonDealId": null
    },
    "firstDealIsRenewal": false
@@ -2088,21 +2743,21 @@
    "firstDealIsRenewal": false
   },
   {
-   "contactId": 267048531698,
-   "company": "Premier Service Company",
-   "source": "LAB",
+   "contactId": 118026640821,
+   "company": "A Advanced Septic and Construction",
+   "source": "Nexstar",
    "setOn": "2025-09-30",
    "setBasis": "set",
-   "created": "2025-09-30",
+   "created": "2025-04-29",
    "retargeted": null,
-   "demoScheduled": "2025-10-15",
+   "demoScheduled": "2025-10-09",
    "demo": {
-    "dealId": 173654202052,
+    "dealId": 173558823662,
     "on": "2025-09-30",
-    "ranBy": "Korth Rushdi",
-    "outcome": "lost",
-    "closedOn": "2025-10-20",
-    "amount": 1000.0,
+    "ranBy": "Parker Joos",
+    "outcome": "won",
+    "closedOn": "2025-10-09",
+    "amount": 899,
     "laterWonDealId": null
    },
    "firstDealIsRenewal": false
@@ -2122,27 +2777,27 @@
     "ranBy": "Colton Lingmann",
     "outcome": "lost",
     "closedOn": "2026-01-27",
-    "amount": 899.0,
+    "amount": 899,
     "laterWonDealId": null
    },
    "firstDealIsRenewal": false
   },
   {
-   "contactId": 118026640821,
-   "company": "A Advanced Septic and Construction",
-   "source": "Nexstar",
+   "contactId": 267048531698,
+   "company": "Premier Service Company",
+   "source": "LAB",
    "setOn": "2025-09-30",
    "setBasis": "set",
-   "created": "2025-04-29",
+   "created": "2025-09-30",
    "retargeted": null,
-   "demoScheduled": "2025-10-09",
+   "demoScheduled": "2025-10-15",
    "demo": {
-    "dealId": 173558823662,
+    "dealId": 173654202052,
     "on": "2025-09-30",
-    "ranBy": "Parker Joos",
-    "outcome": "won",
-    "closedOn": "2025-10-09",
-    "amount": 899.0,
+    "ranBy": "Korth Rushdi",
+    "outcome": "lost",
+    "closedOn": "2025-10-20",
+    "amount": 1000,
     "laterWonDealId": null
    },
    "firstDealIsRenewal": false
@@ -2168,15 +2823,75 @@
    "firstDealIsRenewal": false
   },
   {
-   "contactId": 260706899644,
-   "company": "Notturno plumbing and heating",
-   "source": "2026 - Pantheon",
+   "contactId": 64721692024,
+   "company": "Aire-Flo Heating Cooling & Generators",
+   "source": "Hero Marketing Agency",
    "setOn": "2025-09-25",
-   "setBasis": "contact created",
-   "created": "2025-09-25",
+   "setBasis": "set",
+   "created": "2024-10-04",
+   "retargeted": null,
+   "demoScheduled": "2025-10-03",
+   "demo": {
+    "dealId": "169758978795",
+    "on": "2025-09-25",
+    "ranBy": "Colton Lingmann",
+    "outcome": "lost",
+    "closedOn": "2026-01-27",
+    "amount": 899,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false
+  },
+  {
+   "contactId": 455959822010,
+   "company": "Atlanta Star Plumbing",
+   "source": "Certain Path",
+   "setOn": "2025-09-25",
+   "setBasis": "set",
+   "created": "2024-05-29",
+   "retargeted": null,
+   "demoScheduled": "2025-10-15",
+   "demo": null,
+   "firstDealIsRenewal": false
+  },
+  {
+   "contactId": 109729694823,
+   "company": "Hearn Plumbing,Heating & Air",
+   "source": "Referrals",
+   "setOn": "2025-09-25",
+   "setBasis": "set",
+   "created": "2025-03-28",
    "retargeted": null,
    "demoScheduled": null,
-   "demo": null,
+   "demo": {
+    "dealId": 169093371590,
+    "on": "2025-09-25",
+    "ranBy": "Colton Lingmann",
+    "outcome": "lost",
+    "closedOn": "2026-01-27",
+    "amount": null,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false
+  },
+  {
+   "contactId": 455954265836,
+   "company": "James Rowe Plumbing Inc.",
+   "source": "Certain Path",
+   "setOn": "2025-09-25",
+   "setBasis": "set",
+   "created": "2024-05-29",
+   "retargeted": null,
+   "demoScheduled": "2025-10-08",
+   "demo": {
+    "dealId": "169960573666",
+    "on": "2025-09-25",
+    "ranBy": "Colton Lingmann",
+    "outcome": "lost",
+    "closedOn": "2026-01-27",
+    "amount": null,
+    "laterWonDealId": null
+   },
    "firstDealIsRenewal": false
   },
   {
@@ -2194,6 +2909,38 @@
     "ranBy": "Parker Joos",
     "outcome": "lost",
     "closedOn": "2025-10-21",
+    "amount": null,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false
+  },
+  {
+   "contactId": 260706899644,
+   "company": "Notturno plumbing and heating",
+   "source": "2026 - Pantheon",
+   "setOn": "2025-09-25",
+   "setBasis": "contact created",
+   "created": "2025-09-25",
+   "retargeted": null,
+   "demoScheduled": null,
+   "demo": null,
+   "firstDealIsRenewal": false
+  },
+  {
+   "contactId": 259958676155,
+   "company": "precision roof crafters",
+   "source": "2025 - Certain Path Fall Expo",
+   "setOn": "2025-09-25",
+   "setBasis": "set",
+   "created": "2025-09-25",
+   "retargeted": null,
+   "demoScheduled": "2025-10-07",
+   "demo": {
+    "dealId": 169758540533,
+    "on": "2025-09-25",
+    "ranBy": "Colton Lingmann",
+    "outcome": "lost",
+    "closedOn": "2025-10-01",
     "amount": null,
     "laterWonDealId": null
    },
@@ -2220,98 +2967,6 @@
    "firstDealIsRenewal": false
   },
   {
-   "contactId": 259958676155,
-   "company": "precision roof crafters",
-   "source": "2025 - Certain Path Fall Expo",
-   "setOn": "2025-09-25",
-   "setBasis": "set",
-   "created": "2025-09-25",
-   "retargeted": null,
-   "demoScheduled": "2025-10-07",
-   "demo": {
-    "dealId": 169758540533,
-    "on": "2025-09-25",
-    "ranBy": "Colton Lingmann",
-    "outcome": "lost",
-    "closedOn": "2025-10-01",
-    "amount": null,
-    "laterWonDealId": null
-   },
-   "firstDealIsRenewal": false
-  },
-  {
-   "contactId": 109729694823,
-   "company": "Hearn Plumbing,Heating & Air",
-   "source": "Referrals",
-   "setOn": "2025-09-25",
-   "setBasis": "set",
-   "created": "2025-03-28",
-   "retargeted": null,
-   "demoScheduled": null,
-   "demo": {
-    "dealId": 169093371590,
-    "on": "2025-09-25",
-    "ranBy": "Colton Lingmann",
-    "outcome": "lost",
-    "closedOn": "2026-01-27",
-    "amount": null,
-    "laterWonDealId": null
-   },
-   "firstDealIsRenewal": false
-  },
-  {
-   "contactId": 64721692024,
-   "company": "Aire-Flo Heating Cooling & Generators",
-   "source": "Hero Marketing Agency",
-   "setOn": "2025-09-25",
-   "setBasis": "set",
-   "created": "2024-10-04",
-   "retargeted": null,
-   "demoScheduled": "2025-10-03",
-   "demo": {
-    "dealId": "169758978795",
-    "on": "2025-09-25",
-    "ranBy": "Colton Lingmann",
-    "outcome": "lost",
-    "closedOn": "2026-01-27",
-    "amount": 899.0,
-    "laterWonDealId": null
-   },
-   "firstDealIsRenewal": false
-  },
-  {
-   "contactId": 455954265836,
-   "company": "James Rowe Plumbing Inc.",
-   "source": "Certain Path",
-   "setOn": "2025-09-25",
-   "setBasis": "set",
-   "created": "2024-05-29",
-   "retargeted": null,
-   "demoScheduled": "2025-10-08",
-   "demo": {
-    "dealId": "169960573666",
-    "on": "2025-09-25",
-    "ranBy": "Colton Lingmann",
-    "outcome": "lost",
-    "closedOn": "2026-01-27",
-    "amount": null,
-    "laterWonDealId": null
-   },
-   "firstDealIsRenewal": false
-  },
-  {
-   "contactId": 455959822010,
-   "company": "Atlanta Star Plumbing",
-   "source": "Certain Path",
-   "setOn": "2025-09-25",
-   "setBasis": "set",
-   "created": "2024-05-29",
-   "retargeted": null,
-   "demoScheduled": "2025-10-15",
-   "demo": null,
-   "firstDealIsRenewal": false
-  },
-  {
    "contactId": 252016020208,
    "company": "Sts Group",
    "source": "2025 - Pantheon",
@@ -2332,38 +2987,6 @@
    "firstDealIsRenewal": false
   },
   {
-   "contactId": 250896956098,
-   "company": "Paradise Home Services",
-   "source": "2025 - Pantheon",
-   "setOn": "2025-09-18",
-   "setBasis": "set",
-   "created": "2025-09-18",
-   "retargeted": null,
-   "demoScheduled": "2025-10-20",
-   "demo": null,
-   "firstDealIsRenewal": false
-  },
-  {
-   "contactId": 250917904074,
-   "company": "Priority One",
-   "source": "2025 - Pantheon",
-   "setOn": "2025-09-18",
-   "setBasis": "set",
-   "created": "2025-09-18",
-   "retargeted": null,
-   "demoScheduled": "2025-11-25",
-   "demo": {
-    "dealId": 261003934410,
-    "on": "2025-09-18",
-    "ranBy": "Korth Rushdi",
-    "outcome": "lost",
-    "closedOn": "2026-01-14",
-    "amount": 899.0,
-    "laterWonDealId": null
-   },
-   "firstDealIsRenewal": false
-  },
-  {
    "contactId": 250893741780,
    "company": "Advanced Heating And Cooling",
    "source": "2025 - Pantheon",
@@ -2378,26 +3001,6 @@
     "ranBy": "Parker Joos",
     "outcome": "lost",
     "closedOn": "2026-01-27",
-    "amount": null,
-    "laterWonDealId": null
-   },
-   "firstDealIsRenewal": false
-  },
-  {
-   "contactId": 249974967025,
-   "company": "Rhoden Roofing",
-   "source": "2025 - Pantheon",
-   "setOn": "2025-09-18",
-   "setBasis": "set",
-   "created": "2025-09-18",
-   "retargeted": null,
-   "demoScheduled": "2025-09-23",
-   "demo": {
-    "dealId": 163426674374,
-    "on": "2025-09-18",
-    "ranBy": "Parker Joos",
-    "outcome": "lost",
-    "closedOn": "2025-09-23",
     "amount": null,
     "laterWonDealId": null
    },
@@ -2444,6 +3047,58 @@
    "firstDealIsRenewal": false
   },
   {
+   "contactId": 250896956098,
+   "company": "Paradise Home Services",
+   "source": "2025 - Pantheon",
+   "setOn": "2025-09-18",
+   "setBasis": "set",
+   "created": "2025-09-18",
+   "retargeted": null,
+   "demoScheduled": "2025-10-20",
+   "demo": null,
+   "firstDealIsRenewal": false
+  },
+  {
+   "contactId": 250917904074,
+   "company": "Priority One",
+   "source": "2025 - Pantheon",
+   "setOn": "2025-09-18",
+   "setBasis": "set",
+   "created": "2025-09-18",
+   "retargeted": null,
+   "demoScheduled": "2025-11-25",
+   "demo": {
+    "dealId": 261003934410,
+    "on": "2025-09-18",
+    "ranBy": "Korth Rushdi",
+    "outcome": "lost",
+    "closedOn": "2026-01-14",
+    "amount": 899,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false
+  },
+  {
+   "contactId": 249974967025,
+   "company": "Rhoden Roofing",
+   "source": "2025 - Pantheon",
+   "setOn": "2025-09-18",
+   "setBasis": "set",
+   "created": "2025-09-18",
+   "retargeted": null,
+   "demoScheduled": "2025-09-23",
+   "demo": {
+    "dealId": 163426674374,
+    "on": "2025-09-18",
+    "ranBy": "Parker Joos",
+    "outcome": "lost",
+    "closedOn": "2025-09-23",
+    "amount": null,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false
+  },
+  {
    "contactId": 249910280922,
    "company": "Groff'S Home Comfort Team",
    "source": "2025 - Pantheon",
@@ -2458,26 +3113,6 @@
     "ranBy": "Parker Joos",
     "outcome": "lost",
     "closedOn": "2025-09-30",
-    "amount": null,
-    "laterWonDealId": null
-   },
-   "firstDealIsRenewal": false
-  },
-  {
-   "contactId": 249826688745,
-   "company": "Summers Plumbing, Heating, and Cooling",
-   "source": "2025 - Pantheon",
-   "setOn": "2025-09-17",
-   "setBasis": "set",
-   "created": "2025-09-17",
-   "retargeted": null,
-   "demoScheduled": "2025-10-08",
-   "demo": {
-    "dealId": 162637075183,
-    "on": "2025-09-17",
-    "ranBy": "Parker Joos",
-    "outcome": "lost",
-    "closedOn": "2025-11-12",
     "amount": null,
     "laterWonDealId": null
    },
@@ -2536,40 +3171,20 @@
    "firstDealIsRenewal": false
   },
   {
-   "contactId": 236570532584,
-   "company": "Victors Home Solutions",
-   "source": "2026 - RynoX",
-   "setOn": "2025-09-05",
+   "contactId": 249826688745,
+   "company": "Summers Plumbing, Heating, and Cooling",
+   "source": "2025 - Pantheon",
+   "setOn": "2025-09-17",
    "setBasis": "set",
-   "created": "2025-09-05",
+   "created": "2025-09-17",
    "retargeted": null,
-   "demoScheduled": "2025-09-23",
+   "demoScheduled": "2025-10-08",
    "demo": {
-    "dealId": 156610713294,
-    "on": "2025-09-05",
+    "dealId": 162637075183,
+    "on": "2025-09-17",
     "ranBy": "Parker Joos",
     "outcome": "lost",
-    "closedOn": "2026-01-15",
-    "amount": 1500.0,
-    "laterWonDealId": null
-   },
-   "firstDealIsRenewal": false
-  },
-  {
-   "contactId": 91927419246,
-   "company": "LawnSavers Plant Health Care Inc",
-   "source": "LAB",
-   "setOn": "2025-09-05",
-   "setBasis": "set",
-   "created": "2025-01-15",
-   "retargeted": null,
-   "demoScheduled": "2025-09-15",
-   "demo": {
-    "dealId": 156157249250,
-    "on": "2025-09-05",
-    "ranBy": "Colton Lingmann",
-    "outcome": "lost",
-    "closedOn": "2026-01-27",
+    "closedOn": "2025-11-12",
     "amount": null,
     "laterWonDealId": null
    },
@@ -2596,21 +3211,41 @@
    "firstDealIsRenewal": false
   },
   {
-   "contactId": 235597109983,
-   "company": "Proficient plumbing service",
-   "source": "2025 - Home Service Freedom",
-   "setOn": "2025-09-04",
+   "contactId": 91927419246,
+   "company": "LawnSavers Plant Health Care Inc",
+   "source": "LAB",
+   "setOn": "2025-09-05",
    "setBasis": "set",
-   "created": "2025-09-04",
+   "created": "2025-01-15",
    "retargeted": null,
-   "demoScheduled": "2025-09-09",
+   "demoScheduled": "2025-09-15",
    "demo": {
-    "dealId": 156167846633,
-    "on": "2025-09-04",
-    "ranBy": "Korth Rushdi",
+    "dealId": 156157249250,
+    "on": "2025-09-05",
+    "ranBy": "Colton Lingmann",
     "outcome": "lost",
-    "closedOn": "2026-01-14",
-    "amount": 799.0,
+    "closedOn": "2026-01-27",
+    "amount": null,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false
+  },
+  {
+   "contactId": 236570532584,
+   "company": "Victors Home Solutions",
+   "source": "2026 - RynoX",
+   "setOn": "2025-09-05",
+   "setBasis": "set",
+   "created": "2025-09-05",
+   "retargeted": null,
+   "demoScheduled": "2025-09-23",
+   "demo": {
+    "dealId": 156610713294,
+    "on": "2025-09-05",
+    "ranBy": "Parker Joos",
+    "outcome": "lost",
+    "closedOn": "2026-01-15",
+    "amount": 1500,
     "laterWonDealId": null
    },
    "firstDealIsRenewal": false
@@ -2628,6 +3263,46 @@
     "dealId": 155461112556,
     "on": "2025-09-04",
     "ranBy": "Colton Lingmann",
+    "outcome": "lost",
+    "closedOn": "2026-01-27",
+    "amount": null,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false
+  },
+  {
+   "contactId": 235597109983,
+   "company": "Proficient plumbing service",
+   "source": "2025 - Home Service Freedom",
+   "setOn": "2025-09-04",
+   "setBasis": "set",
+   "created": "2025-09-04",
+   "retargeted": null,
+   "demoScheduled": "2025-09-09",
+   "demo": {
+    "dealId": 156167846633,
+    "on": "2025-09-04",
+    "ranBy": "Korth Rushdi",
+    "outcome": "lost",
+    "closedOn": "2026-01-14",
+    "amount": 799,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false
+  },
+  {
+   "contactId": 234284481266,
+   "company": "Brooks Electrical",
+   "source": "2025 - Home Service Freedom",
+   "setOn": "2025-09-03",
+   "setBasis": "set",
+   "created": "2025-09-03",
+   "retargeted": null,
+   "demoScheduled": "2025-09-12",
+   "demo": {
+    "dealId": 155196444383,
+    "on": "2025-09-03",
+    "ranBy": "Parker Joos",
     "outcome": "lost",
     "closedOn": "2026-01-27",
     "amount": null,
@@ -2656,21 +3331,21 @@
    "firstDealIsRenewal": false
   },
   {
-   "contactId": 234284481266,
-   "company": "Brooks Electrical",
+   "contactId": 138850391914,
+   "company": "Outdoor Lighting Perspectives Houston",
    "source": "2025 - Home Service Freedom",
    "setOn": "2025-09-03",
    "setBasis": "set",
-   "created": "2025-09-03",
+   "created": "2025-07-17",
    "retargeted": null,
-   "demoScheduled": "2025-09-12",
+   "demoScheduled": "2025-09-11",
    "demo": {
-    "dealId": 155196444383,
+    "dealId": 155228362466,
     "on": "2025-09-03",
-    "ranBy": "Parker Joos",
-    "outcome": "lost",
-    "closedOn": "2026-01-27",
-    "amount": null,
+    "ranBy": "Colton Lingmann",
+    "outcome": "won",
+    "closedOn": "2025-09-11",
+    "amount": 650,
     "laterWonDealId": null
    },
    "firstDealIsRenewal": false
@@ -2690,27 +3365,7 @@
     "ranBy": "Korth Rushdi",
     "outcome": "lost",
     "closedOn": "2026-01-14",
-    "amount": 600.0,
-    "laterWonDealId": null
-   },
-   "firstDealIsRenewal": false
-  },
-  {
-   "contactId": 138850391914,
-   "company": "Outdoor Lighting Perspectives Houston",
-   "source": "2025 - Home Service Freedom",
-   "setOn": "2025-09-03",
-   "setBasis": "set",
-   "created": "2025-07-17",
-   "retargeted": null,
-   "demoScheduled": "2025-09-11",
-   "demo": {
-    "dealId": 155228362466,
-    "on": "2025-09-03",
-    "ranBy": "Colton Lingmann",
-    "outcome": "won",
-    "closedOn": "2025-09-11",
-    "amount": 650.0,
+    "amount": 600,
     "laterWonDealId": null
    },
    "firstDealIsRenewal": false
@@ -2750,7 +3405,7 @@
     "ranBy": "Colton Lingmann",
     "outcome": "lost",
     "closedOn": "2025-11-20",
-    "amount": 499.0,
+    "amount": 499,
     "laterWonDealId": null
    },
    "firstDealIsRenewal": false
@@ -2796,26 +3451,6 @@
    "firstDealIsRenewal": false
   },
   {
-   "contactId": 216294152922,
-   "company": "Chesapeak Property Services",
-   "source": "2025 - The Huge Convention",
-   "setOn": "2025-08-22",
-   "setBasis": "set",
-   "created": "2025-08-22",
-   "retargeted": null,
-   "demoScheduled": "2025-09-04",
-   "demo": {
-    "dealId": 144829744834,
-    "on": "2025-08-22",
-    "ranBy": null,
-    "outcome": "lost",
-    "closedOn": "2026-01-27",
-    "amount": 699.0,
-    "laterWonDealId": null
-   },
-   "firstDealIsRenewal": false
-  },
-  {
    "contactId": 216292150994,
    "company": "5 Star Pressure Cleaning",
    "source": "2025 - The Huge Convention",
@@ -2831,6 +3466,26 @@
     "outcome": "lost",
     "closedOn": "2026-01-27",
     "amount": null,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false
+  },
+  {
+   "contactId": 216294152922,
+   "company": "Chesapeak Property Services",
+   "source": "2025 - The Huge Convention",
+   "setOn": "2025-08-22",
+   "setBasis": "set",
+   "created": "2025-08-22",
+   "retargeted": null,
+   "demoScheduled": "2025-09-04",
+   "demo": {
+    "dealId": 144829744834,
+    "on": "2025-08-22",
+    "ranBy": null,
+    "outcome": "lost",
+    "closedOn": "2026-01-27",
+    "amount": 699,
     "laterWonDealId": null
    },
    "firstDealIsRenewal": false
@@ -2888,7 +3543,7 @@
     "ranBy": "Parker Joos",
     "outcome": "lost",
     "closedOn": "2025-10-16",
-    "amount": 650.0,
+    "amount": 650,
     "laterWonDealId": null
    },
    "firstDealIsRenewal": false
@@ -3007,27 +3662,7 @@
     "ranBy": "Parker Joos",
     "outcome": "lost",
     "closedOn": "2025-10-01",
-    "amount": 850.0,
-    "laterWonDealId": null
-   },
-   "firstDealIsRenewal": false
-  },
-  {
-   "contactId": 112501447096,
-   "company": "Gray's Mechanical",
-   "source": "Meta (Ads)",
-   "setOn": "2025-04-17",
-   "setBasis": "demo date",
-   "created": "2025-04-08",
-   "retargeted": null,
-   "demoScheduled": "2025-04-17",
-   "demo": {
-    "dealId": 35598306847,
-    "on": "2025-04-08",
-    "ranBy": "Chelsea Allred",
-    "outcome": "lost",
-    "closedOn": "2025-05-02",
-    "amount": 850.0,
+    "amount": 850,
     "laterWonDealId": null
    },
    "firstDealIsRenewal": false
@@ -3053,6 +3688,26 @@
    "firstDealIsRenewal": false
   },
   {
+   "contactId": 112501447096,
+   "company": "Gray's Mechanical",
+   "source": "Meta (Ads)",
+   "setOn": "2025-04-17",
+   "setBasis": "demo date",
+   "created": "2025-04-08",
+   "retargeted": null,
+   "demoScheduled": "2025-04-17",
+   "demo": {
+    "dealId": 35598306847,
+    "on": "2025-04-08",
+    "ranBy": "Chelsea Allred",
+    "outcome": "lost",
+    "closedOn": "2025-05-02",
+    "amount": 850,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false
+  },
+  {
    "contactId": 111113554343,
    "company": "Mckee Brothers Plumbing",
    "source": "Referrals",
@@ -3067,7 +3722,7 @@
     "ranBy": "Parker Joos",
     "outcome": "lost",
     "closedOn": "2025-10-01",
-    "amount": 650.0,
+    "amount": 650,
     "laterWonDealId": null
    },
    "firstDealIsRenewal": false
@@ -3087,21 +3742,9 @@
     "ranBy": "Parker Joos",
     "outcome": "lost",
     "closedOn": "2025-10-01",
-    "amount": 850.0,
+    "amount": 850,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
-  },
-  {
-   "contactId": 112751805486,
-   "company": "Hamptons Quality",
-   "source": "Partnerships",
-   "setOn": "2025-04-09",
-   "setBasis": "contact created",
-   "created": "2025-04-09",
-   "retargeted": null,
-   "demoScheduled": null,
-   "demo": null,
    "firstDealIsRenewal": false
   },
   {
@@ -3139,41 +3782,21 @@
     "ranBy": "Parker Joos",
     "outcome": "lost",
     "closedOn": "2025-10-01",
-    "amount": 650.0,
+    "amount": 650,
     "laterWonDealId": null
    },
    "firstDealIsRenewal": false
   },
   {
-   "contactId": 112556402551,
-   "company": "Summit Services",
-   "source": "Referrals",
-   "setOn": "2025-04-08",
+   "contactId": 112751805486,
+   "company": "Hamptons Quality",
+   "source": "Partnerships",
+   "setOn": "2025-04-09",
    "setBasis": "contact created",
-   "created": "2025-04-08",
+   "created": "2025-04-09",
    "retargeted": null,
    "demoScheduled": null,
    "demo": null,
-   "firstDealIsRenewal": false
-  },
-  {
-   "contactId": 112517480622,
-   "company": "Du-West Services",
-   "source": "Referrals",
-   "setOn": "2025-04-08",
-   "setBasis": "contact created",
-   "created": "2025-04-08",
-   "retargeted": null,
-   "demoScheduled": null,
-   "demo": {
-    "dealId": 35592445314,
-    "on": "2025-04-08",
-    "ranBy": "Colton Lingmann",
-    "outcome": "lost",
-    "closedOn": "2025-10-01",
-    "amount": null,
-    "laterWonDealId": null
-   },
    "firstDealIsRenewal": false
   },
   {
@@ -3187,6 +3810,46 @@
    "demoScheduled": null,
    "demo": {
     "dealId": 35601461138,
+    "on": "2025-04-08",
+    "ranBy": "Colton Lingmann",
+    "outcome": "lost",
+    "closedOn": "2025-10-01",
+    "amount": null,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false
+  },
+  {
+   "contactId": 111121343568,
+   "company": "Boothe's Heating, Air and Plumbing",
+   "source": "Referrals",
+   "setOn": "2025-04-08",
+   "setBasis": "demo date",
+   "created": "2025-04-03",
+   "retargeted": null,
+   "demoScheduled": "2025-04-08",
+   "demo": {
+    "dealId": 35413067352,
+    "on": "2025-04-03",
+    "ranBy": "Korth Rushdi",
+    "outcome": "lost",
+    "closedOn": "2026-01-14",
+    "amount": null,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false
+  },
+  {
+   "contactId": 112517480622,
+   "company": "Du-West Services",
+   "source": "Referrals",
+   "setOn": "2025-04-08",
+   "setBasis": "contact created",
+   "created": "2025-04-08",
+   "retargeted": null,
+   "demoScheduled": null,
+   "demo": {
+    "dealId": 35592445314,
     "on": "2025-04-08",
     "ranBy": "Colton Lingmann",
     "outcome": "lost",
@@ -3217,23 +3880,15 @@
    "firstDealIsRenewal": false
   },
   {
-   "contactId": 111121343568,
-   "company": "Boothe's Heating, Air and Plumbing",
+   "contactId": 112556402551,
+   "company": "Summit Services",
    "source": "Referrals",
    "setOn": "2025-04-08",
-   "setBasis": "demo date",
-   "created": "2025-04-03",
+   "setBasis": "contact created",
+   "created": "2025-04-08",
    "retargeted": null,
-   "demoScheduled": "2025-04-08",
-   "demo": {
-    "dealId": 35413067352,
-    "on": "2025-04-03",
-    "ranBy": "Korth Rushdi",
-    "outcome": "lost",
-    "closedOn": "2026-01-14",
-    "amount": null,
-    "laterWonDealId": null
-   },
+   "demoScheduled": null,
+   "demo": null,
    "firstDealIsRenewal": false
   },
   {
@@ -3271,27 +3926,7 @@
     "ranBy": "Colton Lingmann",
     "outcome": "lost",
     "closedOn": "2025-09-05",
-    "amount": 650.0,
-    "laterWonDealId": null
-   },
-   "firstDealIsRenewal": false
-  },
-  {
-   "contactId": 110447526302,
-   "company": "Nova Heating and Air",
-   "source": "Referrals",
-   "setOn": "2025-04-01",
-   "setBasis": "contact created",
-   "created": "2025-04-01",
-   "retargeted": null,
-   "demoScheduled": null,
-   "demo": {
-    "dealId": 35321433141,
-    "on": "2025-04-01",
-    "ranBy": "Colton Lingmann",
-    "outcome": "lost",
-    "closedOn": "2025-09-05",
-    "amount": 350.0,
+    "amount": 650,
     "laterWonDealId": null
    },
    "firstDealIsRenewal": false
@@ -3332,6 +3967,26 @@
     "outcome": "lost",
     "closedOn": "2025-10-01",
     "amount": null,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false
+  },
+  {
+   "contactId": 110447526302,
+   "company": "Nova Heating and Air",
+   "source": "Referrals",
+   "setOn": "2025-04-01",
+   "setBasis": "contact created",
+   "created": "2025-04-01",
+   "retargeted": null,
+   "demoScheduled": null,
+   "demo": {
+    "dealId": 35321433141,
+    "on": "2025-04-01",
+    "ranBy": "Colton Lingmann",
+    "outcome": "lost",
+    "closedOn": "2025-09-05",
+    "amount": 350,
     "laterWonDealId": null
    },
    "firstDealIsRenewal": false
@@ -3390,26 +4045,25 @@
     "ranBy": "Colton Lingmann",
     "outcome": "won",
     "closedOn": "2025-04-01",
-    "amount": 350.0,
+    "amount": 350,
     "laterWonDealId": null
    },
    "firstDealIsRenewal": false
   },
   {
-   "contactId": 104204974244,
-   "company": "Panther AC and Electric",
+   "contactId": 104203546422,
+   "company": "Fulkerson Services",
    "source": "Other",
    "setOn": "2025-03-06",
-   "setBasis": "contact created",
+   "setBasis": "deal setter",
    "created": "2025-03-06",
-   "retargeted": null,
    "demoScheduled": null,
    "demo": {
-    "dealId": 34336276754,
+    "dealId": 34325141561,
     "on": "2025-03-06",
-    "ranBy": "Parker Joos",
+    "ranBy": null,
     "outcome": "lost",
-    "closedOn": "2025-03-12",
+    "closedOn": "2025-05-05",
     "amount": null,
     "laterWonDealId": null
    },
@@ -3436,19 +4090,20 @@
    "firstDealIsRenewal": false
   },
   {
-   "contactId": 104203546422,
-   "company": "Fulkerson Services",
+   "contactId": 104204974244,
+   "company": "Panther AC and Electric",
    "source": "Other",
    "setOn": "2025-03-06",
-   "setBasis": "deal setter",
+   "setBasis": "contact created",
    "created": "2025-03-06",
+   "retargeted": null,
    "demoScheduled": null,
    "demo": {
-    "dealId": 34325141561,
+    "dealId": 34336276754,
     "on": "2025-03-06",
-    "ranBy": null,
+    "ranBy": "Parker Joos",
     "outcome": "lost",
-    "closedOn": "2025-05-05",
+    "closedOn": "2025-03-12",
     "amount": null,
     "laterWonDealId": null
    },
@@ -3469,7 +4124,67 @@
     "ranBy": "Colton Lingmann",
     "outcome": "won",
     "closedOn": "2025-03-24",
-    "amount": 300.0,
+    "amount": 300,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false
+  },
+  {
+   "contactId": 102697765810,
+   "company": "ARP Heat and Air",
+   "source": "Events/Trade Shows",
+   "setOn": "2025-02-27",
+   "setBasis": "contact created",
+   "created": "2025-02-27",
+   "retargeted": null,
+   "demoScheduled": null,
+   "demo": {
+    "dealId": 34038736451,
+    "on": "2025-02-27",
+    "ranBy": "Parker Joos",
+    "outcome": "lost",
+    "closedOn": "2025-10-16",
+    "amount": 650,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false
+  },
+  {
+   "contactId": 102722206083,
+   "company": "blue ridge heating and air",
+   "source": "Events/Trade Shows",
+   "setOn": "2025-02-27",
+   "setBasis": "contact created",
+   "created": "2025-02-27",
+   "retargeted": null,
+   "demoScheduled": null,
+   "demo": {
+    "dealId": 34042536732,
+    "on": "2025-02-27",
+    "ranBy": "Parker Joos",
+    "outcome": "lost",
+    "closedOn": "2025-10-01",
+    "amount": 850,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false
+  },
+  {
+   "contactId": 102697964157,
+   "company": "Comfort HVAC",
+   "source": "Events/Trade Shows",
+   "setOn": "2025-02-27",
+   "setBasis": "contact created",
+   "created": "2025-02-27",
+   "retargeted": null,
+   "demoScheduled": null,
+   "demo": {
+    "dealId": 34038782751,
+    "on": "2025-02-27",
+    "ranBy": "Parker Joos",
+    "outcome": "lost",
+    "closedOn": "2026-01-27",
+    "amount": null,
     "laterWonDealId": null
    },
    "firstDealIsRenewal": false
@@ -3490,26 +4205,6 @@
     "outcome": "lost",
     "closedOn": "2025-10-01",
     "amount": null,
-    "laterWonDealId": null
-   },
-   "firstDealIsRenewal": false
-  },
-  {
-   "contactId": 102722206083,
-   "company": "blue ridge heating and air",
-   "source": "Events/Trade Shows",
-   "setOn": "2025-02-27",
-   "setBasis": "contact created",
-   "created": "2025-02-27",
-   "retargeted": null,
-   "demoScheduled": null,
-   "demo": {
-    "dealId": 34042536732,
-    "on": "2025-02-27",
-    "ranBy": "Parker Joos",
-    "outcome": "lost",
-    "closedOn": "2025-10-01",
-    "amount": 850.0,
     "laterWonDealId": null
    },
    "firstDealIsRenewal": false
@@ -3555,46 +4250,6 @@
    "firstDealIsRenewal": false
   },
   {
-   "contactId": 102697964157,
-   "company": "Comfort HVAC",
-   "source": "Events/Trade Shows",
-   "setOn": "2025-02-27",
-   "setBasis": "contact created",
-   "created": "2025-02-27",
-   "retargeted": null,
-   "demoScheduled": null,
-   "demo": {
-    "dealId": 34038782751,
-    "on": "2025-02-27",
-    "ranBy": "Parker Joos",
-    "outcome": "lost",
-    "closedOn": "2026-01-27",
-    "amount": null,
-    "laterWonDealId": null
-   },
-   "firstDealIsRenewal": false
-  },
-  {
-   "contactId": 102697765810,
-   "company": "ARP Heat and Air",
-   "source": "Events/Trade Shows",
-   "setOn": "2025-02-27",
-   "setBasis": "contact created",
-   "created": "2025-02-27",
-   "retargeted": null,
-   "demoScheduled": null,
-   "demo": {
-    "dealId": 34038736451,
-    "on": "2025-02-27",
-    "ranBy": "Parker Joos",
-    "outcome": "lost",
-    "closedOn": "2025-10-16",
-    "amount": 650.0,
-    "laterWonDealId": null
-   },
-   "firstDealIsRenewal": false
-  },
-  {
    "contactId": 102209720431,
    "company": "Nice and Bright",
    "source": "Partnerships",
@@ -3609,7 +4264,7 @@
     "ranBy": "Colton Lingmann",
     "outcome": "won",
     "closedOn": "2025-02-26",
-    "amount": 350.0,
+    "amount": 350,
     "laterWonDealId": null
    },
    "firstDealIsRenewal": false
@@ -3687,7 +4342,7 @@
     "ranBy": "Chelsea Allred",
     "outcome": "won",
     "closedOn": "2025-02-17",
-    "amount": 850.0,
+    "amount": 850,
     "laterWonDealId": null
    },
    "firstDealIsRenewal": false
@@ -3727,7 +4382,7 @@
     "ranBy": "Parker Joos",
     "outcome": "lost",
     "closedOn": "2025-02-25",
-    "amount": 850.0,
+    "amount": 850,
     "laterWonDealId": null
    },
    "firstDealIsRenewal": false
@@ -3823,19 +4478,19 @@
    "firstDealIsRenewal": false
   },
   {
-   "contactId": 82615255674,
-   "company": "Manny Construction",
-   "source": "Other",
+   "contactId": 82680191005,
+   "company": "Complete Exteriors",
+   "source": "Events/Trade Shows",
    "setOn": "2024-12-06",
    "setBasis": "deal setter",
    "created": "2024-12-06",
    "demoScheduled": null,
    "demo": {
-    "dealId": 29904709264,
+    "dealId": 29922028694,
     "on": "2024-12-06",
     "ranBy": null,
-    "outcome": "won",
-    "closedOn": "2024-12-19",
+    "outcome": "lost",
+    "closedOn": "2025-02-20",
     "amount": 650,
     "laterWonDealId": null
    },
@@ -3861,6 +4516,25 @@
    "firstDealIsRenewal": false
   },
   {
+   "contactId": 82615255674,
+   "company": "Manny Construction",
+   "source": "Other",
+   "setOn": "2024-12-06",
+   "setBasis": "deal setter",
+   "created": "2024-12-06",
+   "demoScheduled": null,
+   "demo": {
+    "dealId": 29904709264,
+    "on": "2024-12-06",
+    "ranBy": null,
+    "outcome": "won",
+    "closedOn": "2024-12-19",
+    "amount": 650,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false
+  },
+  {
    "contactId": 82700732193,
    "company": "Siberian Roofing",
    "source": "Events/Trade Shows",
@@ -3875,44 +4549,6 @@
     "outcome": "lost",
     "closedOn": "2025-10-16",
     "amount": 500,
-    "laterWonDealId": null
-   },
-   "firstDealIsRenewal": false
-  },
-  {
-   "contactId": 82680191005,
-   "company": "Complete Exteriors",
-   "source": "Events/Trade Shows",
-   "setOn": "2024-12-06",
-   "setBasis": "deal setter",
-   "created": "2024-12-06",
-   "demoScheduled": null,
-   "demo": {
-    "dealId": 29922028694,
-    "on": "2024-12-06",
-    "ranBy": null,
-    "outcome": "lost",
-    "closedOn": "2025-02-20",
-    "amount": 650,
-    "laterWonDealId": null
-   },
-   "firstDealIsRenewal": false
-  },
-  {
-   "contactId": 82534957326,
-   "company": "DC ROOFING FL",
-   "source": "2025 - LB Roofing Process Conference",
-   "setOn": "2024-12-05",
-   "setBasis": "deal setter",
-   "created": "2024-12-05",
-   "demoScheduled": null,
-   "demo": {
-    "dealId": 29879665015,
-    "on": "2024-12-05",
-    "ranBy": null,
-    "outcome": "won",
-    "closedOn": "2024-12-18",
-    "amount": 650,
     "laterWonDealId": null
    },
    "firstDealIsRenewal": false
@@ -3937,6 +4573,25 @@
    "firstDealIsRenewal": false
   },
   {
+   "contactId": 82509153373,
+   "company": "Build Pros of America",
+   "source": "2025 - LB Roofing Process Conference",
+   "setOn": "2024-12-05",
+   "setBasis": "deal setter",
+   "created": "2024-12-05",
+   "demoScheduled": null,
+   "demo": {
+    "dealId": 29879501887,
+    "on": "2024-12-05",
+    "ranBy": null,
+    "outcome": "lost",
+    "closedOn": "2025-10-28",
+    "amount": null,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false
+  },
+  {
    "contactId": 82496753325,
    "company": "Cornerstone Construction",
    "source": "Events/Trade Shows",
@@ -3956,6 +4611,25 @@
    "firstDealIsRenewal": false
   },
   {
+   "contactId": 82534957326,
+   "company": "DC ROOFING FL",
+   "source": "2025 - LB Roofing Process Conference",
+   "setOn": "2024-12-05",
+   "setBasis": "deal setter",
+   "created": "2024-12-05",
+   "demoScheduled": null,
+   "demo": {
+    "dealId": 29879665015,
+    "on": "2024-12-05",
+    "ranBy": null,
+    "outcome": "won",
+    "closedOn": "2024-12-18",
+    "amount": 650,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false
+  },
+  {
    "contactId": 82543456124,
    "company": "NorthGate Construction",
    "source": "Events/Trade Shows",
@@ -3970,25 +4644,6 @@
     "outcome": "lost",
     "closedOn": "2025-02-25",
     "amount": 650,
-    "laterWonDealId": null
-   },
-   "firstDealIsRenewal": false
-  },
-  {
-   "contactId": 82509153373,
-   "company": "Build Pros of America",
-   "source": "2025 - LB Roofing Process Conference",
-   "setOn": "2024-12-05",
-   "setBasis": "deal setter",
-   "created": "2024-12-05",
-   "demoScheduled": null,
-   "demo": {
-    "dealId": 29879501887,
-    "on": "2024-12-05",
-    "ranBy": null,
-    "outcome": "lost",
-    "closedOn": "2025-10-28",
-    "amount": null,
     "laterWonDealId": null
    },
    "firstDealIsRenewal": false
@@ -4064,6 +4719,18 @@
    "firstDealIsRenewal": false
   },
   {
+   "contactId": 71988168220,
+   "company": "Horns Heating and Cooling",
+   "source": "FieldEdge",
+   "setOn": "2024-10-25",
+   "setBasis": "contact created",
+   "created": "2024-10-25",
+   "retargeted": null,
+   "demoScheduled": null,
+   "demo": null,
+   "firstDealIsRenewal": false
+  },
+  {
    "contactId": 71987813519,
    "company": "PCG Mechanical",
    "source": "Referrals",
@@ -4078,9 +4745,21 @@
     "ranBy": "Colton Lingmann",
     "outcome": "lost",
     "closedOn": "2025-09-05",
-    "amount": 850.0,
+    "amount": 850,
     "laterWonDealId": null
    },
+   "firstDealIsRenewal": false
+  },
+  {
+   "contactId": 71985821052,
+   "company": "Reliable Tech",
+   "source": "FieldEdge",
+   "setOn": "2024-10-25",
+   "setBasis": "contact created",
+   "created": "2024-10-25",
+   "retargeted": null,
+   "demoScheduled": null,
+   "demo": null,
    "firstDealIsRenewal": false
   },
   {
@@ -4104,30 +4783,6 @@
    "firstDealIsRenewal": false
   },
   {
-   "contactId": 71985821052,
-   "company": "Reliable Tech",
-   "source": "FieldEdge",
-   "setOn": "2024-10-25",
-   "setBasis": "contact created",
-   "created": "2024-10-25",
-   "retargeted": null,
-   "demoScheduled": null,
-   "demo": null,
-   "firstDealIsRenewal": false
-  },
-  {
-   "contactId": 71988168220,
-   "company": "Horns Heating and Cooling",
-   "source": "FieldEdge",
-   "setOn": "2024-10-25",
-   "setBasis": "contact created",
-   "created": "2024-10-25",
-   "retargeted": null,
-   "demoScheduled": null,
-   "demo": null,
-   "firstDealIsRenewal": false
-  },
-  {
    "contactId": 455870058232,
    "company": "Perfect Temp",
    "source": "Certain Path",
@@ -4142,7 +4797,7 @@
     "ranBy": "Korth Rushdi",
     "outcome": "lost",
     "closedOn": "2025-11-02",
-    "amount": 650.0,
+    "amount": 650,
     "laterWonDealId": null
    },
    "firstDealIsRenewal": false
@@ -4182,7 +4837,7 @@
     "ranBy": "Parker Joos",
     "outcome": "won",
     "closedOn": "2025-02-04",
-    "amount": 850.0,
+    "amount": 850,
     "laterWonDealId": null
    },
    "firstDealIsRenewal": false
@@ -4202,7 +4857,7 @@
     "ranBy": "Chelsea Allred",
     "outcome": "lost",
     "closedOn": "2025-02-03",
-    "amount": 1500.0,
+    "amount": 1500,
     "laterWonDealId": null
    },
    "firstDealIsRenewal": false
@@ -4222,7 +4877,7 @@
     "ranBy": "Parker Joos",
     "outcome": "won",
     "closedOn": "2024-11-21",
-    "amount": 850.0,
+    "amount": 850,
     "laterWonDealId": null
    },
    "firstDealIsRenewal": false
@@ -4242,9 +4897,21 @@
     "ranBy": "Chelsea Allred",
     "outcome": "won",
     "closedOn": "2025-01-14",
-    "amount": 650.0,
+    "amount": 650,
     "laterWonDealId": null
    },
+   "firstDealIsRenewal": false
+  },
+  {
+   "contactId": 455468128966,
+   "company": "A Brooks Construction KangaRoof®",
+   "source": "Certain Path",
+   "setOn": "2024-05-29",
+   "setBasis": "contact created",
+   "created": "2024-05-29",
+   "retargeted": null,
+   "demoScheduled": null,
+   "demo": null,
    "firstDealIsRenewal": false
   },
   {
@@ -4263,6 +4930,26 @@
     "outcome": "lost",
     "closedOn": "2025-10-01",
     "amount": null,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false
+  },
+  {
+   "contactId": 449878042344,
+   "company": "Cook's Heat & Air",
+   "source": "Certain Path",
+   "setOn": "2024-05-29",
+   "setBasis": "contact created",
+   "created": "2024-05-29",
+   "retargeted": null,
+   "demoScheduled": null,
+   "demo": {
+    "dealId": "34072649539",
+    "on": "2025-02-28",
+    "ranBy": "Colton Lingmann",
+    "outcome": "lost",
+    "closedOn": "2025-11-17",
+    "amount": 650,
     "laterWonDealId": null
    },
    "firstDealIsRenewal": false
@@ -4308,38 +4995,6 @@
    "firstDealIsRenewal": false
   },
   {
-   "contactId": 449878042344,
-   "company": "Cook's Heat & Air",
-   "source": "Certain Path",
-   "setOn": "2024-05-29",
-   "setBasis": "contact created",
-   "created": "2024-05-29",
-   "retargeted": null,
-   "demoScheduled": null,
-   "demo": {
-    "dealId": "34072649539",
-    "on": "2025-02-28",
-    "ranBy": "Colton Lingmann",
-    "outcome": "lost",
-    "closedOn": "2025-11-17",
-    "amount": 650.0,
-    "laterWonDealId": null
-   },
-   "firstDealIsRenewal": false
-  },
-  {
-   "contactId": 455468128966,
-   "company": "A Brooks Construction KangaRoof®",
-   "source": "Certain Path",
-   "setOn": "2024-05-29",
-   "setBasis": "contact created",
-   "created": "2024-05-29",
-   "retargeted": null,
-   "demoScheduled": null,
-   "demo": null,
-   "firstDealIsRenewal": false
-  },
-  {
    "contactId": 21884055180,
    "company": "Aqua Systems",
    "source": "2026 - Pantheon",
@@ -4354,7 +5009,7 @@
     "ranBy": "Chelsea Allred",
     "outcome": "lost",
     "closedOn": "2025-02-10",
-    "amount": 699.0,
+    "amount": 699,
     "laterWonDealId": null
    },
    "firstDealIsRenewal": false
@@ -4374,7 +5029,7 @@
     "ranBy": "Chelsea Allred",
     "outcome": "won",
     "closedOn": "2024-06-03",
-    "amount": 650.0,
+    "amount": 650,
     "laterWonDealId": null
    },
    "firstDealIsRenewal": false
