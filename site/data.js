@@ -5602,6 +5602,9 @@ export const EVENT_META = {
   'BDR Spark 2027': { type: 'Partner network event', organiser: 'BDR', eventDate: '2027-01-13' },
   'Lennox Live Las Vegas 2027': { type: 'Partner network event', organiser: 'Lennox', eventDate: '2027-03-08' },
   'Lennox Live Nashville 2027': { type: 'Partner network event', organiser: 'Lennox', eventDate: '2027-03-22' },
+  // On the Event Hub by 11 Dec 2026. plan2027 carries over from the 2026 edition, since the
+  // latest edition of a series is the one that shows the 2027 plan.
+  'CertainPath Spring Expo 2027': { type: 'Partner network event', organiser: 'CertainPath', plan2027: ON, eventDate: '2027-03-24' },
   'Pantheon 2026': { type: 'Conference sponsorship', organiser: 'ServiceTitan', plan2027: ON },
 };
 // A costed event with no EVENT_META entry is shown as unclassified rather
@@ -5698,6 +5701,8 @@ export const EVENT_EXTRA_COSTS = [
     costSource: 'not yet', note: 'Event Hub (read 10 Nov 2026): Lennox Live Vegas, 8 to 11 Mar 2027, Wynn Las Vegas. No fee entered yet. Travel is counted when the event happens.' },
   { event: 'Lennox Live Nashville 2027', month: '2027-03', sponsor: null, travel: null, costState: 'not yet',
     costSource: 'not yet', note: 'Event Hub (read 10 Nov 2026): Lennox Live Nashville, 22 to 25 Mar 2027, Gaylord Opryland, Nashville TN. No fee entered yet. Travel is counted when the event happens.' },
+  { event: 'CertainPath Spring Expo 2027', month: '2027-03', sponsor: null, travel: null, costState: 'not yet',
+    costSource: 'not yet', note: 'Event Hub (read 11 Dec 2026): Certain Path Spring Expo 27, 24 to 26 Mar 2027, JW Marriott San Antonio Hill Country Resort & Spa, San Antonio TX. No fee entered yet. Travel is counted when the event happens.' },
 ];
 // The tab carries an extra event if any row has its name, or its words and a
 // month within one of it, so "Grosso University Aug 2026" in September still
