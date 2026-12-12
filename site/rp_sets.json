@@ -2,7 +2,7 @@
  "checked": "2026-12-11",
  "setter": "Ryan Peterson",
  "portal": "23947290",
- "note": "HubSpot contacts whose Setter is Ryan Peterson, every source, plus demos whose deal names him as Setter; each demo is the first new-business deal on the contact, which HubSpot opens once the demo is held. Company names and record ids only.",
+ "note": "HubSpot contacts whose Setter is Ryan Peterson, every source, and every FieldPulse referral (his channel, whoever HubSpot names as Setter), plus demos whose deal names him as Setter; each demo is the first new-business deal on the contact, which HubSpot opens once the demo is held. Company names and record ids only.",
  "sets": [
   {
    "contactId": 616100893410,
@@ -1892,6 +1892,27 @@
    "firstDealIsRenewal": false
   },
   {
+   "contactId": 511853136604,
+   "company": "Clean Water Co",
+   "source": "FieldPulse",
+   "setOn": "2026-06-30",
+   "setBasis": "contact created",
+   "created": "2026-06-30",
+   "retargeted": null,
+   "demoScheduled": null,
+   "demo": {
+    "dealId": 334097824452,
+    "on": "2026-07-02",
+    "ranBy": null,
+    "outcome": "open",
+    "closedOn": null,
+    "amount": null,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false,
+   "fieldPulse": "FieldPulse referral, counted as his channel whoever HubSpot names as Setter"
+  },
+  {
    "contactId": 508042532598,
    "company": "1 800 Plumber + Air",
    "source": "Certain Path",
@@ -1910,6 +1931,32 @@
     "laterWonDealId": null
    },
    "firstDealIsRenewal": false
+  },
+  {
+   "contactId": 492556486388,
+   "company": "Equinox Outdoor Lighting & Audio",
+   "source": "FieldPulse",
+   "setOn": "2026-05-27",
+   "setBasis": "contact created",
+   "created": "2026-05-27",
+   "retargeted": null,
+   "demoScheduled": null,
+   "demo": null,
+   "firstDealIsRenewal": false,
+   "fieldPulse": "FieldPulse referral, counted as his channel whoever HubSpot names as Setter"
+  },
+  {
+   "contactId": 492026768062,
+   "company": "Secure Lifts",
+   "source": "FieldPulse",
+   "setOn": "2026-05-26",
+   "setBasis": "contact created",
+   "created": "2026-05-26",
+   "retargeted": null,
+   "demoScheduled": null,
+   "demo": null,
+   "firstDealIsRenewal": false,
+   "fieldPulse": "FieldPulse referral, counted as his channel whoever HubSpot names as Setter"
   },
   {
    "contactId": 469019811556,
@@ -2166,6 +2213,19 @@
     "laterWonDealId": null
    },
    "firstDealIsRenewal": false
+  },
+  {
+   "contactId": 463131465414,
+   "company": "4L Contracting",
+   "source": "FieldPulse",
+   "setOn": "2026-03-29",
+   "setBasis": "contact created",
+   "created": "2026-03-29",
+   "retargeted": null,
+   "demoScheduled": null,
+   "demo": null,
+   "firstDealIsRenewal": false,
+   "fieldPulse": "FieldPulse referral, counted as his channel whoever HubSpot names as Setter"
   },
   {
    "contactId": 468211076803,
@@ -2432,6 +2492,19 @@
    "firstDealIsRenewal": false
   },
   {
+   "contactId": 423001049826,
+   "company": "Waring Electric",
+   "source": "FieldPulse",
+   "setOn": "2026-02-10",
+   "setBasis": "contact created",
+   "created": "2026-02-10",
+   "retargeted": null,
+   "demoScheduled": null,
+   "demo": null,
+   "firstDealIsRenewal": false,
+   "fieldPulse": "FieldPulse referral, counted as his channel whoever HubSpot names as Setter"
+  },
+  {
    "contactId": 401753982684,
    "company": "Complete Generator solutions",
    "source": "2026 - Generac Annual Conference",
@@ -2532,6 +2605,30 @@
    "firstDealIsRenewal": false
   },
   {
+   "contactId": 98380795149,
+   "company": "Skinner’s Custom Screens",
+   "source": "FieldPulse",
+   "setOn": "2025-12-04",
+   "setBasis": "retargeted",
+   "created": "2025-02-10",
+   "retargeted": {
+    "event": "FieldPulse",
+    "how": "first form fill ever: Field Pulse Affiliate Referral Form, 4 Dec 2025"
+   },
+   "demoScheduled": null,
+   "demo": {
+    "dealId": 233222916822,
+    "on": "2025-12-04",
+    "ranBy": "Parker Joos",
+    "outcome": "lost",
+    "closedOn": "2026-01-27",
+    "amount": null,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false,
+   "fieldPulse": "FieldPulse referral, counted as his channel whoever HubSpot names as Setter"
+  },
+  {
    "contactId": 267328585458,
    "company": "Quality Plumbing ",
    "source": "Hero Marketing Agency",
@@ -2550,6 +2647,27 @@
     "laterWonDealId": null
    },
    "firstDealIsRenewal": false
+  },
+  {
+   "contactId": 333926772443,
+   "company": "Wright Mechanical",
+   "source": "FieldPulse",
+   "setOn": "2025-11-25",
+   "setBasis": "contact created",
+   "created": "2025-11-25",
+   "retargeted": null,
+   "demoScheduled": null,
+   "demo": {
+    "dealId": 227532126940,
+    "on": "2025-11-25",
+    "ranBy": "Ky Decker",
+    "outcome": "lost",
+    "closedOn": "2026-01-27",
+    "amount": null,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false,
+   "fieldPulse": "FieldPulse referral, counted as his channel whoever HubSpot names as Setter"
   },
   {
    "contactId": 63345332061,
