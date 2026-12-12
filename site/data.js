@@ -5582,26 +5582,26 @@ export const EVENT_META = {
   'GDF Vertical Track 2026': { type: 'Partner network event', organiser: 'Garage Door Freedom', plan2027: ON },
   'Nuve 2026': { type: 'Partner network event', organiser: 'Nuve', plan2027: ON },
   'Standard Plumbing Industry Show 2026': { type: 'Partner network event', organiser: 'Standard Plumbing Supply', plan2027: OFF },
-  'Grosso University 2026': { type: 'Partner network event', organiser: 'Grosso University', plan2027: ON },
+  'Grosso University 2026': { type: 'Partner network event', organiser: 'Grosso University', plan2027: ON, eventDate: '2026-08-26' },
   // Due on the tab within the next pushes.
   // The Wealthy Plumber's 2026 event (Josh, 9 Oct 2026); its 2026 Wealthy
   // Plumber campaign contacts are read as this event (SOURCE_MERGE).
   'Home Service Hoorah 2026': { type: 'Partner network event', organiser: 'The Wealthy Plumber', plan2027: ON },
   'Nexstar Super Meeting 2026': { type: 'Partner network event', organiser: 'Nexstar', plan2027: ON },
-  'CCN Elevate 2026': { type: 'Conference sponsorship', organiser: 'Certified Contractors Network' },
-  'Dirty Dozen Retreat 2026': { type: 'Small room', organiser: 'The Dirty Dozen' },
+  'CCN Elevate 2026': { type: 'Conference sponsorship', organiser: 'Certified Contractors Network', eventDate: '2026-09-28' },
+  'Dirty Dozen Retreat 2026': { type: 'Small room', organiser: 'The Dirty Dozen', eventDate: '2026-09-26' },
   'Qualified Remodeler Top 500 2026': { type: 'Conference sponsorship', organiser: 'Qualified Remodeler (SOLA Group)' },
   'HSF 2026': { type: 'Conference sponsorship', organiser: 'Home Service Freedom', plan2027: ON },
   'Home Service Freedom 2026': { type: 'Conference sponsorship', organiser: 'Home Service Freedom', plan2027: ON },
-  // From the Event Hub, upcoming (9 Oct 2026).
+  // From the Event Hub, upcoming (9 Oct 2026). Start dates (eventDate) read from the Event Hub list on 11 Dec 2026.
   'CertainPath Partner Jam 2026': { type: 'Partner network event', organiser: 'CertainPath' },
-  'Build it to Sell it 2026': { type: 'Not yet classified' },
-  'Table of Titans 2027': { type: 'Small room', organiser: 'Table of Titans' },
-  'Wealthy Contractor ACC 2027': { type: 'Conference sponsorship', organiser: 'The Wealthy Contractor' },
-  'EGIA Epic 2027': { type: 'Conference sponsorship', organiser: 'EGIA' },
-  'BDR Spark 2027': { type: 'Partner network event', organiser: 'BDR' },
-  'Lennox Live Las Vegas 2027': { type: 'Partner network event', organiser: 'Lennox' },
-  'Lennox Live Nashville 2027': { type: 'Partner network event', organiser: 'Lennox' },
+  'Build it to Sell it 2026': { type: 'Not yet classified', eventDate: '2026-12-07' },
+  'Table of Titans 2027': { type: 'Small room', organiser: 'Table of Titans', eventDate: '2027-01-13' },
+  'Wealthy Contractor ACC 2027': { type: 'Conference sponsorship', organiser: 'The Wealthy Contractor', eventDate: '2027-02-08' },
+  'EGIA Epic 2027': { type: 'Conference sponsorship', organiser: 'EGIA', eventDate: '2027-02-25' },
+  'BDR Spark 2027': { type: 'Partner network event', organiser: 'BDR', eventDate: '2027-01-13' },
+  'Lennox Live Las Vegas 2027': { type: 'Partner network event', organiser: 'Lennox', eventDate: '2027-03-08' },
+  'Lennox Live Nashville 2027': { type: 'Partner network event', organiser: 'Lennox', eventDate: '2027-03-22' },
   'Pantheon 2026': { type: 'Conference sponsorship', organiser: 'ServiceTitan', plan2027: ON },
 };
 // A costed event with no EVENT_META entry is shown as unclassified rather

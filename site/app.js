@@ -5996,6 +5996,16 @@ function renderEventPage(label) {
   }
 }
 
+// An event has happened once its start date (from the Event Hub or the lead
+// counts) is today or earlier; an undated one once its month is over. A source
+// with no date or month at all is kept.
+function eventHappened(x) {
+  const today = new Date().toISOString().slice(0, 10);
+  if (x.eventDate) return x.eventDate <= today;
+  if (x.month) return x.month < today.slice(0, 7);
+  return !x.upcoming;
+}
+
 function renderEvents() {
   if (!$('chart-events')) return;
   const promptOnly = Boolean($('events-prompt-only') && $('events-prompt-only').checked);
@@ -6139,11 +6149,17 @@ function renderEvents() {
     const from = ($('events-from') && $('events-from').value) || '';
     const to = ($('events-to') && $('events-to').value) || '';
     const inRange = x => Boolean(x.month) && (!from || x.month >= from) && (!to || x.month <= to);
-    const costedIn = costed.filter(inRange);
-    const waitingIn = waiting.filter(inRange);
+    // On by default: only events that have already taken place (Josh, 11 Dec 2026).
+    const pastOnly = !$('events-past-only') || $('events-past-only').checked;
+    const inRangeAll = inRange;
+    const inView = x => inRangeAll(x) && (!pastOnly || eventHappened(x));
+    const costedIn = costed.filter(inView);
+    const waitingIn = waiting.filter(inView);
     if ($('events-range-note')) {
       $('events-range-note').textContent = from || to
+        || pastOnly
         ? `${fmt.int(costedIn.length + waitingIn.length)} of ${fmt.int(costed.length + waiting.length)} events`
+          + (pastOnly ? `; ${fmt.int([...costed, ...waiting].filter(x => inRangeAll(x) && !eventHappened(x)).length)} still ahead hidden` : '')
         : `${fmt.int(costed.length + waiting.length)} events`;
     }
     const atK = costedIn.map(x => {
@@ -6366,6 +6382,7 @@ function renderEvents() {
     for (const id of ['events-view-simple', 'events-view-technical']) {
       if ($(id)) $(id).addEventListener('change', () => renderEvents.drawAt(Number(ageInput.value)));
     }
+    if ($('events-past-only')) $('events-past-only').addEventListener('change', () => renderEvents());
     ageInput.dataset.ready = '1';
   }
   drawAt(Number(ageInput ? ageInput.value : 6));
@@ -6403,7 +6420,8 @@ function renderEvents() {
     + '<th class="n">Live now</th><th class="n">MRR now</th><th class="n">Collected</th>'
     + '<th class="n">Contribution</th><th class="n">Net of cost</th><th class="n">Collected per $1</th>'
     + '<th class="n">ROI to date</th><th class="n">12-month ROI</th>'
-    + '</tr></thead><tbody>' + e.events.map(row).join('') + '</tbody>';
+    + '</tr></thead><tbody>' + e.events.filter(x => !$('events-past-only') || !$('events-past-only').checked || eventHappened(x))
+      .map(row).join('') + '</tbody>';
 
   const unassigned = EVENT_UNASSIGNED_QB.reduce((s, x) => s + x.amount, 0);
   $('events-note').textContent =
