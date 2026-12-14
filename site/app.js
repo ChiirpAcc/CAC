@@ -5341,7 +5341,9 @@ function eventLeadsPanel(e, roi) {
     + `<p class="ev-note">${ev.dated ? `${fmt.int(ev.produced)} new leads arrived on or after the event, and ${fmt.int(ev.reengaged)} `
       + `existing contacts had a deal open within ${REENGAGE_AFTER_DAYS} days after it, or in the ${REENGAGE_BEFORE_DAYS} days `
       + `before through the event’s own link or form, so it re-engaged them. ${fmt.int(ev.earlier)} more contacts carry its tag but were in HubSpot before it with no deal in `
-      + `that window, so they are left out here.` : `The event has no date, so its ${fmt.int(ev.tagged)} tagged contacts `
+      + `that window, so they are left out here.${ev.retargeted ? ` ${fmt.int(ev.retargeted)} of the counted leads were later `
+        + `retargeted: their event tag was overwritten by another source afterwards, so they are added back from the tag’s `
+        + `history and marked in the table.` : ''}` : `The event has no date, so its ${fmt.int(ev.tagged)} tagged contacts `
       + `cannot be split into before and after.`}${ev.loaded.n ? ` ${fmt.int(ev.loaded.n)} arrived in a list loaded into HubSpot `
       + `${ev.dated ? 'after the event' : ''}; a file is not someone who did something, so they are not counted, as Lead Counts `
       + `does not count them (${fmt.int(ev.loaded.deals)} of them reached a deal and ${fmt.int(ev.loaded.won)} won).` : ''}`
@@ -5353,7 +5355,9 @@ function eventLeadsPanel(e, roi) {
     + `<th class="n">Deals before</th><th>HubSpot</th><th>Stripe customer</th></tr></thead><tbody>`
     + shown.map(r => `<tr${r.state === 'earlier' || r.state === 'predates' ? ' class="muted"' : ''}>${withCompany ? `<td>${r.company ? (r.companyLink ? extLink(r.companyLink, r.company) : r.company) : '<span class="muted">no company</span>'}</td>` : ''}`
       + `<td>${r.created || '–'}</td><td>${r.arrivedAs || '–'}${r.conversion ? `<br><span class="muted">${r.conversion.replace(/^Meetings Link:\s*/i, 'meetings link ').slice(0, 48)}</span>` : ''}</td>`
-      + `<td>${r.dealCreated || '–'}</td><td>${STATE_LABEL[r.state]}${reengaged(r) ? '<br><span class="muted">re-engaged</span>' : ''}${becameCell(r)}</td>`
+      + `<td>${r.dealCreated || '–'}</td><td>${STATE_LABEL[r.state]}${reengaged(r) ? '<br><span class="muted">re-engaged</span>' : ''}${becameCell(r)}`
+      + `${r.retargetedTo ? `<br><span class="muted">later retargeted: tag changed to ${r.retargetedTo}${r.retargetedOn ? ` on ${r.retargetedOn}` : ''}`
+        + `${r.retargetedBy ? ` (${r.retargetedBy.toLowerCase()})` : ''}${r.retargetNote ? `; ${r.retargetNote}` : ''}</span>` : ''}</td>`
       + `<td>${personName(r.bookedBy) || '<span class="muted">not recorded</span>'}</td>`
       + `<td>${personName(r.demoedBy) || (r.dealCreated ? '<span class="muted">no owner</span>' : '<span class="muted">no deal</span>')}</td>`
       + `<td class="n">${r.won === true && r.wonMrr ? fmt.money(r.wonMrr) : '–'}</td>`

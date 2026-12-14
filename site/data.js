@@ -338,6 +338,25 @@ export async function load() {
     if (!byTab[tab]) throw new Error(`${tab} is missing from the push`);
   }
 
+  // Event Leads carries only the contacts that still hold an event's tag, and
+  // HubSpot keeps one tag: a later form, import, workflow or rep overwrites
+  // it, and the contact drops out of the event that produced it (EGIA 2026
+  // lost Aether and Richards, both won, to LAB forms). The contacts whose tag
+  // was set by a form, a booking or a rep and later overwritten are read from
+  // the tag's history into event_retargeted.json (Josh, 14 Dec 2026) and
+  // added back as Event Leads rows, judged by the same rules as every other
+  // row. A row the push already carries for that company and day is not added
+  // twice.
+  try {
+    const later = await readFile('event_retargeted.json');
+    const tab = byTab['Event Leads'];
+    if (tab && later && Array.isArray(later.rows)) {
+      const key = r => `${mergeSource(r.source)}|${String(r.company_id ?? '').trim()}|${String(r.created || '').slice(0, 10)}`;
+      const have = new Set(tab.rows.map(key));
+      byTab['Event Leads'] = { ...tab, rows: [...tab.rows, ...later.rows.filter(r => !have.has(key(r)))] };
+    }
+  } catch (err) { /* not on the site: Event Leads stands as pushed */ }
+
   // One gate for every tab: after the window opens, and no later than the last
   // month both sides hold in full.
   //
@@ -876,6 +895,12 @@ export async function load() {
         // live and Stripe cannot say (no payment yet).
         wonDealSource: mergeSource(HUBSPOT_WON_DEAL_BY_COMPANY[String(r.company_id ?? '').trim()] || null),
         readAs: String(r['read this as'] ?? '').trim() || null,
+        // Only on rows from event_retargeted.json: the source that overwrote
+        // the event's tag, when, and how.
+        retargetedTo: String(r.retargeted_to ?? '').trim() || null,
+        retargetedOn: isoDay(r.retargeted_on),
+        retargetedBy: String(r.retargeted_by ?? '').trim() || null,
+        retargetNote: String(r.note ?? '').trim() || null,
       }))
     : null;
   // The same leads totalled per setter per event by the pipeline; kept to
@@ -7235,6 +7260,13 @@ export function eventLeads(data, roi = eventRoi(data)) {
   const rows = (data.leadCounts || []).filter(r => (r.medium === 'event' || LEAD_SOURCE_EVENT_VALUES.has(r.source))
     && !/podcast|webinar/i.test(r.source));
   if (!rows.length || !roi) return null;
+  const retargetedNew = new Map();
+  const byCompany = stripeByCompany(data);
+  for (const r of data.eventLeadRows || []) {
+    if (!r.retargetedTo || r.afterEvent !== true || loadedFromList(r)) continue;
+    if (upsellLead({ ...r, customerAt: customerAtEvent(r, r.company ? byCompany(r.company) : null) })) continue;
+    retargetedNew.set(r.source, (retargetedNew.get(r.source) || 0) + 1);
+  }
   const costRows = roi.events.filter(e => e.cost);
   const costFor = source => {
     const bySource = roi.events.find(e => e.source === source && e.cost);
@@ -7261,12 +7293,15 @@ export function eventLeads(data, roi = eventRoi(data)) {
     // apart as tagged ahead of it and counted from the event's date on.
     const ahead = dated && r.eventDate > new Date().toISOString().slice(0, 10);
     const newKnown = dated && !ahead && r.earnedAfter !== null && r.earnedAfter !== undefined;
-    const leads = ahead ? 0 : newKnown ? r.earnedAfter : r.earned;
+    // Lead Counts counts the tags still standing; the new leads whose tag a
+    // later source overwrote are added from their Event Leads rows.
+    const retargeted = newKnown ? retargetedNew.get(mergeSource(r.source)) || 0 : 0;
+    const leads = ahead ? 0 : newKnown ? r.earnedAfter + retargeted : r.earned;
     const spend = e ? e.spend : null;
     const costState = e ? e.costState : null;
     return {
       source: r.source, label: e ? e.label : r.source, eventDate: r.eventDate, month: e ? e.month : null,
-      dated, leads, leadsBasis: ahead ? 'ahead' : newKnown ? 'new' : 'earned', ahead, taggedAhead: ahead ? r.earned : null,
+      dated, leads, retargeted, leadsBasis: ahead ? 'ahead' : newKnown ? 'new' : 'earned', ahead, taggedAhead: ahead ? r.earned : null,
       total: r.total, earned: r.earned, list: r.list,
       before: r.before, after: r.after, customersTotal: r.customersTotal,
       confirmed: r.confirmed, contradicted: r.contradicted, withStripe: r.withStripe, readAs: r.readAs,
@@ -7657,6 +7692,14 @@ const SALES_COUNTED = new Set(['won', 'wonLate', 'wonElsewhere', 'lost', 'sat', 
 export const winInWindow = r => r.won === true && (!r.eventDate || !r.dealCreated
   || (Date.parse(r.dealCreated) - Date.parse(r.eventDate)) / 86400000 <= WIN_WINDOW_MONTHS * 30.5);
 const countedLead = r => (r.afterEvent !== false && !loadedFromList(r)) || reengaged(r);
+// Whether a lead's company was paying going into the event, or had paid
+// before it and stopped. One test for the funnel and for Lead Counts' later
+// retargeted leads, so the two cannot count a different lead.
+function customerAtEvent(r, x) {
+  const going = x && r.eventDate ? mrrGoingInto(x, r.eventDate.slice(0, 7)) : null;
+  return going && going.mrr > 0 ? 'paying' : x && x.firstPaid && r.eventDate && x.firstPaid < r.eventDate.slice(0, 7) ? 'former' : null;
+}
+const upsellLead = row => row.customerAt === 'paying' || (/upsell/i.test(row.conversion || '') && row.customerAt !== 'former');
 export function leadState(r) {
   if (r.afterEvent === false && !reengaged(r)) return r.dealCreated ? 'predates' : 'earlier';
   if (r.afterEvent !== false && loadedFromList(r)) return 'list';
@@ -7706,10 +7749,9 @@ function eventFunnelOf(data, roi) {
     // the event's, so it stays out of the new-customer funnel and its wins.
     const counts = !['earlier', 'predates', 'list'].includes(row.state);
     const x = counts && r.company ? byCompany(r.company) : null;
-    const going = x && r.eventDate ? mrrGoingInto(x, r.eventDate.slice(0, 7)) : null;
-    row.customerAt = going && going.mrr > 0 ? 'paying' : x && x.firstPaid && r.eventDate && x.firstPaid < r.eventDate.slice(0, 7) ? 'former' : null;
+    row.customerAt = customerAtEvent(r, x);
     row.upsellIntent = /upsell/i.test(r.conversion || '');
-    if (counts && (row.customerAt === 'paying' || (row.upsellIntent && row.customerAt !== 'former'))) row.state = 'upsell';
+    if (counts && upsellLead(row)) row.state = 'upsell';
     // Stripe decides a win: a deal marked won whose customer Stripe records as
     // won through another source is not the event's win (ABC Plumbing,
     // Pantheon 2025: won through Powerhouse Consulting).
@@ -7738,6 +7780,8 @@ function eventFunnelOf(data, roi) {
       month: e && e.cost ? e.cost.month : null,
       dated, eventDate: (list.find(r => r.eventDate) || {}).eventDate || null,
       tagged: list.length, produced: dated ? produced.length : null, reengaged: dated ? again.length : null,
+      // Counted leads whose event tag a later source overwrote.
+      retargeted: base.filter(r => r.retargetedTo).length,
       earlier: dated ? byState.earlier + byState.predates : null,
       base: base.length, booked: ratio(booked, base.length), sat: ratio(sat, base.length), won: ratio(won, base.length),
       satToWon: ratio(won, sat), bookedToSat: ratio(base.filter(r => r.bookedBy && r.dealCreated).length, booked),
