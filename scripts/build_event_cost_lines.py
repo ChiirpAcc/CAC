@@ -41,6 +41,7 @@ LABELS = {
     "Build it to Sell it": "Build it to Sell it 2026",
     "Table of Titans (Tony Hoty Mastermind)": "Table of Titans 2027",
     "EGIA EPIC 2027": "EGIA Epic 2027",
+    "Accelerate LIVE 2027 - The Wealthy Contractor": "Wealthy Contractor ACC 2027",
 }
 
 # Attendees as the Event Hub lists them on 13 Oct 2026 (Josh), for events the

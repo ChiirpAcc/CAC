@@ -1,7 +1,7 @@
 {
  "source": "CHIIRP Event Costs.xlsx",
  "olderSource": "CHIIRP Event Costs 2025-26 (QuickBooks).xlsx",
- "built": "2026-11-03",
+ "built": "2026-12-21",
  "note": "Event Hub fees and Ramp card charges matched to each event by the month-end cost run; events before the Event Hub from QuickBooks bills and card charges.",
  "events": [
   {
@@ -18083,10 +18083,10 @@
      "merchant": "Marriott",
      "rampCategory": "Lodging",
      "city": "Phoenix, AZ",
-     "amount": 70.0,
+     "amount": 56.55,
      "label": "Hotel incidentals",
      "confidence": "High",
-     "why": null,
+     "why": "Settled at $56.55 (the Nov 3 pull had a $70.00 pending hold).",
      "source": "Ramp card"
     },
     {
@@ -18167,7 +18167,7 @@
    "basis": "event hub",
    "upcoming": false,
    "pendingTotal": 0,
-   "travelTotal": 946.75
+   "travelTotal": 933.3
   },
   {
    "label": "CCN Elevate 2026",
@@ -18193,7 +18193,7 @@
     "Ryan Peterson",
     "Ryan Fenn"
    ],
-   "notes": "Four Seasons refunds on Oct 8 bring lodging down to $750. Ryan Fenn is listed as attending, but his card shows Utah meals on Sep 29 and Oct 1 and nothing in St. Louis, so no travel is counted for him (his United booking is on the review tab).",
+   "notes": "The Four Seasons charges settled lower than the Nov 3 pending holds and the Oct 8 refunds cancel them in full, so Ramp lodging is $0 (the Event Hub shows $1,683 hotels, so the stay was paid some other way). Ryan Fenn is listed as attending, but his card shows Utah meals on Sep 29 and Oct 1 and nothing in St. Louis, so no travel is counted for him (his United booking is on the review tab).",
    "lines": [
     {
      "date": "2026-08-22",
@@ -18225,10 +18225,10 @@
      "merchant": "Four Seasons",
      "rampCategory": "Lodging",
      "city": "Saint Louis, MO",
-     "amount": 861.26,
+     "amount": 561.26,
      "label": "Lodging",
      "confidence": "High",
-     "why": null,
+     "why": "Settled at $561.26 (Nov 3 pull had an $861.26 pending hold); refunded in full Oct 8.",
      "source": "Ramp card"
     },
     {
@@ -18381,10 +18381,10 @@
      "merchant": "Four Seasons",
      "rampCategory": "Lodging",
      "city": "Saint Louis, MO",
-     "amount": 861.26,
+     "amount": 561.26,
      "label": "Lodging",
      "confidence": "High",
-     "why": null,
+     "why": "Settled at $561.26 (Nov 3 pull had an $861.26 pending hold); refunded in full Oct 8.",
      "source": "Ramp card"
     },
     {
@@ -18393,10 +18393,10 @@
      "merchant": "Four Seasons",
      "rampCategory": "Lodging",
      "city": "Saint Louis, MO",
-     "amount": 430.63,
+     "amount": 280.63,
      "label": "Lodging",
      "confidence": "High",
-     "why": null,
+     "why": "Settled at $280.63 (Nov 3 pull had a $430.63 pending hold); refunded in full Oct 8.",
      "source": "Ramp card"
     },
     {
@@ -18554,7 +18554,7 @@
    "basis": "event hub",
    "upcoming": false,
    "pendingTotal": 0,
-   "travelTotal": 2651.16
+   "travelTotal": 1901.16
   },
   {
    "label": "Pantheon 2026",
@@ -18584,7 +18584,7 @@
     "Garret Clarke",
     "David Fenn"
    ],
-   "notes": "Includes Taylor's Walt Disney World room-block deposits net of refunds ($1,107), plus a $378.08 'Orlando' entertainment charge and Metro Offices charges flagged low confidence.",
+   "notes": "Includes Taylor's Walt Disney World room-block deposits net of refunds ($1,107), plus a $378.08 'Orlando' entertainment charge and a Metro Offices charge flagged low confidence.",
    "lines": [
     {
      "date": "2026-09-17",
@@ -18637,7 +18637,7 @@
     {
      "date": "2026-09-24",
      "owner": "Garret Clarke",
-     "merchant": "Alaska Air Transit",
+     "merchant": "Alaska Airlines",
      "rampCategory": "Airlines",
      "city": "Tulsa, OK",
      "amount": 778.81,
@@ -19003,19 +19003,7 @@
      "amount": 71.68,
      "label": "Other",
      "confidence": "Low",
-     "why": "Metro Offices, Orlando, after the event ended; one of the two charges is still a hold",
-     "source": "Ramp card"
-    },
-    {
-     "date": "2026-10-09",
-     "owner": "Justin Judd",
-     "merchant": "Metro Offices",
-     "rampCategory": "Lodging",
-     "city": "Orlando, FL",
-     "amount": 71.68,
-     "label": "Other",
-     "confidence": "Low",
-     "why": "Metro Offices, Orlando, after the event ended; one of the two charges is still a hold",
+     "why": "Metro Offices, Orlando, after the event ended; one of the two charges is still a hold Ramp now shows only one $71.68 charge; the second (pending) one dropped off.",
      "source": "Ramp card"
     },
     {
@@ -19779,13 +19767,21 @@
      "city": "Eagle Mountain, UT",
      "amount": 18.5,
      "why": "In the Service Titan Pantheon window but doesn't fit it (merchant in Eagle Mountain, UT)"
+    },
+    {
+     "date": "2026-10-09",
+     "owner": "Ryan Fenn",
+     "merchant": "Five Guys",
+     "city": "Lehi, UT",
+     "amount": 9.2,
+     "why": "In the Service Titan Pantheon window but doesn't fit it (merchant in Lehi, UT)"
     }
    ],
    "pending": [],
    "basis": "event hub",
    "upcoming": false,
    "pendingTotal": 0,
-   "travelTotal": 20279.14
+   "travelTotal": 20207.46
   },
   {
    "label": "CertainPath Partner Jam 2026",
@@ -20332,10 +20328,10 @@
      "merchant": "Caesars Palace",
      "rampCategory": "Lodging",
      "city": "Las Vegas, NV",
-     "amount": 887.31,
+     "amount": 587.31,
      "label": "Lodging",
      "confidence": "High",
-     "why": "attendee, in the event's dates and place",
+     "why": "attendee, in the event's dates and place Settled at $587.31 (Nov 3 pull had an $887.31 pending hold).",
      "source": "Ramp card"
     },
     {
@@ -20428,7 +20424,7 @@
    "basis": "event hub",
    "upcoming": false,
    "pendingTotal": 0,
-   "travelTotal": 5749.0
+   "travelTotal": 5449.0
   },
   {
    "label": "Home Service Freedom 2026",
@@ -20475,10 +20471,10 @@
      "merchant": "Mandalay Bay",
      "rampCategory": "Lodging",
      "city": "Las Vegas, NV",
-     "amount": 1131.08,
+     "amount": 845.16,
      "label": "Lodging",
      "confidence": "High",
-     "why": "Mandalay Bay room; two rooms on Blake's card, his and Colton Lingmann's (Colton has only a $15.08 Mandalay charge)",
+     "why": "Mandalay Bay room; two rooms on Blake's card, his and Colton Lingmann's (Colton has only a $15.08 Mandalay charge) Settled at $845.16 (Nov 3 pull had a $1,131.08 pending hold).",
      "source": "Ramp card"
     },
     {
@@ -20487,10 +20483,10 @@
      "merchant": "Mandalay Bay",
      "rampCategory": "Lodging",
      "city": "Las Vegas, NV",
-     "amount": 1131.08,
+     "amount": 831.08,
      "label": "Lodging",
      "confidence": "Medium",
-     "why": "Second Mandalay Bay room on Blake's card, judged to be Colton Lingmann's",
+     "why": "Second Mandalay Bay room on Blake's card, judged to be Colton Lingmann's Settled at $831.08 (Nov 3 pull had a $1,131.08 pending hold).",
      "source": "Ramp card"
     },
     {
@@ -20739,10 +20735,10 @@
      "merchant": "Mandalay Bay",
      "rampCategory": "Lodging",
      "city": "Las Vegas, NV",
-     "amount": 1210.44,
+     "amount": 910.44,
      "label": "Lodging",
      "confidence": "High",
-     "why": "attendee, in the event's dates and place",
+     "why": "attendee, in the event's dates and place Settled at $910.44 (Nov 3 pull had a $1,210.44 pending hold).",
      "source": "Ramp card"
     },
     {
@@ -21003,10 +20999,10 @@
      "merchant": "Mandalay Bay",
      "rampCategory": "Lodging",
      "city": "Las Vegas, NV",
-     "amount": 1191.08,
+     "amount": 916.08,
      "label": "Lodging",
      "confidence": "High",
-     "why": "attendee, in the event's dates and place",
+     "why": "attendee, in the event's dates and place Settled at $916.08 (Nov 3 pull had a $1,191.08 pending hold).",
      "source": "Ramp card"
     },
     {
@@ -21220,15 +21216,23 @@
      "owner": "Ryan Fenn",
      "merchant": "Marriott",
      "city": "Las Vegas, NV",
-     "amount": 1031.67,
-     "why": "Las Vegas Marriott on Nov 2, a later trip, not HSF Freedom 2026 (Oct 26 to 29)"
+     "amount": 963.89,
+     "why": "Las Vegas Marriott on Nov 2, a later trip, not HSF Freedom 2026 (Oct 26 to 29) (settled at $963.89; the Nov 3 pull had a $1,031.67 pending hold)"
+    },
+    {
+     "date": "2026-10-26",
+     "owner": "David Fenn",
+     "merchant": "Luxor Hotel & Casino",
+     "city": "Las Vegas, NV",
+     "amount": 461.09,
+     "why": "Las Vegas hotel during HSF Freedom 2026 and QR Top 500, but David Fenn is not listed as an attendee of either in the Event Hub"
     }
    ],
    "pending": [],
    "basis": "event hub",
    "upcoming": false,
    "pendingTotal": 0,
-   "travelTotal": 9766.35
+   "travelTotal": 8605.43
   },
   {
    "label": "Build it to Sell it 2026",
@@ -21244,20 +21248,432 @@
     "source": "Event Hub, Budget & payment"
    },
    "hubTravel": {
-    "flights": 0.0,
-    "hotels": 0.0,
+    "flights": 1313.0,
+    "hotels": 2027.0,
     "rentalCars": 0.0
    },
-   "flags": "Sponsorship/booth blank. No travel costs entered (travel status: Needs booking)",
-   "attendees": [],
-   "notes": null,
-   "lines": [],
+   "flags": "Updated Dec 21: travel now entered in the app. Booth #53; Ryan Peterson and Blake Fenn attended",
+   "attendees": [
+    "Ryan Peterson",
+    "Blake Fenn"
+   ],
+   "notes": "Flights are the two Delta fares bought together on Nov 3 ($1,313.41; the Event Hub shows $1,313). The Hilton charges total $2,126.83 vs the Event Hub's $2,027 hotels; Ryan Peterson's second Hilton charge ($276.06) is the gap and is marked Medium.",
+   "lines": [
+    {
+     "date": "2026-11-03",
+     "owner": "Blake Fenn",
+     "merchant": "Delta Air Lines",
+     "rampCategory": "Airlines",
+     "city": "Tulsa, OK",
+     "amount": 606.61,
+     "label": "Flights",
+     "confidence": "High",
+     "why": "Bought Nov 3 with Ryan Peterson's fare; the two add to $1,313.41, the Event Hub's $1,313 flights (Delta, out Dec 7, back Dec 9)",
+     "source": "Ramp card"
+    },
+    {
+     "date": "2026-12-07",
+     "owner": "Blake Fenn",
+     "merchant": "Hilton Hotels",
+     "rampCategory": "Lodging",
+     "city": "Hollywood, FL",
+     "amount": 1067.0,
+     "label": "Lodging",
+     "confidence": "High",
+     "why": "Signia by Hilton Diplomat Beach Resort, his Dec 7 to 9 stay",
+     "source": "Ramp card"
+    },
+    {
+     "date": "2026-12-07",
+     "owner": "Blake Fenn",
+     "merchant": "McDonald's",
+     "rampCategory": "Restaurants",
+     "city": "Salt Lake City, UT",
+     "amount": 4.88,
+     "label": "Meals",
+     "confidence": "High",
+     "why": "Salt Lake City airport on his outbound day",
+     "source": "Ramp card"
+    },
+    {
+     "date": "2026-12-07",
+     "owner": "Blake Fenn",
+     "merchant": "The Diplomat Beach Resort",
+     "rampCategory": "Restaurants",
+     "city": "Hollywood, FL",
+     "amount": 6.42,
+     "label": "Meals",
+     "confidence": "High",
+     "why": "Food at the event hotel",
+     "source": "Ramp card"
+    },
+    {
+     "date": "2026-12-07",
+     "owner": "Blake Fenn",
+     "merchant": "Uber",
+     "rampCategory": "Taxi and Rideshare",
+     "city": "San Francisco, CA",
+     "amount": 75.25,
+     "label": "Ground transport",
+     "confidence": "High",
+     "why": "Uber on a travel or event day (Uber lists its head office)",
+     "source": "Ramp card"
+    },
+    {
+     "date": "2026-12-08",
+     "owner": "Blake Fenn",
+     "merchant": "The Diplomat Beach Resort",
+     "rampCategory": "Restaurants",
+     "city": "Hollywood, FL",
+     "amount": 13.91,
+     "label": "Meals",
+     "confidence": "High",
+     "why": "Food at the event hotel",
+     "source": "Ramp card"
+    },
+    {
+     "date": "2026-12-08",
+     "owner": "Blake Fenn",
+     "merchant": "The Diplomat Beach Resort",
+     "rampCategory": "Restaurants",
+     "city": "Hollywood, FL",
+     "amount": 5.35,
+     "label": "Meals",
+     "confidence": "High",
+     "why": "Food at the event hotel",
+     "source": "Ramp card"
+    },
+    {
+     "date": "2026-12-09",
+     "owner": "Blake Fenn",
+     "merchant": "The Diplomat Beach Resort",
+     "rampCategory": "Restaurants",
+     "city": "Hollywood, FL",
+     "amount": 20.33,
+     "label": "Meals",
+     "confidence": "High",
+     "why": "Food at the event hotel",
+     "source": "Ramp card"
+    },
+    {
+     "date": "2026-12-09",
+     "owner": "Blake Fenn",
+     "merchant": "The Diplomat Beach Resort",
+     "rampCategory": "Restaurants",
+     "city": "Hollywood, FL",
+     "amount": 8.56,
+     "label": "Meals",
+     "confidence": "High",
+     "why": "Food at the event hotel",
+     "source": "Ramp card"
+    },
+    {
+     "date": "2026-12-09",
+     "owner": "Blake Fenn",
+     "merchant": "Outback Steakhouse",
+     "rampCategory": "Restaurants",
+     "city": "Dania, FL",
+     "amount": 55.19,
+     "label": "Meals",
+     "confidence": "High",
+     "why": "attendee, in the event's dates and place",
+     "source": "Ramp card"
+    },
+    {
+     "date": "2026-12-09",
+     "owner": "Blake Fenn",
+     "merchant": "Shake Shack",
+     "rampCategory": "Restaurants",
+     "city": "Fort Lauderdale, FL",
+     "amount": 24.52,
+     "label": "Meals",
+     "confidence": "High",
+     "why": "Fort Lauderdale airport on the return day",
+     "source": "Ramp card"
+    },
+    {
+     "date": "2026-12-09",
+     "owner": "Blake Fenn",
+     "merchant": "Uber",
+     "rampCategory": "Taxi and Rideshare",
+     "city": "San Francisco, CA",
+     "amount": 33.98,
+     "label": "Ground transport",
+     "confidence": "High",
+     "why": "Uber on a travel or event day (Uber lists its head office)",
+     "source": "Ramp card"
+    },
+    {
+     "date": "2026-12-09",
+     "owner": "Blake Fenn",
+     "merchant": "Uber",
+     "rampCategory": "Taxi and Rideshare",
+     "city": "San Francisco, CA",
+     "amount": 36.99,
+     "label": "Ground transport",
+     "confidence": "High",
+     "why": "Uber on a travel or event day (Uber lists its head office)",
+     "source": "Ramp card"
+    },
+    {
+     "date": "2026-12-10",
+     "owner": "Blake Fenn",
+     "merchant": "SLC Airport Parking",
+     "rampCategory": "Parking",
+     "city": "Salt Lake City, UT",
+     "amount": 135.0,
+     "label": "Parking",
+     "confidence": "High",
+     "why": "Salt Lake City airport parking, paid on exit after the Dec 9 return flight",
+     "source": "Ramp card"
+    },
+    {
+     "date": "2026-11-03",
+     "owner": "Ryan Peterson",
+     "merchant": "Delta Air Lines",
+     "rampCategory": "Airlines",
+     "city": "Tulsa, OK",
+     "amount": 706.8,
+     "label": "Flights",
+     "confidence": "High",
+     "why": "Bought Nov 3 with Blake Fenn's fare; the two add to $1,313.41, the Event Hub's $1,313 flights (Delta, out Dec 6, back Dec 9)",
+     "source": "Ramp card"
+    },
+    {
+     "date": "2026-12-06",
+     "owner": "Ryan Peterson",
+     "merchant": "Delta Air Lines",
+     "rampCategory": "Airlines",
+     "city": "Atlanta, GA",
+     "amount": 45.0,
+     "label": "Flights",
+     "confidence": "High",
+     "why": "Delta bag fee on his outbound day",
+     "source": "Ramp card"
+    },
+    {
+     "date": "2026-12-06",
+     "owner": "Ryan Peterson",
+     "merchant": "Hilton Hotels",
+     "rampCategory": "Lodging",
+     "city": "Hollywood, FL",
+     "amount": 783.77,
+     "label": "Lodging",
+     "confidence": "High",
+     "why": "Signia by Hilton Diplomat Beach Resort, his Dec 6 to 9 stay",
+     "source": "Ramp card"
+    },
+    {
+     "date": "2026-12-06",
+     "owner": "Ryan Peterson",
+     "merchant": "Hilton Hotels",
+     "rampCategory": "Lodging",
+     "city": "Hollywood, FL",
+     "amount": 276.06,
+     "label": "Lodging",
+     "confidence": "Medium",
+     "why": "Second Hilton charge on his check-in day. With it, Ramp lodging is $2,126.83 vs the Event Hub's $2,027 hotels",
+     "source": "Ramp card"
+    },
+    {
+     "date": "2026-12-06",
+     "owner": "Ryan Peterson",
+     "merchant": "Protein Bar & Kitchen",
+     "rampCategory": "Restaurants",
+     "city": "Salt Lake City, UT",
+     "amount": 19.46,
+     "label": "Meals",
+     "confidence": "High",
+     "why": "Salt Lake City airport on his outbound day",
+     "source": "Ramp card"
+    },
+    {
+     "date": "2026-12-06",
+     "owner": "Ryan Peterson",
+     "merchant": "Uber",
+     "rampCategory": "Taxi and Rideshare",
+     "city": "San Francisco, CA",
+     "amount": 71.97,
+     "label": "Ground transport",
+     "confidence": "High",
+     "why": "Uber on a travel or event day (Uber lists its head office)",
+     "source": "Ramp card"
+    },
+    {
+     "date": "2026-12-07",
+     "owner": "Ryan Peterson",
+     "merchant": "Twin Peaks Restaurant",
+     "rampCategory": "Restaurants",
+     "city": "Hollywood, FL",
+     "amount": 18.5,
+     "label": "Meals",
+     "confidence": "High",
+     "why": "attendee, in the event's dates and place",
+     "source": "Ramp card"
+    },
+    {
+     "date": "2026-12-07",
+     "owner": "Ryan Peterson",
+     "merchant": "The Diplomat Beach Resort",
+     "rampCategory": "Restaurants",
+     "city": "Hollywood, FL",
+     "amount": 18.19,
+     "label": "Meals",
+     "confidence": "High",
+     "why": "Food at the event hotel",
+     "source": "Ramp card"
+    },
+    {
+     "date": "2026-12-07",
+     "owner": "Ryan Peterson",
+     "merchant": "The Diplomat Beach Resort",
+     "rampCategory": "Restaurants",
+     "city": "Hollywood, FL",
+     "amount": 13.91,
+     "label": "Meals",
+     "confidence": "High",
+     "why": "Food at the event hotel",
+     "source": "Ramp card"
+    },
+    {
+     "date": "2026-12-07",
+     "owner": "Ryan Peterson",
+     "merchant": "Uber",
+     "rampCategory": "Taxi and Rideshare",
+     "city": "San Francisco, CA",
+     "amount": 13.94,
+     "label": "Ground transport",
+     "confidence": "High",
+     "why": "Uber on a travel or event day (Uber lists its head office)",
+     "source": "Ramp card"
+    },
+    {
+     "date": "2026-12-07",
+     "owner": "Ryan Peterson",
+     "merchant": "Uber",
+     "rampCategory": "Taxi and Rideshare",
+     "city": "San Francisco, CA",
+     "amount": 19.96,
+     "label": "Ground transport",
+     "confidence": "High",
+     "why": "Uber on a travel or event day (Uber lists its head office)",
+     "source": "Ramp card"
+    },
+    {
+     "date": "2026-12-08",
+     "owner": "Ryan Peterson",
+     "merchant": "The Diplomat Beach Resort",
+     "rampCategory": "Restaurants",
+     "city": "Hollywood, FL",
+     "amount": 41.3,
+     "label": "Meals",
+     "confidence": "High",
+     "why": "Food at the event hotel",
+     "source": "Ramp card"
+    },
+    {
+     "date": "2026-12-08",
+     "owner": "Ryan Peterson",
+     "merchant": "The Diplomat Beach Resort",
+     "rampCategory": "Restaurants",
+     "city": "Hollywood, FL",
+     "amount": 8.03,
+     "label": "Meals",
+     "confidence": "High",
+     "why": "Food at the event hotel",
+     "source": "Ramp card"
+    },
+    {
+     "date": "2026-12-08",
+     "owner": "Ryan Peterson",
+     "merchant": "The Diplomat Beach Resort",
+     "rampCategory": "Restaurants",
+     "city": "Hollywood, FL",
+     "amount": 13.91,
+     "label": "Meals",
+     "confidence": "High",
+     "why": "Food at the event hotel",
+     "source": "Ramp card"
+    },
+    {
+     "date": "2026-12-08",
+     "owner": "Ryan Peterson",
+     "merchant": "The Diplomat Beach Resort",
+     "rampCategory": "Restaurants",
+     "city": "Hollywood, FL",
+     "amount": 14.45,
+     "label": "Meals",
+     "confidence": "High",
+     "why": "Food at the event hotel",
+     "source": "Ramp card"
+    },
+    {
+     "date": "2026-12-09",
+     "owner": "Ryan Peterson",
+     "merchant": "The Diplomat Beach Resort",
+     "rampCategory": "Restaurants",
+     "city": "Hollywood, FL",
+     "amount": 29.16,
+     "label": "Meals",
+     "confidence": "High",
+     "why": "Food at the event hotel",
+     "source": "Ramp card"
+    },
+    {
+     "date": "2026-12-09",
+     "owner": "Ryan Peterson",
+     "merchant": "The Diplomat Beach Resort",
+     "rampCategory": "Restaurants",
+     "city": "Hollywood, FL",
+     "amount": 6.42,
+     "label": "Meals",
+     "confidence": "High",
+     "why": "Food at the event hotel",
+     "source": "Ramp card"
+    },
+    {
+     "date": "2026-12-09",
+     "owner": "Ryan Peterson",
+     "merchant": "Outback Steakhouse",
+     "rampCategory": "Restaurants",
+     "city": "Dania, FL",
+     "amount": 55.19,
+     "label": "Meals",
+     "confidence": "High",
+     "why": "attendee, in the event's dates and place",
+     "source": "Ramp card"
+    },
+    {
+     "date": "2026-12-09",
+     "owner": "Ryan Peterson",
+     "merchant": "Shake Shack",
+     "rampCategory": "Restaurants",
+     "city": "Fort Lauderdale, FL",
+     "amount": 19.6,
+     "label": "Meals",
+     "confidence": "High",
+     "why": "Fort Lauderdale airport on the return day",
+     "source": "Ramp card"
+    },
+    {
+     "date": "2026-12-09",
+     "owner": "Ryan Peterson",
+     "merchant": "Uber",
+     "rampCategory": "Taxi and Rideshare",
+     "city": "San Francisco, CA",
+     "amount": 43.99,
+     "label": "Ground transport",
+     "confidence": "High",
+     "why": "Uber on a travel or event day (Uber lists its head office)",
+     "source": "Ramp card"
+    }
+   ],
    "notCounted": [],
    "pending": [],
    "basis": "event hub",
-   "upcoming": true,
+   "upcoming": false,
    "pendingTotal": 0,
-   "travelTotal": 0
+   "travelTotal": 4313.6
   },
   {
    "label": "Table of Titans 2027",
@@ -21268,8 +21684,40 @@
    "venue": "The Don Cesar",
    "fee": {
     "amount": 7995.0,
-    "paymentStatus": "Unpaid",
+    "paymentStatus": "Paid",
     "what": "Sponsorship",
+    "source": "Event Hub, Budget & payment"
+   },
+   "hubTravel": {
+    "flights": 439.0,
+    "hotels": 1177.0,
+    "rentalCars": 0.0
+   },
+   "flags": "Updated Dec 21: now Paid; travel entered",
+   "attendees": [
+    "Justin Judd (not registered)",
+    "Ryan Fenn (not registered)"
+   ],
+   "notes": null,
+   "lines": [],
+   "notCounted": [],
+   "pending": [],
+   "basis": "event hub",
+   "upcoming": true,
+   "pendingTotal": 0,
+   "travelTotal": 0
+  },
+  {
+   "label": "Wealthy Contractor ACC 2027",
+   "hubName": "Accelerate LIVE 2027 - The Wealthy Contractor",
+   "start": "2027-02-08",
+   "end": "2027-02-10",
+   "location": "West Palm Beach, FL",
+   "venue": "Hilton",
+   "fee": {
+    "amount": 29950.0,
+    "paymentStatus": "Paid",
+    "what": null,
     "source": "Event Hub, Budget & payment"
    },
    "hubTravel": {
@@ -21277,11 +21725,8 @@
     "hotels": 0.0,
     "rentalCars": 0.0
    },
-   "flags": "No travel costs entered (travel status: Needs booking). Sponsorship marked Unpaid",
-   "attendees": [
-    "Justin Judd (not registered)",
-    "Ryan Fenn (not registered)"
-   ],
+   "flags": "New in the app since Nov 3. No travel costs entered yet",
+   "attendees": [],
    "notes": null,
    "lines": [],
    "notCounted": [],
@@ -21300,7 +21745,7 @@
    "venue": "Mandalay Bay Resort & Casino",
    "fee": {
     "amount": 6375.0,
-    "paymentStatus": "Unpaid",
+    "paymentStatus": "Paid",
     "what": null,
     "source": "Event Hub, Budget & payment"
    },
@@ -21309,7 +21754,7 @@
     "hotels": 0.0,
     "rentalCars": 0.0
    },
-   "flags": "Sponsorship/booth blank. No travel costs entered (travel status: Needs booking)",
+   "flags": "Updated Dec 21: now Paid. No travel costs entered yet",
    "attendees": [],
    "notes": null,
    "lines": [],
