@@ -5363,19 +5363,24 @@ export const EVENT_TRAVEL_DECISIONS = {
   'Raising GOATS 2026': { was: 1547, now: 1630.34,
     evidence: 'The card charges matched to it, $1,176.94, and Ryan Fenn’s 18 Mar Delta fare, $453.40: he flew to it (Salt Lake City airport parking 25 Mar, a Scottsdale hotel), and of his two fares before it that one is the round trip to Phoenix. Replaces the $1,839 estimate (22 Oct 2026).' },
   // The October events, measured from the Ramp export of 3 Nov 2026 (the
-  // month-end run): every charge is listed under Proof of cost. They replace
-  // the estimates made while the events were ahead. Ryan Fenn is listed for
-  // both Las Vegas events; he stayed at Mandalay Bay and spoke at HSF, so all
-  // his charges are on HSF.
+  // month-end run), then corrected from the Ramp export of 21 Dec 2026: the
+  // hotel charges still pending on 3 Nov settled lower. Each 'was' is the
+  // figure the Event Costs tab carries from the 3 Nov run. Ryan Fenn is listed
+  // for both Las Vegas events; he stayed at Mandalay Bay and spoke at HSF, so
+  // all his charges are on HSF. David Fenn drove to HSF and stayed at the
+  // Luxor (Josh, 21 Dec 2026).
   'CertainPath Partner Jam 2026': { was: null, now: 5931.49,
     evidence: 'The card charges matched to the event: 14 charges, each listed under Proof of cost with who paid and why it is this event’s (Ramp export of 3 Nov 2026). Replaces the $5,565 estimate.' },
-  'Qualified Remodeler Top 500 2026': { was: null, now: 5749.00,
-    evidence: 'The card charges matched to the event: 34 charges for Justin Judd, Ky Decker and Ryan Peterson, each listed under Proof of cost (Ramp export of 3 Nov 2026). Ryan Fenn’s charges are on Home Service Freedom. Replaces the $6,932 estimate.' },
-  'Home Service Freedom 2026': { was: null, now: 9766.35,
-    evidence: 'The card charges matched to the event: 61 charges, each listed under Proof of cost (Ramp export of 3 Nov 2026), including Ryan Fenn’s, who stayed at Mandalay Bay and spoke here. Replaces the $6,713 estimate.' },
-  // Pantheon's hotel holds settled lower than the Oct 9 export showed them.
-  'Pantheon 2026': { was: 21151, now: 20279.14,
-    evidence: 'The card charges matched to the event: 98 charges, each listed under Proof of cost. The Walt Disney World holds of the Oct 9 export settled lower ($1,224.70 rooms at $1,093.50, $827.40 at $729.00; Ramp export of 3 Nov 2026).' },
+  'Qualified Remodeler Top 500 2026': { was: 5749, now: 5449.00,
+    evidence: 'The card charges matched to the event: 34 charges for Justin Judd, Ky Decker and Ryan Peterson, each listed under Proof of cost. Ryan Fenn’s charges are on Home Service Freedom. Ryan Peterson’s Caesars Palace room settled at $587.31, not the $887.31 hold of 3 Nov (Ramp export of 21 Dec 2026).' },
+  'Home Service Freedom 2026': { was: 9766, now: 9176.46,
+    evidence: 'The card charges matched to the event: 64 charges, each listed under Proof of cost, including Ryan Fenn’s, who stayed at Mandalay Bay and spoke here. The four Mandalay Bay rooms settled $275 to $300 lower each than the holds of 3 Nov; David Fenn’s Luxor stay ($496.01) and his fuel home ($75.02) are added (Ramp export of 21 Dec 2026).' },
+  'Pantheon 2026': { was: 20279, now: 20207.46,
+    evidence: 'The card charges matched to the event: 97 charges, each listed under Proof of cost. The Walt Disney World holds settled lower ($1,224.70 rooms at $1,093.50, $827.40 at $729.00), and a duplicate pending Metro Offices charge ($71.68) dropped off (Ramp export of 21 Dec 2026).' },
+  'CCN Elevate 2026': { was: 2651, now: 1901.16,
+    evidence: 'The card charges matched to the event: 26 charges, each listed under Proof of cost. The Four Seasons rooms settled at $561.26 and $280.63, not the $861.26 and $430.63 holds, and the 8 Oct refunds cancel them in full, so the cards carry no hotel (Ramp export of 21 Dec 2026).' },
+  'Dirty Dozen Retreat 2026': { was: 947, now: 933.30,
+    evidence: 'The card charges matched to the event: 9 charges, each listed under Proof of cost. Justin Judd’s Marriott charge settled at $56.55, not the $70.00 hold (Ramp export of 21 Dec 2026).' },
 };
 
 // Any table keyed by event name is read by the name, or failing that by the
@@ -5704,8 +5709,10 @@ export const EVENT_EXTRA_COSTS = [
   { event: 'CertainPath Partner Jam 2026', month: '2026-10', sponsor: null, travel: null, costState: 'not yet',
     costSource: 'not yet', note: 'Event Hub: CertainPath Connect / Partner Jam, 14 to 16 Oct 2026, Hilton Cancun. '
       + 'No booth fee entered; $2,628 of hotels already booked.' },
-  { event: 'Build it to Sell it 2026', month: '2026-12', sponsor: 7500, travel: null, costState: 'not yet',
-    costSource: 'not yet', note: 'Event Hub (read 3 Nov 2026): 7 to 9 Dec 2026, The Diplomat Beach Resort, Hollywood FL. Fee $7,500, paid. Travel is counted when the event happens.' },
+  { event: 'Build it to Sell it 2026', month: '2026-12', sponsor: 7500, travel: 4313.60, costState: 'settling',
+    costSource: 'recorded, settling', note: 'Event Hub (read 21 Dec 2026): 7 to 9 Dec 2026, The Diplomat Beach Resort, Hollywood FL. Fee $7,500, paid. '
+      + 'Travel $4,313.60 from the Ramp export of 21 Dec 2026: 34 charges for Ryan Peterson and Blake Fenn, each under Proof of cost '
+      + '(flights $1,358.41, Hilton $2,126.83, meals $397.28, Uber $296.08, parking $135). Still settling: charges can arrive for weeks.' },
   // Found in the QuickBooks Transaction Detail export of 19 Oct 2026, on no
   // calendar yet: The Wealthy Contractor (Jered Williams, the Hoorah's
   // organiser) billed a Gold annual sponsorship of its ACC27 for Feb 2027.

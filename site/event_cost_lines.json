@@ -20449,9 +20449,10 @@
     "Colton Lingmann",
     "Blake Fenn",
     "Taylor Roberts",
-    "Ryan Fenn"
+    "Ryan Fenn",
+    "David Fenn"
    ],
-   "notes": "Two Mandalay Bay rooms are on Blake Fenn's card (his and Colton Lingmann's). Taylor Roberts's flight is judged from the Sep 22 Delta fare; Ryan Fenn flew Southwest.",
+   "notes": "Two Mandalay Bay rooms are on Blake Fenn's card (his and Colton Lingmann's). Taylor Roberts's flight is judged from the Sep 22 Delta fare; Ryan Fenn flew Southwest. David Fenn drove (St. George and Cedar City fuel) and stayed at the Luxor; his Lehi fuel on Oct 25 and Costco charges are on the review tab.",
    "lines": [
     {
      "date": "2026-09-22",
@@ -20691,6 +20692,42 @@
      "label": "Parking",
      "confidence": "High",
      "why": "Salt Lake City airport parking on the return day",
+     "source": "Ramp card"
+    },
+    {
+     "date": "2026-10-16",
+     "owner": "David Fenn",
+     "merchant": "Luxor Hotel & Casino",
+     "rampCategory": "Lodging",
+     "city": "Las Vegas, NV",
+     "amount": 34.92,
+     "label": "Lodging",
+     "confidence": "High",
+     "why": "Luxor booking charge ten days ahead; Josh confirmed David Fenn went to HSF Freedom 2026 (21 Dec)",
+     "source": "Ramp card"
+    },
+    {
+     "date": "2026-10-26",
+     "owner": "David Fenn",
+     "merchant": "Luxor Hotel & Casino",
+     "rampCategory": "Lodging",
+     "city": "Las Vegas, NV",
+     "amount": 461.09,
+     "label": "Lodging",
+     "confidence": "High",
+     "why": "Luxor room on the event dates; Josh confirmed David Fenn went to HSF Freedom 2026 (21 Dec)",
+     "source": "Ramp card"
+    },
+    {
+     "date": "2026-10-29",
+     "owner": "David Fenn",
+     "merchant": "Maverik",
+     "rampCategory": "Fuel and Gas",
+     "city": "Cedar City, UT",
+     "amount": 75.02,
+     "label": "Ground transport",
+     "confidence": "High",
+     "why": "Fuel in Cedar City on the drive home from Las Vegas (he drove; no airfare)",
      "source": "Ramp card"
     },
     {
@@ -21220,19 +21257,27 @@
      "why": "Las Vegas Marriott on Nov 2, a later trip, not HSF Freedom 2026 (Oct 26 to 29) (settled at $963.89; the Nov 3 pull had a $1,031.67 pending hold)"
     },
     {
+     "date": "2026-10-25",
+     "owner": "David Fenn",
+     "merchant": "Exxon",
+     "city": "Lehi, UT",
+     "amount": 127.69,
+     "why": "Two Exxon charges ($100.00 + $27.69) at home the day before he drove to HSF Freedom 2026; may be fuel for the drive"
+    },
+    {
      "date": "2026-10-26",
      "owner": "David Fenn",
-     "merchant": "Luxor Hotel & Casino",
-     "city": "Las Vegas, NV",
-     "amount": 461.09,
-     "why": "Las Vegas hotel during HSF Freedom 2026 and QR Top 500, but David Fenn is not listed as an attendee of either in the Event Hub"
+     "merchant": "Costco",
+     "city": "Saint George, UT",
+     "amount": 64.8,
+     "why": "Costco in St. George on his drive to HSF Freedom 2026; not clearly travel"
     }
    ],
    "pending": [],
    "basis": "event hub",
    "upcoming": false,
    "pendingTotal": 0,
-   "travelTotal": 8605.43
+   "travelTotal": 9176.46
   },
   {
    "label": "Build it to Sell it 2026",
