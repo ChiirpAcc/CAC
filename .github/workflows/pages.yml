@@ -31,7 +31,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.retry.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
 
@@ -113,4 +113,18 @@ jobs:
           path: _site
 
       - id: deployment
+        # GitHub sometimes cannot see the artifact yet when this step looks for
+        # it, a fraction of a second after the upload finished ("No artifacts
+        # named github-pages were found"). A first failure is allowed here, and
+        # the retry below decides whether the run fails.
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+
+      - name: Wait before retrying the deploy
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 30
+
+      - id: retry
+        name: Retry the deploy
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v4
