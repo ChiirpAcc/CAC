@@ -1,5 +1,5 @@
 {
-  "pushed_at": "2026-12-26T05:13:05",
+  "pushed_at": "2026-12-27T05:06:13",
   "files": [
     {
       "tab": "Waterfall Summary",
@@ -29,12 +29,12 @@
     {
       "tab": "Customer Waterfall",
       "file": "customer_waterfall.json",
-      "rows": 54343
+      "rows": 54348
     },
     {
       "tab": "Cash Detail",
       "file": "cash_detail.json",
-      "rows": 48953
+      "rows": 48971
     },
     {
       "tab": "Subscription Lifetimes",
