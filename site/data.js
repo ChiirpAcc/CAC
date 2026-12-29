@@ -5338,8 +5338,9 @@ export const EVENT_TRAVEL_DECISIONS = {
     evidence: 'The card and TravelPerk charges matched to the event: 49 charges, each listed under Proof of cost with who paid and why it is this event’s.' },
   'EGIA Epic 2026': { was: 3607, now: 3153.04,
     evidence: 'The card and TravelPerk charges matched to the event: 39 charges, each listed under Proof of cost with who paid and why it is this event’s.' },
-  'RynoX 2026': { was: 2850, now: 4225.13,
-    evidence: 'The card and TravelPerk charges matched to the event: 24 charges, each listed under Proof of cost with who paid and why it is this event’s.' },
+  'RynoX 2026': { was: 2850, now: 5248.42,
+    evidence: 'The card and TravelPerk charges matched to the event: 25 charges, each listed under Proof of cost with who paid and why it is this event’s. '
+      + 'Includes $1,023.29 of sponsor swag from Vista Print, booked to advertising in Dec 2025.' },
   'Lennox Live New Orleans 2026': { was: 5512, now: 5472.41,
     evidence: 'The card and TravelPerk charges matched to the event: 33 charges, each listed under Proof of cost with who paid and why it is this event’s.' },
   'Lennox Live Anaheim 2026': { was: 4223, now: 4500.34,
@@ -7370,14 +7371,20 @@ export const MARKETING_AD_VENDORS = {
   meta: { '2025-09': -178.67, '2025-10': 12.87, '2025-11': 448.39, '2025-12': 2994.63, '2026-01': 3726.98,
     '2026-02': 3081.71, '2026-03': 2787.6, '2026-04': 3102.8, '2026-05': 9344.24, '2026-06': 22048.22,
     '2026-07': 12057.37, '2026-08': 7002.07, '2026-09': 0, '2026-10': 11850.26, '2026-11': 5457.53 },
-  podcast: { '2025-09': 7750, '2025-10': 1500, '2025-11': 1500, '2025-12': 2523.29, '2026-01': 1500,
+  podcast: { '2025-09': 7750, '2025-10': 1500, '2025-11': 1500, '2025-12': 1500, '2026-01': 1500,
     '2026-02': 1500, '2026-03': 1500 },
+  // Podcast fees booked outside advertising, to 6100-08 Content Expense: May
+  // 2026, EOFire $3,500 and To The Point $1,500 (Josh, 29 Dec 2026). Kept
+  // apart so other advertising still ties to the 6100-05 total.
+  podcastElsewhere: { '2026-05': 5000 },
   landing: { '2025-09': 1382.16, '2025-10': 318.83, '2025-11': 318.83, '2025-12': 318.83, '2026-01': 318.83,
     '2026-02': 318.83, '2026-03': 318.83, '2026-04': 318.83 },
   // November 2026 is a credit, larger than the month's other small lines, so
   // that month's other advertising is below zero.
   google: { '2025-09': 34.2, '2026-11': -1135.13 },
-  eventsInAds: { '2025-09': 416.67, '2025-10': 416.67, '2025-11': 416.67, '2025-12': 416.67, '2026-01': 416.67,
+  // December 2025 carries $1,023.29 of Vista Print swag for RynoX 2026, which
+  // the Events tab counts under that event.
+  eventsInAds: { '2025-09': 416.67, '2025-10': 416.67, '2025-11': 416.67, '2025-12': 1439.96, '2026-01': 416.67,
     '2026-02': 416.67, '2026-03': 416.67, '2026-04': 416.67, '2026-05': 416.67, '2026-06': 416.67,
     // From Sep 2026 this is the Grosso University fee alone, spread monthly in
     // the ledger and carried by the Events tab as each session is held.
@@ -7449,13 +7456,14 @@ const SPEND_KIND = {
 };
 
 // Spend that did not buy the customers counted beside it. The podcast money
-// went to Can't Stop The Growth ($6,250) and To The Point ($11,523); every
+// went to Can't Stop The Growth ($6,250), To The Point ($12,000) and EOFire
+// ($3,500); every
 // customer under Podcasts came from Tommy Mello, which has no cost in
 // QuickBooks. The spend stays in the totals, but dividing it by those
 // customers, or reading their revenue as a return on it, says something
 // untrue, so both are left blank (Josh, 29 Dec 2026).
 const SPEND_NOT_LINKED = {
-  'Podcasts': 'The spend was for Can’t Stop The Growth and To The Point. The customers came from Tommy Mello’s '
+  'Podcasts': 'The spend was for Can’t Stop The Growth, To The Point and EOFire. The customers came from Tommy Mello’s '
     + 'podcast and videos, which have no cost in QuickBooks, so no cost per deal or customer and no ROI is shown.',
 };
 
@@ -8874,7 +8882,7 @@ export function marketingReport(data, roi = eventRoi(data)) {
     // than a channel with its own leads, so they stay in other advertising.
     const named = (v.meta[m] || 0) + (v.podcast[m] || 0) + (v.eventsInAds[m] || 0);
     x.spend['Paid social'] = v.meta[m] || 0;
-    x.spend['Podcasts'] = v.podcast[m] || 0;
+    x.spend['Podcasts'] = (v.podcast[m] || 0) + (v.podcastElsewhere[m] || 0);
     x.adsOther = x.adsTotal - named;
   }
   if (roi) {

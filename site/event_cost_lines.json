@@ -13347,6 +13347,19 @@
    "notes": null,
    "lines": [
     {
+     "date": "2025-12-31",
+     "owner": "Alicia Schmaling",
+     "merchant": "Vista Print",
+     "rampCategory": null,
+     "city": null,
+     "amount": 1023.29,
+     "label": "Other",
+     "confidence": "High",
+     "why": "the QuickBooks memo names the event: RYNOx January 2026 sponsor swag",
+     "card": null,
+     "source": "added by hand from QuickBooks"
+    },
+    {
      "date": "2026-02-16",
      "owner": "Garret Clarke",
      "merchant": "Southwest Airlines",
@@ -13888,7 +13901,7 @@
    "pending": [],
    "upcoming": false,
    "pendingTotal": 0,
-   "travelTotal": 4225.13
+   "travelTotal": 5248.42
   },
   {
    "label": "Lennox Live New Orleans 2026",

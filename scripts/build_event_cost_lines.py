@@ -61,6 +61,13 @@ HUB_NOTES = {
 # Cardholders whose matched charges are taken off an event after the cost
 # run; they are listed as reviewed and not counted.
 HUB_EXCLUDE = {"Home Service Hoorah": {"Ryan Fenn": "not part of the Hoorah team (Josh, 13 Oct 2026)"}}
+# Event charges booked outside the travel and tradeshow accounts, so neither
+# workbook lists them. Added here so a rebuild keeps them.
+HAND_LINES = {
+    "RynoX 2026": [("2025-12-31", "Alicia Schmaling", "Vista Print", 1023.29,
+                    "the QuickBooks memo names the event: RYNOx January 2026 sponsor swag")],
+}
+
 # Charges reviewed and not counted that a judgement call counts after all,
 # keyed by the event's label: (date, cardholder, amount, why).
 HUB_INCLUDE = {
@@ -206,6 +213,10 @@ def main(path):
             e["notes"] = " ".join(x for x in (e["notes"], HUB_NOTES[name]) if x)
     for e in events.values():
         e.setdefault("basis", "event hub")
+        for day, who, merchant, amount, why in HAND_LINES.get(e["label"], []):
+            e["lines"].append({"date": day, "owner": who, "merchant": merchant, "rampCategory": None,
+                               "city": None, "amount": amount, "label": "Other", "confidence": "High",
+                               "why": why, "card": None, "source": "added by hand from QuickBooks"})
         e["lines"].sort(key=lambda x: (str(x["owner"]), str(x["date"])))
         # An event still ahead has only pending charges: whatever matched it so
         # far is listed as pending, not as its cost.
