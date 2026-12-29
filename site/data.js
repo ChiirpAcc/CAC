@@ -286,14 +286,20 @@ const SOURCE_MERGE = { '2026 - Wealthy Plumber': '2026 - Home Service Hoorah',
 // They are one event (Hilton Cancun, 14 to 16 Oct 2026); the tagged row is
 // kept and carries the cost (3 Nov 2026).
 const EVENT_ROWS_MERGED = new Set(['Wealthy Plumber 2026', 'CertainPath Connect 2026']);
+// Two labels HubSpot files under partners that are not partners (Josh, 29 Dec
+// 2026). "Tommy Mello" is his podcast and videos: on recorded calls these
+// customers name his content, none a referral. "The Vault" is our own webinar
+// series, on HubSpot's webinar list; "Vault" and "Tool Vault" are its tags.
+const PODCAST_LABELS = new Set(['Tommy Mello']);
+const WEBINAR_LABELS = new Set(['Vault', 'The Vault', 'Tool Vault']);
 const mergeSource = v => { const t = String(v || '').trim(); return SOURCE_MERGE[t] || t || null; };
 function leadMediumOf(source, medium) {
   const name = String(source || '').trim();
   const raw = String(medium || '').trim() || null;
   if (!name) return raw;
   if (LEAD_SOURCE_EVENT_VALUES.has(name)) return 'event';
-  if (/podcast/i.test(name)) return 'podcast';
-  if (/webinar/i.test(name)) return 'webinar';
+  if (/podcast/i.test(name) || PODCAST_LABELS.has(name)) return 'podcast';
+  if (/webinar/i.test(name) || WEBINAR_LABELS.has(name)) return 'webinar';
   return raw;
 }
 
@@ -6753,19 +6759,19 @@ export function eventRoi(data, { promptTagsOnly = false, creditRule = DEFAULT_CR
 // source, because every figure on the tab is a floor by that much.
 export const EVENT_AGES = [3, 6, 12];
 
-// What each way in cost, over the twelve months the QuickBooks export covers
-// (Sep 2025 to Aug 2026). Advertising is 6100-05 by vendor: Facebook and Meta
-// $66,429, three quarters of it from May 2026 on; ClickFunnels $3,614 for
-// landing pages; Google Ads $34. Webinars carry no cost: the partnerships team
+// What each way in cost, over the months QuickBooks is split by vendor (Sep
+// 2025 to Nov 2026). Advertising is 6100-05 by vendor: Facebook and Meta
+// $83,736, four fifths of it from May 2026 on; ClickFunnels $3,614 for
+// landing pages; Google Ads $34, leaving out a $1,135 credit in Nov 2026. Webinars carry no cost: the partnerships team
 // says they usually have none, and QuickBooks has none tied to one (CSTG, which
 // runs "Can't Stop The Growth", was paid $6,250 in Sep 2025 for a quarterly
 // podcast sponsorship, not the webinar). The Tommy Mello podcast has no cost in
 // QuickBooks. Partner channels are paid in revenue share, which is a cost of
 // keeping customers on this page rather than of winning them, so it is not here.
 export const CHANNEL_SPEND = {
-  from: '2025-09', to: '2026-08',
-  digital: { total: 70077, bySource: { Facebook: 66429, Google: 34 },
-    basis: 'Facebook and Meta $66,429, ClickFunnels $3,614, Google Ads $34 (6100-05).' },
+  from: '2025-09', to: '2026-11',
+  digital: { total: 87384, bySource: { Facebook: 83736, Google: 34 },
+    basis: 'Facebook and Meta $83,736, ClickFunnels $3,614, Google Ads $34 (6100-05).' },
   webinar: { total: 0, basis: 'None: usually free, and none in QuickBooks.' },
   podcast: { total: 0, basis: 'None in QuickBooks for the Tommy Mello podcast.' },
 };
@@ -7201,7 +7207,7 @@ export function eventReports(data, options = {}) {
       spend: spendFor ? spendFor.total : null,
       spendBasis: spendFor ? spendFor.basis : null,
       startedInSpendWindow: inSpendWindow,
-      costPerCustomer: spendFor && inSpendWindow ? spendFor.total / inSpendWindow : null,
+      costPerCustomer: spendFor && spendFor.total && inSpendWindow ? spendFor.total / inSpendWindow : null,
       liveNow: ids.filter(id => liveNow.has(id)).length,
       revenuePerMonth: months ? rev / months : null,
       medianFirstMrr: firstMrr.length
@@ -7352,25 +7358,30 @@ export function eventLeads(data, roi = eventRoi(data)) {
 //
 // Spend. QuickBooks 6100-05 Advertising is in the push only as a monthly
 // total, so the vendors inside it are split here from the Transaction Detail
-// export (Sep 2025 to Aug 2026), and whatever the split does not name is
+// export (Sep 2025 to Aug 2026) and the same ledger by vendor for Sep to Nov
+// 2026, and whatever the split does not name is
 // "other advertising", so the categories always add back to the push. Event
 // spend is the Events tab's own cost, by event month; the event fees booked
 // under advertising (Grosso, System Forward) are already in it and are taken
 // out of advertising so nothing counts twice. Partners are paid in revenue
 // share, a cost of keeping customers on this page, so they carry no spend.
 export const MARKETING_AD_VENDORS = {
-  source: 'QuickBooks Transaction Detail by Account, 6100-05, Sep 2025 to Aug 2026',
+  source: 'QuickBooks 6100-05 by vendor, Sep 2025 to Nov 2026',
   meta: { '2025-09': -178.67, '2025-10': 12.87, '2025-11': 448.39, '2025-12': 2994.63, '2026-01': 3726.98,
     '2026-02': 3081.71, '2026-03': 2787.6, '2026-04': 3102.8, '2026-05': 9344.24, '2026-06': 22048.22,
-    '2026-07': 12057.37, '2026-08': 7002.07 },
+    '2026-07': 12057.37, '2026-08': 7002.07, '2026-09': 0, '2026-10': 11850.26, '2026-11': 5457.53 },
   podcast: { '2025-09': 7750, '2025-10': 1500, '2025-11': 1500, '2025-12': 2523.29, '2026-01': 1500,
     '2026-02': 1500, '2026-03': 1500 },
   landing: { '2025-09': 1382.16, '2025-10': 318.83, '2025-11': 318.83, '2025-12': 318.83, '2026-01': 318.83,
     '2026-02': 318.83, '2026-03': 318.83, '2026-04': 318.83 },
-  google: { '2025-09': 34.2 },
+  // November 2026 is a credit, larger than the month's other small lines, so
+  // that month's other advertising is below zero.
+  google: { '2025-09': 34.2, '2026-11': -1135.13 },
   eventsInAds: { '2025-09': 416.67, '2025-10': 416.67, '2025-11': 416.67, '2025-12': 416.67, '2026-01': 416.67,
     '2026-02': 416.67, '2026-03': 416.67, '2026-04': 416.67, '2026-05': 416.67, '2026-06': 416.67,
-    '2026-07': 416.67, '2026-08': 2244.58 },
+    // From Sep 2026 this is the Grosso University fee alone, spread monthly in
+    // the ledger and carried by the Events tab as each session is held.
+    '2026-07': 416.67, '2026-08': 2244.58, '2026-09': 2083.33, '2026-10': 2083.33, '2026-11': 2083.33 },
 };
 
 // Leads and deals by month from HubSpot, read on 5 Oct 2026, until the push
@@ -7435,6 +7446,17 @@ const SPEND_KIND = {
   'Paid social': 'Recurring: ad spend every month',
   'Podcasts': 'Recurring: a monthly sponsorship',
   'Events': 'One-time: a fee and travel per event',
+};
+
+// Spend that did not buy the customers counted beside it. The podcast money
+// went to Can't Stop The Growth ($6,250) and To The Point ($11,523); every
+// customer under Podcasts came from Tommy Mello, which has no cost in
+// QuickBooks. The spend stays in the totals, but dividing it by those
+// customers, or reading their revenue as a return on it, says something
+// untrue, so both are left blank (Josh, 29 Dec 2026).
+const SPEND_NOT_LINKED = {
+  'Podcasts': 'The spend was for Can’t Stop The Growth and To The Point. The customers came from Tommy Mello’s '
+    + 'podcast and videos, which have no cost in QuickBooks, so no cost per deal or customer and no ROI is shown.',
 };
 
 // The categories the tab reports, and how each source falls into one.
@@ -7614,7 +7636,7 @@ export function sourceConfidence(t, detail) {
     medium.push(`${Math.round(generic / t.won * 100)}% of won deals carry a generic label, so which partner or channel is unknown`);
   }
   if (t.hasSpend && (t.category === 'Paid social' || t.category === 'Podcasts')) {
-    medium.push('spend split from a one-off QuickBooks export, Sep 2025 to Aug 2026, not from the pushed ledger');
+    medium.push('spend split by vendor by hand from QuickBooks, Sep 2025 to Nov 2026, not from the pushed ledger');
   }
   const level = low.length ? 'low' : medium.length ? 'medium' : 'high';
   return { level, reasons: [...low, ...medium] };
@@ -9039,18 +9061,21 @@ export function marketingReport(data, roi = eventRoi(data)) {
       : null;
     const created = sum(cat, 'created');
     const ahead = ret.contribution + projected12[cat];
+    // Cost and return only where the spend bought these customers.
+    const linked = !SPEND_NOT_LINKED[cat];
+    const costed = linked ? spend : 0;
     return {
       leadsAllTime, category: cat, spend, leads, created, won, customers,
       wonMrr: live ? sum(cat, 'wonMrr') : null, openedInBulk: live ? sum(cat, 'bulk') : null,
       pausedNow: paused[cat].n, pausedMrr: paused[cat].mrr,
       projected12: projected12[cat],
-      roi12: spend > 0 ? (ahead - spend) / spend : null,
+      roi12: costed > 0 ? (ahead - spend) / spend : null,
       leadToWon: leads > 0 ? won / leads : null,
       openedToWon: created > 0 ? won / created : null,
       wonToCustomer: won > 0 ? customers / won : null,
-      costPerLead: per(spend, leads), costPerWon: per(spend, won), costPerCustomer: per(spend, customers),
-      hasSpend: spend > 0, spendKind: SPEND_KIND[cat] || null, ...ret,
-      net: ret.contribution - spend, roi: spend > 0 ? (ret.contribution - spend) / spend : null };
+      costPerLead: per(costed, leads), costPerWon: per(costed, won), costPerCustomer: per(costed, customers),
+      hasSpend: spend > 0, hasReturn: costed > 0, spendNote: spend > 0 && !linked ? SPEND_NOT_LINKED[cat] : null, spendKind: SPEND_KIND[cat] || null, ...ret,
+      net: linked ? ret.contribution - spend : null, roi: costed > 0 ? (ret.contribution - spend) / spend : null };
   });
   const spendAll = totals.reduce((t, x) => t + x.spend, 0) + byMonth.reduce((t, x) => t + x.adsOther, 0);
   const wonAll = totals.reduce((t, x) => t + x.won, 0);
@@ -9061,7 +9086,7 @@ export function marketingReport(data, roi = eventRoi(data)) {
     const w = byMonth.slice(Math.max(0, i - 2), i + 1);
     return per(w.reduce((t, x) => t + x.spend[cat], 0), w.reduce((t, x) => t + x.won[cat], 0));
   };
-  const paid = ['Paid social', 'Events', 'Podcasts'];
+  const paid = ['Paid social', 'Events', 'Podcasts'].filter(cat => !SPEND_NOT_LINKED[cat]);
   const costPerWon = Object.fromEntries(paid.map(cat => [cat, byMonth.map((x, i) => ({
     month: x.month, single: per(x.spend[cat], x.won[cat]), trailing: trailing(cat, i) }))]));
   // Each source month by month, with spend and return added up as they go,
@@ -9088,7 +9113,7 @@ export function marketingReport(data, roi = eventRoi(data)) {
       credited: credited.reduce((a, e) => a + (e.paid || 0), 0) };
   }
   for (const t of totals) t.confidence = sourceConfidence(t, detail[t.category]);
-  const paidTotals = totals.filter(t => t.hasSpend);
+  const paidTotals = totals.filter(t => t.hasReturn);
   const paidSpend = paidTotals.reduce((t, x) => t + x.spend, 0);
   const paidContribution = paidTotals.reduce((t, x) => t + x.contribution, 0);
   return { months, byMonth, totals, spendAll, wonAll, customersAll, costPerWon, paid, detail,

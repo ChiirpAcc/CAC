@@ -4128,8 +4128,9 @@ function renderMarketingTop(r) {
         + `<span class="muted">${money(t.collected)} collected</span></td>` : '')
       + `<td class="rank-bar-col"><div class="rank-net">${bar(t)}<span class="rank-bar-value">${money(t.contribution)}</span></div>`
         + `<span class="muted">+ ${money(t.projected12)} in the next 12 months, projected</span></td>`
-      + `<td class="n">${t.hasSpend ? `<span class="${cls(t.roi)}">${sp(t.roi)}</span><span class="muted"> to date</span><br>`
-          + `<span class="${cls(t.roi12)}">${sp(t.roi12)}</span><span class="muted"> with 12 more months</span>` : '<span class="muted">no spend</span>'}</td>`
+      + `<td class="n">${t.hasReturn ? `<span class="${cls(t.roi)}">${sp(t.roi)}</span><span class="muted"> to date</span><br>`
+          + `<span class="${cls(t.roi12)}">${sp(t.roi12)}</span><span class="muted"> with 12 more months</span>`
+          : t.spendNote ? `<span class="muted" title="${t.spendNote}">spend was for other shows</span>` : '<span class="muted">no spend</span>'}</td>`
       + `</tr>`).join('')
     + `</tbody></table></div>`
     + `<div class="mkt-key"><span><i class="mkt-key-spend"></i>Spend</span><span><i class="mkt-key-back"></i>Contribution so far</span>`
@@ -4137,7 +4138,7 @@ function renderMarketingTop(r) {
   // Said from the figures: the paid sources by return to date, how much of
   // the youngest one's customers arrived in the last four months, and which
   // rest on so few customers that one more or less moves them.
-  const paidRows = r.totals.filter(t => t.hasSpend).sort((a, b) => b.roi - a.roi);
+  const paidRows = r.totals.filter(t => t.hasReturn).sort((a, b) => b.roi - a.roi);
   const recentShare = t => {
     const c = r.detail[t.category].customers;
     const cut = r.months[Math.max(0, r.months.length - 4)];
@@ -4154,7 +4155,8 @@ function renderMarketingTop(r) {
         + `${sp(youngest.roi12)}. ` : '')
     + (thin.length ? thin.map(t => `The ${t.category.toLowerCase()} figure rests on ${fmt.int(t.customers)} customer${t.customers === 1 ? '' : 's'}`).join('; ')
       + ', so one customer more or less moves it a long way. ' : '')
-    + 'Sources with no direct spend show their return without an ROI.';
+    + 'Sources with no direct spend show their return without an ROI. '
+    + r.totals.filter(t => t.spendNote).map(t => `${t.category}: ${t.spendNote}`).join(' ');
 
   // Funnels, one card per source with leads or deals.
   const step = (label, n, rate, extra = '') => `<div class="mkt-step"><span class="mkt-step-n">${int(n)}</span>`
@@ -4214,7 +4216,7 @@ function renderSourcePage(cat) {
     + kpi('Deals won', int(t.won), t.costPerWon ? `${money(t.costPerWon)} each` : `${int(t.created)} opened`)
     + kpi('Paying customers', int(t.customers), `${int(t.liveNow)} still live · ${money(t.mrrNow)} MRR`)
     + kpi('Contribution so far', money(t.contribution), `${money(t.collected)} collected`)
-    + (t.hasSpend ? kpi('ROI to date', sp(t.roi), '', tone(t.roi)) + kpi('ROI with 12 more months', sp(t.roi12), 'projected', tone(t.roi12))
+    + (t.hasReturn ? kpi('ROI to date', sp(t.roi), '', tone(t.roi)) + kpi('ROI with 12 more months', sp(t.roi12), 'projected', tone(t.roi12))
       : kpi('Next 12 months', money(t.projected12), 'projected contribution', 'pos'));
   const funnel = fact('Leads', t.leads ? int(t.leads) : '–', t.leads ? 'contacts by first arrival' : '')
     + fact('Deals opened', int(t.created), t.openedInBulk ? `${int(t.openedInBulk)} in bulk loads` : '')
@@ -4244,7 +4246,7 @@ function renderSourcePage(cat) {
       + `</tbody></table></div><p class="ev-note">Leads are contacts by how HubSpot says they first arrived, with the `
       + `drill-down after the colon; deals are by the deal’s lead source, or its sub-source where one is set. `
       + `Form and meeting links are grouped.${cat === 'Webinars' ? ' The Revenue Optimization Lab is a webinar series, '
-        + 'so its invitations and its "LAB" deals are counted here.' : ''}</p></section>`
+        + 'so its invitations and its "LAB" deals are counted here, and so is The Vault, tagged "Vault" or "Tool Vault".' : ''}</p></section>`
     : '';
   // One row per webinar, once the pipeline pushes the Webinars tab.
   const webinarRows = cat === 'Webinars' && data.webinars ? [...data.webinars]
@@ -4266,8 +4268,8 @@ function renderSourcePage(cat) {
     + `<header class="ev-hero"><h2>${cat}</h2><div class="ev-chips">${confidenceChip(t.confidence)}<span class="ev-chip">${span}</span>`
     + `<span class="ev-chip">${t.hasSpend ? (t.spendKind || 'mixed') : 'No direct spend'}</span></div></header>`
     + `<div class="ev-kpis">${kpis}</div>`
-    + `<section class="ev-panel"><h3>${t.hasSpend ? 'Money back against spend' : 'Money back'}</h3><div class="plot" id="source-curve"></div>`
-    + `<p class="ev-note">${t.hasSpend ? 'Spend and the contribution from the customers this source brought, each added up month by month. '
+    + `<section class="ev-panel"><h3>${t.hasReturn ? 'Money back against spend' : 'Money back'}</h3><div class="plot" id="source-curve"></div>`
+    + `<p class="ev-note">${t.spendNote ? `${t.spendNote} ` : ''}${t.hasReturn ? 'Spend and the contribution from the customers this source brought, each added up month by month. '
       + 'The gap closing is the source paying for itself.' : 'Contribution from the customers this source brought, added up month by month.'}</p></section>`
     + `<section class="ev-panel"><h3>Month by month</h3><div class="plot" id="source-monthly"></div></section>`
     + (paidSocial ? `<section class="ev-panel"><h3>What a lead costs</h3><div class="plot" id="source-cpl"></div>`
@@ -4285,10 +4287,10 @@ function renderSourcePage(cat) {
   multiLineChart($('source-curve'), {
     labels, yMin: 0, yFormat: v => fmt.money(v), yTitle: 'Added up from the first month',
     series: [
-      ...(t.hasSpend ? [{ label: 'Spend', colour: INK.negative, values: d.monthly.map(x => x.cumSpend) }] : []),
+      ...(t.hasReturn ? [{ label: 'Spend', colour: INK.negative, values: d.monthly.map(x => x.cumSpend) }] : []),
       { label: 'Contribution back', colour: INK.positive, values: d.monthly.map(x => x.cumContribution) },
     ],
-    describe: i => `<strong>${labels[i]}</strong>` + (t.hasSpend ? `<span>Spent ${money(d.monthly[i].cumSpend)}</span>` : '')
+    describe: i => `<strong>${labels[i]}</strong>` + (t.hasReturn ? `<span>Spent ${money(d.monthly[i].cumSpend)}</span>` : '')
       + `<span>Back ${money(d.monthly[i].cumContribution)}</span>`,
   });
   multiLineChart($('source-monthly'), {
@@ -5099,7 +5101,7 @@ function renderMarketing() {
     '<thead><tr><th>Month</th>' + cats.map(c => `<th class="n">${c}</th>`).join('')
     + '<th class="n">Spend</th></tr></thead><tbody>'
     + r.byMonth.map(x => `<tr><td>${fmt.monthLabel(x.month)}</td>`
-      + cats.map(c => `<td class="n">${int(x.won[c])}${x.spend[c] && x.won[c]
+      + cats.map(c => `<td class="n">${int(x.won[c])}${x.spend[c] && x.won[c] && !(cat(c) || {}).spendNote
           ? `<br><span class="muted">${money(x.spend[c] / x.won[c])} each</span>` : ''}</td>`).join('')
       + `<td class="n">${money(MARKETING_CATEGORIES.reduce((s, c) => s + (x.spend[c] || 0), 0) + x.adsOther)}</td></tr>`).join('')
     + '</tbody>';
@@ -5122,7 +5124,7 @@ function renderMarketing() {
           + `${money(t.oneTime)} one-time</span></td>`
         + `<td class="n">${money(t.collected)}</td>`
         + `<td class="n">${money(t.contribution)}</td>`
-        + `<td class="n"><span class="${t.net < 0 ? 'notviable' : 'held'}">${t.net < 0 ? '−' : '+'}${fmt.money(Math.abs(t.net))}</span></td>`
+        + `<td class="n">${t.net === null ? '–' : `<span class="${t.net < 0 ? 'notviable' : 'held'}">${t.net < 0 ? '−' : '+'}${fmt.money(Math.abs(t.net))}</span>`}</td>`
         + `<td class="n">${t.roi === null ? '–' : `<span class="${t.roi < 0 ? 'notviable' : 'held'}">${sp(t.roi)}</span>`}</td>`
         + `<td class="n">${int(t.liveNow)}<br><span class="muted">${money(t.mrrNow)} MRR</span>`
         + `${t.pausedNow ? `<br><span class="muted">${fmt.int(t.pausedNow)} on a coupon, ${money(t.pausedMrr)} paused</span>` : ''}</td>`
@@ -5131,8 +5133,8 @@ function renderMarketing() {
     const paidCats = r.totals.filter(t => t.hasSpend);
     $('mkt-summary-finding').innerHTML = paidCats.map(t => `<strong>${t.category}</strong> cost ${money(t.spend)} `
       + `(${(t.spendKind || 'mixed').split(':')[0].toLowerCase()}) and returned ${money(t.contribution)} of contribution `
-      + `from ${qtyM(t.customers, 'paying customer')} so far, ${sp(t.roi)} on spend, with ${money(t.mrrNow)} a month still `
-      + `coming in.`).join(' ');
+      + `from ${qtyM(t.customers, 'paying customer')} so far, ${t.hasReturn ? `${sp(t.roi)} on spend, ` : ''}with ${money(t.mrrNow)} a month still `
+      + `coming in.${t.spendNote ? ` ${t.spendNote}` : ''}`).join(' ');
     $('mkt-summary-note').textContent =
       'Billed so far is everything the customers who started paying in these months have been billed since: '
       + 'recurring is the subscription and its usage, one-time is set-up, one-off and pass-through charges. '
@@ -5153,7 +5155,7 @@ function renderMarketing() {
     + 'with no payroll. It is not the cost per new logo on the Every chart tab (charts 26 and 27), which counts every '
     + 'acquisition line including sales payroll and is several times higher. '
     + 'Spend: Meta and podcast sponsorships are split out of QuickBooks 6100-05 Advertising by vendor; '
-    + 'everything else in it, ClickFunnels landing pages and $34 of Google Ads included, is other advertising, so the categories add '
+    + 'everything else in it, ClickFunnels landing pages and Google Ads included, is other advertising, so the categories add '
     + 'back to the ledger. Event spend is the Events tab’s cost for each event, in its month, including '
     + 'travel; event fees booked under advertising are counted there once. Webinars, website, search and '
     + 'partners carry no direct spend; partners are paid in revenue share, which this page counts as a cost '
@@ -6952,7 +6954,8 @@ function renderEvents() {
       + (() => {
           const dig = ch.find(c => c.key === 'digital');
           return dig && dig.costPerCustomer
-            ? `Digital cost ${fmt.money(dig.spend)} in advertising over the twelve months, almost all of it `
+            ? `Digital cost ${fmt.money(dig.spend)} in advertising from ${fmt.monthLabel(CHANNEL_SPEND.from)} to `
+              + `${fmt.monthLabel(CHANNEL_SPEND.to)}, almost all of it `
               + `Facebook, against ${fmt.int(dig.startedInSpendWindow)} digital customers who started in those `
               + `months, ${fmt.money(dig.costPerCustomer)} each; webinars and the podcast carry no recorded cost.`
             : 'Webinars and the podcast carry no recorded cost.';
@@ -6966,7 +6969,7 @@ function renderEvents() {
     + 'their paying months. Spend is QuickBooks advertising (6100-05) by vendor for digital; webinars and '
     + 'the podcast have none; events are costed in the tables above; partners are paid in revenue share, '
     + 'which this page counts as a cost of keeping customers, so their row carries none. Per new customer '
-    + 'divides the spend by the tagged customers who started in the same twelve months, so with '
+    + 'divides the spend by the tagged customers who started in the same months, so with '
     + (untaggedShare === null ? 'some' : `about ${pct(untaggedShare)} of live`) + ' customers untagged it '
     + 'is a ceiling, not a cost.';
 
