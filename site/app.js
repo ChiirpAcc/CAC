@@ -6464,7 +6464,7 @@ function renderEvents() {
     + 'Lead sources named as a webinar or a podcast are counted under those channels even where the '
     + 'pipeline marks them as events, and podcasts are not costed here: they are bought separately. '
     + `QuickBooks sponsorship lines that belong to no event on the calendar are in no row, about `
-    + `${fmt.money(unassigned)} over the year: `
+    + `${fmt.money(unassigned)} from Sep 2025 to Nov 2026: `
     + EVENT_UNASSIGNED_QB.map(x => `${x.what}, ${x.approximate ? 'about ' : ''}${fmt.money(x.amount)} (${x.months})`).join('; ')
     + '.';
 

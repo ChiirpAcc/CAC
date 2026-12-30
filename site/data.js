@@ -5401,11 +5401,13 @@ const byEventName = (table, name, month) => {
   return key ? table[key] : null;
 };
 
-// 6100-07 sponsorship lines in the QuickBooks export (Sep 2025 to Aug 2026)
+// 6100-07 sponsorship lines in QuickBooks (Sep 2025 to Nov 2026)
 // that belong to no event on the Event Costs tab, so they are in no figure on
 // the Events tab. Listed so the tab's total can be read against the ledger.
 export const EVENT_UNASSIGNED_QB = [
-  { what: 'SOLA Group sponsorship media', months: 'Aug 2026', amount: 10000 },
+  // Left out of the events on purpose: nobody owns it, and it has no tag and
+  // no Event Hub record (Josh, 18 Dec 2026).
+  { what: 'Howard Partridge business planning event', months: 'Nov 2026', amount: 10000 },
   { what: 'Utah Plumbing and Heating Contractors golf sponsorship', months: 'Aug 2026', amount: 876 },
   { what: 'Booth materials and printing across the year', months: 'Sep 2025 to Aug 2026', amount: 8700, approximate: true },
 ];
@@ -5456,10 +5458,10 @@ export const EVENT_FEE_DECISIONS = [
       + 'the planning sheet was not paid.' },
   { event: 'CertainPath Partner Jam 2026', was: null, now: 0, confidence: 'strong',
     evidence: 'The Event Hub records the sponsorship as covered: "Costs will be travel only".' },
-  { event: 'Qualified Remodeler Top 500 2026', was: 0, now: 20000, confidence: 'strong',
-    evidence: 'SOLA Group, publisher of Qualified Remodeler, billed a $20,000 Gold Sponsorship for the period of '
-      + 'October 2026 on 19 Aug 2026; Top 500 Live is 26-28 Oct 2026. SOLA\'s separate $10,000 of sponsorship '
-      + 'media (Aug 2026) stays unassigned. Josh confirmed the $20,000 (13 Oct 2026).' },
+  { event: 'Qualified Remodeler Top 500 2026', was: 20000, now: 30000, confidence: 'strong',
+    evidence: 'SOLA Group, publisher of Qualified Remodeler, billed a $20,000 Gold Sponsorship and $10,000 of '
+      + 'sponsorship media on 19 Aug 2026, one invoice (1634-M), for Top 500 Live of 26-28 Oct 2026. The media '
+      + 'counts as part of the fee, as it does on the events workbook (Josh, 21 Dec 2026).' },
   { event: 'Network ST Event', was: 0, now: 3660, confidence: 'moderate',
     evidence: 'Home First Services billed $3,660 of "Event Costs Australia" for Oct and Nov 2025 (expensed '
       + '$1,830 a month); Network ST, Oct 27-28 2025, is the only event in Australia then. The bill answers '

@@ -55,6 +55,7 @@ HUB_ATTENDEES = {
 }
 # Judgement calls about attendees made after the cost run.
 HUB_NOTES = {
+    "Qualified Remodeler Top 500": "SOLA's invoice 1634-M also carries $10,000 of sponsorship media, counted as part of the fee: $30,000 in all (Josh, 21 Dec 2026).",
     "Home Service Hoorah": "Ryan Fenn's charges are not counted: he was not part of the Hoorah team (Josh, 13 Oct 2026), "
                            "though the cost run had matched $3,451.73 of his to it.",
 }
