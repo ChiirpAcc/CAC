@@ -22,6 +22,8 @@ import re
 import sys
 from pathlib import Path
 
+import rp_sets
+
 DATA = Path(__file__).resolve().parent.parent / "data"
 LIVE_EVENTS = {"new", "reactivation", "flat", "expansion", "contraction"}
 
@@ -866,7 +868,23 @@ def main():
     return finish()
 
 
+def check_rp_sets():
+    """The RP tab's list against its own counting rules (scripts/rp_sets.py)."""
+    try:
+        book = json.loads(rp_sets.PATH.read_text(encoding="utf-8"))
+        errors, warnings = rp_sets.problems(book)
+    except (OSError, ValueError, KeyError, TypeError) as problem:
+        report("error", "RP tab", f"site/rp_sets.json could not be checked: {problem!r}")
+        return
+    for message in errors:
+        report("error", "RP tab", message)
+    if warnings:
+        report("warning", "RP tab", f"{len(warnings)} meetings are past their date with no result read: "
+               + "; ".join(warnings))
+
+
 def finish():
+    check_rp_sets()
     errors = [f for f in findings if f["level"] == "error"]
     warnings = [f for f in findings if f["level"] == "warning"]
     # Notes record a check that passed in a way worth stating, so a reader can

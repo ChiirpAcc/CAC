@@ -6,7 +6,9 @@ on:
     paths:
       - 'data/**'
       - 'site/data.js'
+      - 'site/rp_sets.json'
       - 'scripts/validate_data.py'
+      - 'scripts/rp_sets.py'
       - 'scripts/audit_attribution.mjs'
       - '.github/workflows/validate-data.yml'
   workflow_dispatch:

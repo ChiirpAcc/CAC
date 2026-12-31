@@ -4869,8 +4869,9 @@ function costProofPanel(e, { bar = '', facts = '', extraFacts = '', notes = '' }
 
 // The RP tab (Josh, 26 Oct 2026): Ryan Peterson only, every set he made and
 // every demo it reached, by name, each linked to its HubSpot record. From
-// site/rp_sets.json, a dated pull of HubSpot contacts whose Setter is Ryan
-// Peterson (every source, not only events), each with the first
+// site/rp_sets.json, a dated read of HubSpot changed only by
+// scripts/rp_sets.py: his own sets from every source, plus every demo
+// FieldEdge or FieldPulse sent (Josh, 31 Dec 2026), each with the first
 // new-business deal on it: HubSpot opens a deal once a demo is held, so that
 // deal is the demo completed.
 let rpSets = null;
@@ -4897,8 +4898,8 @@ function renderRP() {
     $('rp-months').addEventListener('change', () => { st.months = Number($('rp-months').value) || 6; renderRP(); });
     $('rp-download').addEventListener('click', () => {
       const cell = v => (v === null || v === undefined ? '' : /[",\n]/.test(String(v)) ? `"${String(v).replace(/"/g, '""')}"` : String(v));
-      const text = ['set_on,set_date_from,company,source,hubspot_contact,demo_completed_on,ran_by,outcome,hubspot_deal,demo_check']
-        .concat(all.map(x => [x.setOn, x.setBasis, x.company, x.source, hubspotContactUrl(x.contactId), x.demo ? x.demo.on : '',
+      const text = ['set_on,set_date_from,company,source,counted_by,hubspot_contact,demo_completed_on,ran_by,outcome,hubspot_deal,demo_check']
+        .concat(all.map(x => [x.setOn, x.setBasis, x.company, x.source, [x.countedBy, x.sentBy].filter(Boolean).join(': '), hubspotContactUrl(x.contactId), x.demo ? x.demo.on : '',
           x.demo ? x.demo.ranBy : '', x.demo ? x.demo.outcome : '', x.demo && x.demo.dealId ? hubspotDealUrl(x.demo.dealId) : '', x.sitCheck || (x.demo && x.demo.note) || ''].map(cell).join(','))).join('\n');
       const url = URL.createObjectURL(new Blob([text], { type: 'text/csv;charset=utf-8' }));
       const a = document.createElement('a');
@@ -4923,22 +4924,29 @@ function renderRP() {
   const demos = sets.filter(x => x.demo).sort((a, b) => b.demo.on.localeCompare(a.demo.on));
   const reached = sets.filter(x => x.demo);
   const wonish = o => o === 'won' || o === 'later won';
+  // A deal lost and won again later is worth the later deal, not the lost one.
+  const dealAmount = d => (d.outcome === 'later won' ? d.laterWonAmount : d.amount) || null;
+  const today = new Date().toLocaleDateString('en-CA');
   const pc = (n, d) => (d ? fmt.pct(n / d, 0) : '–');
   const kpi = (k, v, sub = '') => `<div class="ev-kpi"><span class="ev-kpi-label">${k}</span>`
     + `<span class="ev-kpi-value">${v}</span>${sub ? `<span class="ev-kpi-sub">${sub}</span>` : ''}</div>`;
-  $('rp-period').innerHTML = `<strong>${label}.</strong> From HubSpot, checked ${rpSets.checked}: contacts whose Setter is Ryan Peterson, from every source, every FieldPulse referral (his channel, whoever HubSpot names as Setter), and demos whose deal names him as Setter. A contact counts in the period it was created or set; an older one counts again only when retargeted at an event in the period, `
-    + `and a set made from an event counts only if he was at it.${(rpSets.leftOut || []).length ? ` Left out: ${rpSets.leftOut.map(x => `${x.company} (${x.why})`).join('; ')}.` : ''}`;
+  // The rules come from the file, which scripts/rp_sets.py holds the list to,
+  // so the page cannot describe a different count from the one it shows.
+  $('rp-period').innerHTML = `<strong>${label}.</strong> From HubSpot, checked ${rpSets.checked}. What counts: ${(rpSets.rules || []).join(' ')}`
+    + `${(rpSets.waiting || []).length ? ` <strong>Not counted until there is proof FieldEdge sent them:</strong> ${rpSets.waiting.map(x => `${x.company} (${quarterOfDay(x.setOn)})`).join(', ')}.` : ''}`
+    + `${(rpSets.leftOut || []).length ? ` Left out: ${rpSets.leftOut.map(x => `${x.company} (${x.why})`).join('; ')}.` : ''}`;
   $('rp-kpis').innerHTML =
-    kpi('Sets', fmt.int(sets.length), 'contacts he set in the period')
+    kpi('Sets', fmt.int(sets.length), 'Ryan’s sets, and FieldEdge and FieldPulse referrals, in the period')
     + kpi('Demos completed', fmt.int(demos.length), 'from the period’s sets, held so far')
     + (sets.some(x => x.meeting)
       ? (() => { const n = o => sets.filter(x => x.meeting && x.meeting.outcome === o).length; const held = n('completed'), noShow = n('no-show');
+        const unread = sets.filter(x => x.meeting && x.meeting.outcome === 'upcoming' && x.meeting.on < today).length;
         return kpi('Show rate', pc(held, held + noShow), `${fmt.int(held)} held of the ${fmt.int(held + noShow)} meetings already due `
-          + `(${fmt.int(sets.length)} sets, less ${fmt.int(n('upcoming'))} still ahead and ${fmt.int(n('cancelled'))} cancelled); ${fmt.int(noShow)} no-shows. `
+          + `(${fmt.int(sets.length)} sets, less ${fmt.int(n('upcoming') - unread)} still ahead${unread ? `, ${fmt.int(unread)} past their date with the result not read yet` : ''} and ${fmt.int(n('cancelled'))} cancelled); ${fmt.int(noShow)} no-shows. `
           + `Meetings still ahead are left out until their date passes, so this rate will move.`); })()
       : kpi('Show rate', pc(reached.length, sets.length), `${fmt.int(reached.length)} of the period\u2019s ${fmt.int(sets.length)} sets reached a demo. Counted against every set: meeting outcomes are read from Q4 2026, so earlier periods use this basis`))
     + kpi('Won', fmt.int(demos.filter(x => wonish(x.demo.outcome)).length),
-      `of the period\u2019s ${fmt.int(demos.length)} demos · ${fmt.int(demos.filter(x => x.demo.outcome === 'open').length)} still open`);
+      `${fmt.money(demos.filter(x => wonish(x.demo.outcome)).reduce((s, x) => s + (dealAmount(x.demo) || 0), 0))} in won deal amounts, of the period\u2019s ${fmt.int(demos.length)} demos · ${fmt.int(demos.filter(x => x.demo.outcome === 'open').length)} still open`);
   const outcomeCell = o => (o === 'won' ? '<span class="pos">won</span>' : o === 'later won' ? '<span class="pos">lost, then won</span>'
     : o === 'held, upsell' ? 'held; upsell of an existing customer'
     : o === 'held, no deal' ? 'held; no new-business deal yet'
@@ -4948,7 +4956,7 @@ function renderRP() {
     : x.setBasis === 'deal setter' ? '<br><span class="muted">demo date; the deal names him as setter</span>' : ''}`;
   $('rp-sets').innerHTML = !sets.length ? '<tbody><tr><td class="muted">No sets in this period.</td></tr></tbody>'
     : '<thead><tr><th>Set</th><th>Company (HubSpot contact)</th><th>Source</th><th>Demo completed</th><th>Outcome</th></tr></thead><tbody>'
-      + sets.map(x => `<tr><td>${dateCell(x)}</td><td>${company(x)}</td><td>${x.source || '<span class="muted">not recorded</span>'}</td>`
+      + sets.map(x => `<tr><td>${dateCell(x)}</td><td>${company(x)}</td><td>${x.source || '<span class="muted">not recorded</span>'}${x.sentBy ? `<br><span class="muted">${x.sentBy}</span>` : ''}</td>`
         + `<td>${x.demo ? (x.demo.dealId ? extLink(hubspotDealUrl(x.demo.dealId), x.demo.on) : `${x.demo.on}${x.demo.note ? `<br><span class="muted">${x.demo.note}</span>` : ''}`)
           : x.meeting ? `<span class="muted">${x.meeting.outcome === 'no-show' ? `no-show: meeting on ${x.meeting.on}, ${x.meeting.shown}`
             : x.meeting.outcome === 'cancelled' ? `cancelled: ${x.meeting.shown}` : `booked for ${x.meeting.on}${x.meeting.shown !== 'Scheduled' ? `; ${x.meeting.shown}` : ''}`}</span>`
@@ -4960,7 +4968,7 @@ function renderRP() {
       + demos.map(x => `<tr><td>${x.demo.on}</td><td>${company(x)}</td><td>${x.demo.dealId ? extLink(hubspotDealUrl(x.demo.dealId), 'Open deal') : `<span class="muted">${x.demo.outcome === 'held, upsell' ? 'no deal (upsell)' : 'no deal yet'}</span>`}`
         + `${x.demo.laterWonDealId ? `<br>${extLink(hubspotDealUrl(x.demo.laterWonDealId), 'Won deal')}` : ''}</td>`
         + `<td>${x.setOn || '–'}</td><td>${outcomeCell(x.demo.outcome)}</td>`
-        + `<td class="n">${x.demo.amount ? fmt.money(x.demo.amount) : '–'}</td></tr>`).join('')
+        + `<td class="n">${dealAmount(x.demo) ? fmt.money(dealAmount(x.demo)) : '–'}</td></tr>`).join('')
       + '</tbody>';
   // Every quarter: its sets, and the demos and wins that came from them.
   const qs = [...new Set(all.map(x => quarterOfDay(x.countIn || x.setOn)).filter(Boolean))].sort().reverse().slice(0, 8);

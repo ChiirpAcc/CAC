@@ -1,9 +1,352 @@
 {
- "checked": "2026-12-11",
+ "checked": "2026-12-31",
  "setter": "Ryan Peterson",
  "portal": "23947290",
- "note": "HubSpot contacts whose Setter is Ryan Peterson, every source, and every FieldPulse referral (his channel, whoever HubSpot names as Setter), plus demos whose deal names him as Setter; each demo is the first new-business deal on the contact, which HubSpot opens once the demo is held. Company names and record ids only.",
+ "note": "Changed only through scripts/rp_sets.py, which holds the list to these rules. Each demo is the first new-business deal on the contact, which HubSpot opens once the demo is held. Company names and record ids only.",
+ "rules": [
+  "Every contact or deal whose Setter in HubSpot is Ryan Peterson, from any source.",
+  "Every demo FieldEdge sent us, whoever HubSpot names as Setter. A company that only uses FieldEdge does not count.",
+  "Every FieldPulse referral, whoever HubSpot names as Setter.",
+  "A set made from an event counts only if Ryan was at it. An older contact counts again only when it comes back through an event, a partner or a new booking.",
+  "A past meeting still marked Scheduled with no deal is a no-show."
+ ],
+ "totals": {
+  "2026 Q4": {
+   "sets": 110,
+   "held": 68,
+   "won": 19,
+   "wonAmount": 21467
+  },
+  "2026 Q3": {
+   "sets": 8,
+   "held": 4,
+   "won": 0,
+   "wonAmount": 0
+  },
+  "2026 Q2": {
+   "sets": 22,
+   "held": 7,
+   "won": 0,
+   "wonAmount": 0
+  },
+  "2026 Q1": {
+   "sets": 27,
+   "held": 6,
+   "won": 3,
+   "wonAmount": 5000
+  },
+  "2025 Q4": {
+   "sets": 16,
+   "held": 12,
+   "won": 4,
+   "wonAmount": 3599
+  },
+  "2025 Q3": {
+   "sets": 40,
+   "held": 36,
+   "won": 4,
+   "wonAmount": 3498
+  },
+  "2025 Q2": {
+   "sets": 25,
+   "held": 23,
+   "won": 2,
+   "wonAmount": 1430
+  },
+  "2025 Q1": {
+   "sets": 23,
+   "held": 22,
+   "won": 6,
+   "wonAmount": 3652.5
+  },
+  "2024 Q4": {
+   "sets": 20,
+   "held": 19,
+   "won": 6,
+   "wonAmount": 4100
+  },
+  "2024 Q3": {
+   "sets": 1,
+   "held": 1,
+   "won": 0,
+   "wonAmount": 0
+  },
+  "2024 Q2": {
+   "sets": 10,
+   "held": 9,
+   "won": 3,
+   "wonAmount": 2150
+  }
+ },
+ "waiting": [
+  {
+   "contactId": 591145054969,
+   "company": "Central Heating Consultants",
+   "source": "FieldEdge",
+   "setOn": "2026-11-23",
+   "setBasis": "set",
+   "created": "2026-11-23",
+   "retargeted": null,
+   "demoScheduled": null,
+   "demo": {
+    "dealId": 377237869243,
+    "on": "2026-11-30",
+    "ranBy": "Blake Fenn",
+    "outcome": "won",
+    "closedOn": "2026-12-02",
+    "amount": 2000,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false,
+   "countedBy": null,
+   "meeting": {
+    "on": "2026-11-30",
+    "outcome": "completed",
+    "shown": "Completed"
+   }
+  },
+  {
+   "contactId": 584882689769,
+   "company": "Argus Air Systems",
+   "source": "FieldEdge",
+   "setOn": "2026-11-04",
+   "setBasis": "set",
+   "created": "2026-11-04",
+   "retargeted": null,
+   "demoScheduled": null,
+   "demo": {
+    "dealId": 368303228641,
+    "on": "2026-11-13",
+    "ranBy": "Blake Fenn",
+    "outcome": "won",
+    "closedOn": "2026-12-04",
+    "amount": 1000,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false,
+   "countedBy": null,
+   "meeting": {
+    "on": "2026-11-13",
+    "outcome": "completed",
+    "shown": "Completed"
+   }
+  },
+  {
+   "contactId": 586064864975,
+   "company": "Kirby Heating & Air",
+   "source": "FieldEdge",
+   "setOn": "2026-11-10",
+   "setBasis": "set",
+   "created": "2026-11-10",
+   "retargeted": null,
+   "demoScheduled": null,
+   "demo": {
+    "dealId": 366629117658,
+    "on": "2026-11-11",
+    "ranBy": "Colton Lingmann",
+    "outcome": "won",
+    "closedOn": "2026-11-20",
+    "amount": 1500,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false,
+   "countedBy": null,
+   "meeting": {
+    "on": "2026-11-11",
+    "outcome": "completed",
+    "shown": "Completed"
+   }
+  },
+  {
+   "contactId": 71987930977,
+   "company": "Modern Air Solutions",
+   "source": "FieldEdge",
+   "setOn": "2026-12-15",
+   "setBasis": "retargeted",
+   "created": "2024-10-25",
+   "retargeted": {
+    "event": "our website",
+    "how": "first booking ever, 15 Dec; held 16 Dec"
+   },
+   "demoScheduled": null,
+   "demo": {
+    "dealId": 382593797857,
+    "on": "2026-12-16",
+    "ranBy": "Colton Lingmann",
+    "outcome": "won",
+    "closedOn": "2026-12-28",
+    "amount": 1500,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false,
+   "countedBy": null,
+   "meeting": {
+    "on": "2026-12-16",
+    "outcome": "completed",
+    "shown": "Completed"
+   }
+  },
+  {
+   "contactId": 71987770683,
+   "company": "AC & Heat Solutions",
+   "source": "FieldEdge",
+   "setOn": "2026-12-28",
+   "setBasis": "retargeted",
+   "created": "2024-10-25",
+   "retargeted": {
+    "event": "FieldEdge",
+    "how": "no booking in HubSpot; the deal was opened and won 28 Dec"
+   },
+   "demoScheduled": null,
+   "demo": {
+    "dealId": 384701783792,
+    "on": "2026-12-28",
+    "ranBy": "Colton Lingmann",
+    "outcome": "won",
+    "closedOn": "2026-12-28",
+    "amount": 1125,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false,
+   "countedBy": null,
+   "meeting": {
+    "on": "2026-12-28",
+    "outcome": "completed",
+    "shown": "Completed"
+   }
+  },
+  {
+   "contactId": 540662226679,
+   "company": "Wheeling Heating",
+   "source": "FieldEdge",
+   "setOn": "2026-08-25",
+   "setBasis": "set",
+   "created": "2026-08-25",
+   "retargeted": null,
+   "demoScheduled": null,
+   "demo": {
+    "dealId": 344127407824,
+    "on": "2026-08-25",
+    "ranBy": "Colton Lingmann",
+    "outcome": "won",
+    "closedOn": "2026-09-01",
+    "amount": 1500,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false,
+   "countedBy": null
+  }
+ ],
+ "leftOut": [
+  {
+   "contactId": 578028071647,
+   "company": "Solid Structures",
+   "source": "2026 - HSF Freedom",
+   "setOn": "2026-10-27",
+   "why": "Home Service Freedom 2026 (2026-10-26): Ryan Peterson is not on its attendee list"
+  }
+ ],
  "sets": [
+  {
+   "contactId": 625611189965,
+   "company": "H & H Plumbing & Heating",
+   "source": "FieldEdge",
+   "setOn": "2026-12-16",
+   "setBasis": "set",
+   "created": "2026-12-16",
+   "retargeted": null,
+   "demoScheduled": "2027-01-05",
+   "demo": null,
+   "firstDealIsRenewal": false,
+   "countedBy": "setter",
+   "meeting": {
+    "on": "2027-01-05",
+    "outcome": "upcoming",
+    "shown": "rebooked from 22 Dec"
+   }
+  },
+  {
+   "contactId": 594649698013,
+   "company": "Johnson Mechanicals",
+   "source": "FieldEdge",
+   "setOn": "2026-12-16",
+   "setBasis": "set",
+   "created": "2026-11-13",
+   "retargeted": null,
+   "demoScheduled": null,
+   "demo": {
+    "dealId": 382865485508,
+    "on": "2026-12-16",
+    "ranBy": null,
+    "outcome": "open",
+    "closedOn": null,
+    "amount": null,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false,
+   "countedBy": "FieldEdge sent",
+   "meeting": {
+    "on": "2026-12-16",
+    "outcome": "completed",
+    "shown": "Completed"
+   },
+   "sentBy": "on the FieldEdge user list loaded 13 Nov 2026"
+  },
+  {
+   "contactId": 624307470042,
+   "company": "Gibson Heating and Air Conditioning",
+   "source": "Mediagistic",
+   "setOn": "2026-12-14",
+   "setBasis": "set",
+   "created": "2026-12-14",
+   "retargeted": null,
+   "demoScheduled": null,
+   "demo": {
+    "dealId": 382705801944,
+    "on": "2026-12-16",
+    "ranBy": "Colton Lingmann",
+    "outcome": "won",
+    "closedOn": "2026-12-18",
+    "amount": 1000,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false,
+   "countedBy": "setter",
+   "meeting": {
+    "on": "2026-12-16",
+    "outcome": "completed",
+    "shown": "Completed"
+   }
+  },
+  {
+   "contactId": 64722175658,
+   "company": "Daffan Cooling & Heating",
+   "source": null,
+   "setOn": "2026-12-14",
+   "setBasis": "retargeted",
+   "created": "2024-10-04",
+   "retargeted": {
+    "event": "our website",
+    "how": "booked a demo 14 Dec; held 28 Dec"
+   },
+   "demoScheduled": null,
+   "demo": {
+    "dealId": 384715540167,
+    "on": "2026-12-28",
+    "ranBy": null,
+    "outcome": "open",
+    "closedOn": null,
+    "amount": null,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false,
+   "countedBy": "setter",
+   "meeting": {
+    "on": "2026-12-28",
+    "outcome": "completed",
+    "shown": "Completed"
+   }
+  },
   {
    "contactId": 616100893410,
    "company": "Aidan’s Home Services",
@@ -17,9 +360,10 @@
    "firstDealIsRenewal": false,
    "meeting": {
     "on": "2026-12-18",
-    "outcome": "upcoming",
-    "shown": "Scheduled"
-   }
+    "outcome": "no-show",
+    "shown": "still Scheduled"
+   },
+   "countedBy": "setter"
   },
   {
    "contactId": 616115378891,
@@ -44,7 +388,8 @@
     "on": "2026-12-11",
     "outcome": "completed",
     "shown": "Completed"
-   }
+   },
+   "countedBy": "setter"
   },
   {
    "contactId": 616039726783,
@@ -59,9 +404,10 @@
    "firstDealIsRenewal": false,
    "meeting": {
     "on": "2026-12-16",
-    "outcome": "upcoming",
-    "shown": "Scheduled"
-   }
+    "outcome": "no-show",
+    "shown": "still Scheduled"
+   },
+   "countedBy": "setter"
   },
   {
    "contactId": 616039172818,
@@ -86,7 +432,8 @@
     "on": "2026-12-09",
     "outcome": "completed",
     "shown": "Completed"
-   }
+   },
+   "countedBy": "setter"
   },
   {
    "contactId": 616114201303,
@@ -101,9 +448,10 @@
    "firstDealIsRenewal": false,
    "meeting": {
     "on": "2026-12-15",
-    "outcome": "upcoming",
-    "shown": "Scheduled"
-   }
+    "outcome": "no-show",
+    "shown": "still Scheduled"
+   },
+   "countedBy": "setter"
   },
   {
    "contactId": 616082329292,
@@ -117,10 +465,11 @@
    "demo": null,
    "firstDealIsRenewal": false,
    "meeting": {
-    "on": "2026-12-16",
-    "outcome": "upcoming",
-    "shown": "Scheduled"
-   }
+    "on": "2026-12-21",
+    "outcome": "no-show",
+    "shown": "still Scheduled"
+   },
+   "countedBy": "setter"
   },
   {
    "contactId": 616077353659,
@@ -135,9 +484,37 @@
    "firstDealIsRenewal": false,
    "meeting": {
     "on": "2026-12-28",
-    "outcome": "upcoming",
-    "shown": "Scheduled"
-   }
+    "outcome": "no-show",
+    "shown": "still Scheduled"
+   },
+   "countedBy": "setter"
+  },
+  {
+   "contactId": 594649698037,
+   "company": "AGL Heating and Air",
+   "source": "FieldEdge",
+   "setOn": "2026-12-09",
+   "setBasis": "set",
+   "created": "2026-11-13",
+   "retargeted": null,
+   "demoScheduled": null,
+   "demo": {
+    "dealId": 382377280239,
+    "on": "2026-12-15",
+    "ranBy": null,
+    "outcome": "open",
+    "closedOn": null,
+    "amount": null,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false,
+   "countedBy": "FieldEdge sent",
+   "meeting": {
+    "on": "2026-12-15",
+    "outcome": "completed",
+    "shown": "Completed"
+   },
+   "sentBy": "on the FieldEdge user list loaded 13 Nov 2026"
   },
   {
    "contactId": 615695828678,
@@ -152,9 +529,10 @@
    "firstDealIsRenewal": false,
    "meeting": {
     "on": "2026-12-17",
-    "outcome": "upcoming",
-    "shown": "Scheduled"
-   }
+    "outcome": "no-show",
+    "shown": "still Scheduled"
+   },
+   "countedBy": "setter"
   },
   {
    "contactId": 615675594460,
@@ -169,9 +547,10 @@
    "firstDealIsRenewal": false,
    "meeting": {
     "on": "2026-12-14",
-    "outcome": "upcoming",
-    "shown": "Scheduled"
-   }
+    "outcome": "no-show",
+    "shown": "still Scheduled"
+   },
+   "countedBy": "setter"
   },
   {
    "contactId": 615698562752,
@@ -182,13 +561,22 @@
    "created": "2026-12-08",
    "retargeted": null,
    "demoScheduled": "2026-12-16",
-   "demo": null,
+   "demo": {
+    "dealId": 382476572394,
+    "on": "2026-12-16",
+    "ranBy": null,
+    "outcome": "open",
+    "closedOn": null,
+    "amount": null,
+    "laterWonDealId": null
+   },
    "firstDealIsRenewal": false,
    "meeting": {
     "on": "2026-12-16",
-    "outcome": "upcoming",
-    "shown": "Scheduled"
-   }
+    "outcome": "completed",
+    "shown": "Completed"
+   },
+   "countedBy": "setter"
   },
   {
    "contactId": 615720892142,
@@ -203,9 +591,10 @@
    "firstDealIsRenewal": false,
    "meeting": {
     "on": "2026-12-14",
-    "outcome": "upcoming",
-    "shown": "Scheduled"
-   }
+    "outcome": "no-show",
+    "shown": "still Scheduled"
+   },
+   "countedBy": "setter"
   },
   {
    "contactId": 615146510047,
@@ -220,9 +609,10 @@
    "firstDealIsRenewal": false,
    "meeting": {
     "on": "2026-12-17",
-    "outcome": "upcoming",
-    "shown": "Scheduled"
-   }
+    "outcome": "no-show",
+    "shown": "still Scheduled"
+   },
+   "countedBy": "setter"
   },
   {
    "contactId": 615172689640,
@@ -237,9 +627,10 @@
    "firstDealIsRenewal": false,
    "meeting": {
     "on": "2026-12-16",
-    "outcome": "upcoming",
-    "shown": "Scheduled"
-   }
+    "outcome": "no-show",
+    "shown": "still Scheduled"
+   },
+   "countedBy": "setter"
   },
   {
    "contactId": 615163304689,
@@ -250,13 +641,22 @@
    "created": "2026-12-07",
    "retargeted": null,
    "demoScheduled": "2026-12-16",
-   "demo": null,
+   "demo": {
+    "dealId": 382547957438,
+    "on": "2026-12-16",
+    "ranBy": null,
+    "outcome": "open",
+    "closedOn": null,
+    "amount": null,
+    "laterWonDealId": null
+   },
    "firstDealIsRenewal": false,
    "meeting": {
     "on": "2026-12-16",
-    "outcome": "upcoming",
-    "shown": "Scheduled"
-   }
+    "outcome": "completed",
+    "shown": "Completed"
+   },
+   "countedBy": "setter"
   },
   {
    "contactId": 615164975845,
@@ -271,9 +671,10 @@
    "firstDealIsRenewal": false,
    "meeting": {
     "on": "2026-12-15",
-    "outcome": "upcoming",
-    "shown": "Scheduled"
-   }
+    "outcome": "no-show",
+    "shown": "still Scheduled"
+   },
+   "countedBy": "setter"
   },
   {
    "contactId": 615174574787,
@@ -290,7 +691,8 @@
     "on": "2027-01-11",
     "outcome": "upcoming",
     "shown": "Scheduled"
-   }
+   },
+   "countedBy": "setter"
   },
   {
    "contactId": 574403187429,
@@ -304,10 +706,10 @@
    "demo": {
     "dealId": 380380110553,
     "on": "2026-12-10",
-    "ranBy": null,
-    "outcome": "open",
-    "closedOn": null,
-    "amount": null,
+    "ranBy": "Blake Fenn",
+    "outcome": "won",
+    "closedOn": "2026-12-17",
+    "amount": 2000,
     "laterWonDealId": null
    },
    "firstDealIsRenewal": false,
@@ -315,7 +717,35 @@
     "on": "2026-12-10",
     "outcome": "completed",
     "shown": "Completed"
-   }
+   },
+   "countedBy": "setter"
+  },
+  {
+   "contactId": 613194422992,
+   "company": "Uncle Bill's Hillcrest Plumbing",
+   "source": "FieldEdge",
+   "setOn": "2026-12-04",
+   "setBasis": "set",
+   "created": "2026-12-04",
+   "retargeted": null,
+   "demoScheduled": null,
+   "demo": {
+    "dealId": 381060808428,
+    "on": "2026-12-11",
+    "ranBy": "Ky Decker",
+    "outcome": "won",
+    "closedOn": "2026-12-11",
+    "amount": 600,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false,
+   "countedBy": "deal setter",
+   "meeting": {
+    "on": "2026-12-11",
+    "outcome": "completed",
+    "shown": "Completed"
+   },
+   "sentBy": "FieldEdge partner form"
   },
   {
    "contactId": 612460112575,
@@ -332,7 +762,8 @@
     "on": "2026-12-07",
     "outcome": "no-show",
     "shown": "still Scheduled"
-   }
+   },
+   "countedBy": "setter"
   },
   {
    "contactId": 612393686722,
@@ -346,10 +777,10 @@
    "demo": {
     "dealId": 378775310028,
     "on": "2026-12-04",
-    "ranBy": null,
-    "outcome": "open",
-    "closedOn": null,
-    "amount": null,
+    "ranBy": "Ky Decker",
+    "outcome": "won",
+    "closedOn": "2026-12-15",
+    "amount": 2300,
     "laterWonDealId": null
    },
    "firstDealIsRenewal": false,
@@ -357,7 +788,35 @@
     "on": "2026-12-04",
     "outcome": "completed",
     "shown": "Completed"
-   }
+   },
+   "countedBy": "setter"
+  },
+  {
+   "contactId": 594667701992,
+   "company": "A-Team AC",
+   "source": "FieldEdge",
+   "setOn": "2026-12-03",
+   "setBasis": "set",
+   "created": "2026-11-13",
+   "retargeted": null,
+   "demoScheduled": null,
+   "demo": {
+    "dealId": 378988544751,
+    "on": "2026-12-04",
+    "ranBy": null,
+    "outcome": "open",
+    "closedOn": null,
+    "amount": null,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false,
+   "countedBy": "FieldEdge sent",
+   "meeting": {
+    "on": "2026-12-04",
+    "outcome": "completed",
+    "shown": "Completed"
+   },
+   "sentBy": "on the FieldEdge user list loaded 13 Nov 2026"
   },
   {
    "contactId": 610948388551,
@@ -374,7 +833,8 @@
     "on": "2026-12-07",
     "outcome": "no-show",
     "shown": "still Scheduled"
-   }
+   },
+   "countedBy": "setter"
   },
   {
    "contactId": 611095772890,
@@ -399,7 +859,8 @@
     "on": "2026-12-07",
     "outcome": "completed",
     "shown": "Completed"
-   }
+   },
+   "countedBy": "setter"
   },
   {
    "contactId": 594920819447,
@@ -424,7 +885,89 @@
     "on": "2026-12-03",
     "outcome": "completed",
     "shown": "Completed"
-   }
+   },
+   "countedBy": "setter"
+  },
+  {
+   "contactId": 594658701001,
+   "company": "Maki & Associates Heating and Air Conditioning Inc",
+   "source": "FieldEdge",
+   "setOn": "2026-11-30",
+   "setBasis": "set",
+   "created": "2026-11-13",
+   "retargeted": null,
+   "demoScheduled": null,
+   "demo": {
+    "dealId": 378301687511,
+    "on": "2026-12-02",
+    "ranBy": null,
+    "outcome": "open",
+    "closedOn": null,
+    "amount": null,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false,
+   "countedBy": "FieldEdge sent",
+   "meeting": {
+    "on": "2026-12-02",
+    "outcome": "completed",
+    "shown": "Completed"
+   },
+   "sentBy": "on the FieldEdge user list loaded 13 Nov 2026"
+  },
+  {
+   "contactId": 594658701003,
+   "company": "Brite Electric Air Conditioning & Heating Inc",
+   "source": "FieldEdge",
+   "setOn": "2026-11-30",
+   "setBasis": "set",
+   "created": "2026-11-13",
+   "retargeted": null,
+   "demoScheduled": null,
+   "demo": {
+    "dealId": 380253681355,
+    "on": "2026-12-09",
+    "ranBy": null,
+    "outcome": "open",
+    "closedOn": null,
+    "amount": null,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false,
+   "countedBy": "FieldEdge sent",
+   "meeting": {
+    "on": "2026-12-09",
+    "outcome": "completed",
+    "shown": "Completed"
+   },
+   "sentBy": "on the FieldEdge user list loaded 13 Nov 2026"
+  },
+  {
+   "contactId": 594667701961,
+   "company": "Blackwell Heating & Air Conditioning, Inc",
+   "source": "FieldEdge",
+   "setOn": "2026-11-24",
+   "setBasis": "set",
+   "created": "2026-11-13",
+   "retargeted": null,
+   "demoScheduled": null,
+   "demo": {
+    "dealId": 377982252781,
+    "on": "2026-12-01",
+    "ranBy": null,
+    "outcome": "open",
+    "closedOn": null,
+    "amount": null,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false,
+   "countedBy": "FieldEdge sent",
+   "meeting": {
+    "on": "2026-12-01",
+    "outcome": "completed",
+    "shown": "Completed"
+   },
+   "sentBy": "on the FieldEdge user list loaded 13 Nov 2026"
   },
   {
    "contactId": 603782891228,
@@ -449,7 +992,35 @@
     "on": "2026-11-23",
     "outcome": "completed",
     "shown": "Completed"
-   }
+   },
+   "countedBy": "setter"
+  },
+  {
+   "contactId": 594658701000,
+   "company": "Greenwood Refrigeration",
+   "source": "FieldEdge",
+   "setOn": "2026-11-19",
+   "setBasis": "set",
+   "created": "2026-11-13",
+   "retargeted": null,
+   "demoScheduled": null,
+   "demo": {
+    "dealId": 373110849242,
+    "on": "2026-11-19",
+    "ranBy": null,
+    "outcome": "open",
+    "closedOn": null,
+    "amount": null,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false,
+   "countedBy": "FieldEdge sent",
+   "meeting": {
+    "on": "2026-11-19",
+    "outcome": "completed",
+    "shown": "Completed"
+   },
+   "sentBy": "FieldEdge sent them our demo link"
   },
   {
    "contactId": 460952804085,
@@ -477,7 +1048,61 @@
     "on": "2026-11-19",
     "outcome": "completed",
     "shown": "Completed"
+   },
+   "countedBy": "setter"
+  },
+  {
+   "contactId": 600260424436,
+   "company": "Murphy Heating & Cooling",
+   "source": "FieldEdge",
+   "setOn": "2026-11-18",
+   "setBasis": "set",
+   "created": "2026-11-18",
+   "retargeted": null,
+   "demoScheduled": null,
+   "demo": {
+    "dealId": 373056562903,
+    "on": "2026-11-19",
+    "ranBy": "Ky Decker",
+    "outcome": "won",
+    "closedOn": "2026-12-08",
+    "amount": 1492,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false,
+   "countedBy": "deal setter",
+   "meeting": {
+    "on": "2026-11-19",
+    "outcome": "completed",
+    "shown": "Completed"
    }
+  },
+  {
+   "contactId": 594649699061,
+   "company": "Mountaineer Heating & Cooling",
+   "source": "FieldEdge",
+   "setOn": "2026-11-18",
+   "setBasis": "set",
+   "created": "2026-11-13",
+   "retargeted": null,
+   "demoScheduled": null,
+   "demo": {
+    "dealId": 375885927109,
+    "on": "2026-11-23",
+    "ranBy": null,
+    "outcome": "open",
+    "closedOn": null,
+    "amount": null,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false,
+   "countedBy": "FieldEdge sent",
+   "meeting": {
+    "on": "2026-11-23",
+    "outcome": "completed",
+    "shown": "Completed"
+   },
+   "sentBy": "FieldEdge partner form"
   },
   {
    "contactId": 599390064341,
@@ -502,7 +1127,8 @@
     "on": "2026-11-18",
     "outcome": "completed",
     "shown": "Completed"
-   }
+   },
+   "countedBy": "setter"
   },
   {
    "contactId": 599712173800,
@@ -527,7 +1153,8 @@
     "on": "2026-11-20",
     "outcome": "completed",
     "shown": "Completed"
-   }
+   },
+   "countedBy": "setter"
   },
   {
    "contactId": 71988999790,
@@ -555,7 +1182,38 @@
     "on": "2026-11-20",
     "outcome": "completed",
     "shown": "Completed"
-   }
+   },
+   "countedBy": "setter"
+  },
+  {
+   "contactId": 71979980362,
+   "company": "Taylor Heating and Air",
+   "source": "FieldEdge",
+   "setOn": "2026-11-17",
+   "setBasis": "retargeted",
+   "created": "2024-10-25",
+   "retargeted": {
+    "event": "FieldEdge",
+    "how": "first form fill ever: FieldEdge Partner Form, 17 Nov"
+   },
+   "demoScheduled": null,
+   "demo": {
+    "dealId": 372112654055,
+    "on": "2026-11-18",
+    "ranBy": "Ky Decker",
+    "outcome": "won",
+    "closedOn": "2026-11-18",
+    "amount": 1400,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false,
+   "countedBy": "deal setter",
+   "meeting": {
+    "on": "2026-11-18",
+    "outcome": "completed",
+    "shown": "Completed"
+   },
+   "sentBy": "FieldEdge partner form"
   },
   {
    "contactId": 597101026041,
@@ -580,7 +1238,91 @@
     "on": "2026-12-01",
     "outcome": "completed",
     "shown": "Completed"
+   },
+   "countedBy": "setter"
+  },
+  {
+   "contactId": 25428547377,
+   "company": "Mr Air Air Conditioning & Elec",
+   "source": "FieldEdge",
+   "setOn": "2026-11-16",
+   "setBasis": "retargeted",
+   "created": "2024-05-29",
+   "retargeted": {
+    "event": "FieldEdge",
+    "how": "first booking ever, 16 Nov; held 17 Nov"
+   },
+   "demoScheduled": null,
+   "demo": {
+    "dealId": 371354206920,
+    "on": "2026-11-17",
+    "ranBy": "Ky Decker",
+    "outcome": "won",
+    "closedOn": "2026-11-17",
+    "amount": 700,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false,
+   "countedBy": "deal setter",
+   "meeting": {
+    "on": "2026-11-17",
+    "outcome": "completed",
+    "shown": "Completed"
    }
+  },
+  {
+   "contactId": 594658702013,
+   "company": "One Source Mechanical",
+   "source": "FieldEdge",
+   "setOn": "2026-11-16",
+   "setBasis": "set",
+   "created": "2026-11-13",
+   "retargeted": null,
+   "demoScheduled": null,
+   "demo": {
+    "dealId": 371301931748,
+    "on": "2026-11-17",
+    "ranBy": null,
+    "outcome": "open",
+    "closedOn": null,
+    "amount": null,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false,
+   "countedBy": "FieldEdge sent",
+   "meeting": {
+    "on": "2026-11-17",
+    "outcome": "completed",
+    "shown": "Completed"
+   },
+   "sentBy": "FieldEdge partner form"
+  },
+  {
+   "contactId": 594658701047,
+   "company": "E&M Heating, Plumbing & Air Conditioning",
+   "source": "FieldEdge",
+   "setOn": "2026-11-16",
+   "setBasis": "set",
+   "created": "2026-11-13",
+   "retargeted": null,
+   "demoScheduled": null,
+   "demo": {
+    "dealId": 372028001992,
+    "on": "2026-11-18",
+    "ranBy": null,
+    "outcome": "open",
+    "closedOn": null,
+    "amount": null,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false,
+   "countedBy": "FieldEdge sent",
+   "meeting": {
+    "on": "2026-11-18",
+    "outcome": "completed",
+    "shown": "Completed"
+   },
+   "sentBy": "on the FieldEdge user list loaded 13 Nov 2026"
   },
   {
    "contactId": 594667701983,
@@ -605,7 +1347,8 @@
     "on": "2026-11-24",
     "outcome": "completed",
     "shown": "Completed"
-   }
+   },
+   "countedBy": "setter"
   },
   {
    "contactId": 594667702009,
@@ -630,7 +1373,8 @@
     "on": "2026-11-19",
     "outcome": "completed",
     "shown": "Completed"
-   }
+   },
+   "countedBy": "setter"
   },
   {
    "contactId": 594539299568,
@@ -656,6 +1400,36 @@
     "on": "2026-11-19",
     "outcome": "completed",
     "shown": "Completed (on two other contacts of the company)"
+   },
+   "countedBy": "setter"
+  },
+  {
+   "contactId": 71988168220,
+   "company": "Horns Heating and Cooling",
+   "source": "FieldEdge",
+   "setOn": "2026-11-12",
+   "setBasis": "retargeted",
+   "created": "2024-10-25",
+   "retargeted": {
+    "event": "FieldEdge",
+    "how": "first form fill ever: FieldEdge Partner Form, 12 Nov; held 16 Nov"
+   },
+   "demoScheduled": null,
+   "demo": {
+    "dealId": 370134321867,
+    "on": "2026-11-16",
+    "ranBy": "Colton Lingmann",
+    "outcome": "won",
+    "closedOn": "2026-11-30",
+    "amount": 1000,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false,
+   "countedBy": "setter",
+   "meeting": {
+    "on": "2026-11-16",
+    "outcome": "completed",
+    "shown": "Completed"
    }
   },
   {
@@ -679,6 +1453,36 @@
    "firstDealIsRenewal": false,
    "meeting": {
     "on": "2026-11-12",
+    "outcome": "completed",
+    "shown": "Completed"
+   },
+   "countedBy": "setter"
+  },
+  {
+   "contactId": 71987769143,
+   "company": "ProMan HVAC and Mechanical",
+   "source": "FieldEdge",
+   "setOn": "2026-11-11",
+   "setBasis": "retargeted",
+   "created": "2024-10-25",
+   "retargeted": {
+    "event": "FieldEdge",
+    "how": "first booking ever, 11 Nov; held 17 Nov"
+   },
+   "demoScheduled": null,
+   "demo": {
+    "dealId": 371186121420,
+    "on": "2026-11-17",
+    "ranBy": "Ky Decker",
+    "outcome": "won",
+    "closedOn": "2026-11-18",
+    "amount": 1100,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false,
+   "countedBy": "deal setter",
+   "meeting": {
+    "on": "2026-11-17",
     "outcome": "completed",
     "shown": "Completed"
    }
@@ -707,7 +1511,8 @@
     "on": "2026-11-17",
     "outcome": "completed",
     "shown": "Completed"
-   }
+   },
+   "countedBy": "setter"
   },
   {
    "contactId": 589636069101,
@@ -730,6 +1535,36 @@
    "firstDealIsRenewal": false,
    "meeting": {
     "on": "2026-11-12",
+    "outcome": "completed",
+    "shown": "Completed"
+   },
+   "countedBy": "setter"
+  },
+  {
+   "contactId": 71985821052,
+   "company": "Reliable Tech",
+   "source": "FieldEdge",
+   "setOn": "2026-11-10",
+   "setBasis": "retargeted",
+   "created": "2024-10-25",
+   "retargeted": {
+    "event": "FieldEdge",
+    "how": "first form fill ever: FieldEdge Partner Form, 10 Nov; held 16 Dec"
+   },
+   "demoScheduled": null,
+   "demo": {
+    "dealId": 382905988821,
+    "on": "2026-12-16",
+    "ranBy": null,
+    "outcome": "open",
+    "closedOn": null,
+    "amount": null,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false,
+   "countedBy": "setter",
+   "meeting": {
+    "on": "2026-12-16",
     "outcome": "completed",
     "shown": "Completed"
    }
@@ -757,7 +1592,8 @@
     "on": "2026-11-12",
     "outcome": "completed",
     "shown": "Completed"
-   }
+   },
+   "countedBy": "setter"
   },
   {
    "contactId": 584339569349,
@@ -782,7 +1618,8 @@
     "on": "2026-11-11",
     "outcome": "completed",
     "shown": "Completed"
-   }
+   },
+   "countedBy": "setter"
   },
   {
    "contactId": 587158294202,
@@ -807,7 +1644,8 @@
     "on": "2026-11-17",
     "outcome": "completed",
     "shown": "Completed (rescheduled to 17 Nov)"
-   }
+   },
+   "countedBy": "setter"
   },
   {
    "contactId": 25427431602,
@@ -835,7 +1673,8 @@
     "on": "2026-11-10",
     "outcome": "completed",
     "shown": "Completed"
-   }
+   },
+   "countedBy": "setter"
   },
   {
    "contactId": 460952782549,
@@ -863,7 +1702,8 @@
     "on": "2026-11-09",
     "outcome": "completed",
     "shown": "Completed"
-   }
+   },
+   "countedBy": "setter"
   },
   {
    "contactId": 138830432876,
@@ -880,10 +1720,10 @@
    "demo": {
     "dealId": 367127568112,
     "on": "2026-11-12",
-    "ranBy": null,
-    "outcome": "open",
-    "closedOn": null,
-    "amount": null,
+    "ranBy": "Colton Lingmann",
+    "outcome": "won",
+    "closedOn": "2026-12-14",
+    "amount": 375,
     "laterWonDealId": null
    },
    "firstDealIsRenewal": false,
@@ -891,7 +1731,8 @@
     "on": "2026-11-12",
     "outcome": "completed",
     "shown": "Completed (rebooked after a 6 Nov no-show)"
-   }
+   },
+   "countedBy": "setter"
   },
   {
    "contactId": 583051504377,
@@ -916,7 +1757,8 @@
     "on": "2026-11-16",
     "outcome": "completed",
     "shown": "Completed (moved from 12 Nov)"
-   }
+   },
+   "countedBy": "setter"
   },
   {
    "contactId": 583134104287,
@@ -941,7 +1783,35 @@
     "on": "2026-11-30",
     "outcome": "completed",
     "shown": "Completed"
-   }
+   },
+   "countedBy": "setter"
+  },
+  {
+   "contactId": 581760138999,
+   "company": "White Glove Home Improvement",
+   "source": "FieldEdge",
+   "setOn": "2026-10-30",
+   "setBasis": "set",
+   "created": "2026-10-30",
+   "retargeted": null,
+   "demoScheduled": null,
+   "demo": {
+    "dealId": 360634741436,
+    "on": "2026-10-30",
+    "ranBy": null,
+    "outcome": "open",
+    "closedOn": null,
+    "amount": null,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false,
+   "countedBy": "FieldEdge sent",
+   "meeting": {
+    "on": "2026-10-30",
+    "outcome": "completed",
+    "shown": "Completed"
+   },
+   "sentBy": "booked on our FieldEdge partner page"
   },
   {
    "contactId": 581345054396,
@@ -966,7 +1836,27 @@
     "on": "2026-11-02",
     "outcome": "completed",
     "shown": "Completed"
-   }
+   },
+   "countedBy": "setter"
+  },
+  {
+   "contactId": 580259639028,
+   "company": "SOS Cooling",
+   "source": "FieldEdge",
+   "setOn": "2026-10-29",
+   "setBasis": "set",
+   "created": "2026-10-29",
+   "retargeted": null,
+   "demoScheduled": "2026-11-03",
+   "demo": null,
+   "firstDealIsRenewal": false,
+   "countedBy": "FieldEdge sent",
+   "meeting": {
+    "on": "2026-11-03",
+    "outcome": "no-show",
+    "shown": "still Scheduled"
+   },
+   "sentBy": "booked on our FieldEdge partner page"
   },
   {
    "contactId": 579769882322,
@@ -983,7 +1873,8 @@
     "on": "2026-11-13",
     "outcome": "cancelled",
     "shown": "the 13 Nov meeting was removed from HubSpot; no deal"
-   }
+   },
+   "countedBy": "setter"
   },
   {
    "contactId": 579827892942,
@@ -1008,7 +1899,8 @@
     "on": "2026-11-04",
     "outcome": "completed",
     "shown": "Completed"
-   }
+   },
+   "countedBy": "setter"
   },
   {
    "contactId": 579457485534,
@@ -1035,7 +1927,8 @@
     "on": "2026-11-11",
     "outcome": "completed",
     "shown": "Completed (rebooked by Justin)"
-   }
+   },
+   "countedBy": "setter"
   },
   {
    "contactId": 579823789784,
@@ -1052,7 +1945,8 @@
     "on": "2026-11-06",
     "outcome": "no-show",
     "shown": "still Scheduled"
-   }
+   },
+   "countedBy": "setter"
   },
   {
    "contactId": 578054594292,
@@ -1069,7 +1963,8 @@
     "on": "2026-11-03",
     "outcome": "no-show",
     "shown": "still Scheduled"
-   }
+   },
+   "countedBy": "setter"
   },
   {
    "contactId": 579012395760,
@@ -1094,7 +1989,8 @@
     "on": "2026-11-06",
     "outcome": "completed",
     "shown": "Completed"
-   }
+   },
+   "countedBy": "setter"
   },
   {
    "contactId": 578999476966,
@@ -1119,7 +2015,8 @@
     "on": "2026-11-06",
     "outcome": "completed",
     "shown": "Completed"
-   }
+   },
+   "countedBy": "setter"
   },
   {
    "contactId": 578660331198,
@@ -1144,7 +2041,8 @@
     "on": "2026-11-04",
     "outcome": "completed",
     "shown": "Completed"
-   }
+   },
+   "countedBy": "setter"
   },
   {
    "contactId": 579406029561,
@@ -1161,7 +2059,8 @@
     "on": "2026-11-17",
     "outcome": "cancelled",
     "shown": "the 17 Nov meeting is no longer in HubSpot; no deal"
-   }
+   },
+   "countedBy": "setter"
   },
   {
    "contactId": 579398712006,
@@ -1186,7 +2085,8 @@
     "on": "2026-11-11",
     "outcome": "completed",
     "shown": "Completed"
-   }
+   },
+   "countedBy": "setter"
   },
   {
    "contactId": 579411914436,
@@ -1203,7 +2103,8 @@
     "on": "2026-11-17",
     "outcome": "no-show",
     "shown": "still Scheduled"
-   }
+   },
+   "countedBy": "setter"
   },
   {
    "contactId": 578034783981,
@@ -1220,7 +2121,8 @@
     "on": "2026-11-11",
     "outcome": "no-show",
     "shown": "still Scheduled"
-   }
+   },
+   "countedBy": "setter"
   },
   {
    "contactId": 578057990849,
@@ -1237,7 +2139,35 @@
     "on": "2026-11-10",
     "outcome": "no-show",
     "shown": "still Scheduled"
-   }
+   },
+   "countedBy": "setter"
+  },
+  {
+   "contactId": 575922341585,
+   "company": "Blue Ridge Heating and Air",
+   "source": "FieldEdge",
+   "setOn": "2026-10-23",
+   "setBasis": "set",
+   "created": "2026-10-23",
+   "retargeted": null,
+   "demoScheduled": null,
+   "demo": {
+    "dealId": 363948495592,
+    "on": "2026-11-06",
+    "ranBy": null,
+    "outcome": "open",
+    "closedOn": null,
+    "amount": null,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false,
+   "countedBy": "FieldEdge sent",
+   "meeting": {
+    "on": "2026-11-06",
+    "outcome": "completed",
+    "shown": "Completed"
+   },
+   "sentBy": "booked on our FieldEdge partner page"
   },
   {
    "contactId": 573639352023,
@@ -1262,7 +2192,35 @@
     "on": "2026-10-23",
     "outcome": "completed",
     "shown": "Completed"
-   }
+   },
+   "countedBy": "setter"
+  },
+  {
+   "contactId": 573010858703,
+   "company": "A-1 Heating & Air Conditioning Services",
+   "source": "FieldEdge",
+   "setOn": "2026-10-19",
+   "setBasis": "set",
+   "created": "2026-10-19",
+   "retargeted": null,
+   "demoScheduled": null,
+   "demo": {
+    "dealId": 356394038975,
+    "on": "2026-10-20",
+    "ranBy": "Blake Fenn",
+    "outcome": "won",
+    "closedOn": "2026-10-22",
+    "amount": 1500,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false,
+   "countedBy": "FieldEdge sent",
+   "meeting": {
+    "on": "2026-10-20",
+    "outcome": "completed",
+    "shown": "Completed"
+   },
+   "sentBy": "booked four days after the FieldEdge webinar; deal marked as a partner deal"
   },
   {
    "contactId": 21630948954,
@@ -1282,7 +2240,8 @@
     "on": "2026-10-23",
     "outcome": "no-show",
     "shown": "still Scheduled"
-   }
+   },
+   "countedBy": "setter"
   },
   {
    "contactId": 319319698146,
@@ -1302,7 +2261,8 @@
     "on": "2026-11-05",
     "outcome": "no-show",
     "shown": "still Scheduled (29 Oct, then 5 Nov)"
-   }
+   },
+   "countedBy": "setter"
   },
   {
    "contactId": 570570848970,
@@ -1319,7 +2279,8 @@
     "on": "2026-11-03",
     "outcome": "no-show",
     "shown": "still Scheduled"
-   }
+   },
+   "countedBy": "setter"
   },
   {
    "contactId": 453667767023,
@@ -1347,7 +2308,111 @@
     "on": "2026-11-13",
     "outcome": "completed",
     "shown": "Completed"
-   }
+   },
+   "countedBy": "setter"
+  },
+  {
+   "contactId": 570589976302,
+   "company": "Lakeside Electric Inc",
+   "source": "FieldEdge",
+   "setOn": "2026-10-15",
+   "setBasis": "set",
+   "created": "2026-10-15",
+   "retargeted": null,
+   "demoScheduled": "2026-11-03",
+   "demo": null,
+   "firstDealIsRenewal": false,
+   "countedBy": "FieldEdge sent",
+   "meeting": {
+    "on": "2026-11-03",
+    "outcome": "no-show",
+    "shown": "still Scheduled"
+   },
+   "sentBy": "booked on our FieldEdge partner page"
+  },
+  {
+   "contactId": 72002250136,
+   "company": "H & B Plumbing & Heating, Inc",
+   "source": "FieldEdge",
+   "setOn": "2026-10-15",
+   "setBasis": "retargeted",
+   "created": "2024-10-25",
+   "retargeted": {
+    "event": "FieldEdge",
+    "how": "first booking ever, 15 Oct; held 20 Oct"
+   },
+   "demoScheduled": null,
+   "demo": {
+    "dealId": 356406660856,
+    "on": "2026-10-20",
+    "ranBy": null,
+    "outcome": "open",
+    "closedOn": null,
+    "amount": null,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false,
+   "countedBy": "FieldEdge sent",
+   "meeting": {
+    "on": "2026-10-20",
+    "outcome": "completed",
+    "shown": "Completed"
+   },
+   "sentBy": "booked on our FieldEdge partner page"
+  },
+  {
+   "contactId": 570566660845,
+   "company": "Island Air Conditioning",
+   "source": "FieldEdge",
+   "setOn": "2026-10-15",
+   "setBasis": "set",
+   "created": "2026-10-15",
+   "retargeted": null,
+   "demoScheduled": null,
+   "demo": {
+    "dealId": 356680341205,
+    "on": "2026-10-21",
+    "ranBy": null,
+    "outcome": "open",
+    "closedOn": null,
+    "amount": null,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false,
+   "countedBy": "FieldEdge sent",
+   "meeting": {
+    "on": "2026-10-21",
+    "outcome": "completed",
+    "shown": "Completed"
+   },
+   "sentBy": "booked on our FieldEdge partner page"
+  },
+  {
+   "contactId": 570580267731,
+   "company": "Jonas Energy Solutions",
+   "source": "FieldEdge",
+   "setOn": "2026-10-15",
+   "setBasis": "set",
+   "created": "2026-10-15",
+   "retargeted": null,
+   "demoScheduled": null,
+   "demo": {
+    "dealId": 357357152985,
+    "on": "2026-10-22",
+    "ranBy": null,
+    "outcome": "open",
+    "closedOn": null,
+    "amount": null,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false,
+   "countedBy": "FieldEdge sent",
+   "meeting": {
+    "on": "2026-10-22",
+    "outcome": "completed",
+    "shown": "Completed"
+   },
+   "sentBy": "booked on our FieldEdge partner page"
   },
   {
    "contactId": 492068408053,
@@ -1367,7 +2432,8 @@
     "on": "2026-10-29",
     "outcome": "no-show",
     "shown": "still Scheduled"
-   }
+   },
+   "countedBy": "setter"
   },
   {
    "contactId": 570156523244,
@@ -1382,6 +2448,25 @@
    "firstDealIsRenewal": false,
    "meeting": {
     "on": "2026-10-20",
+    "outcome": "no-show",
+    "shown": "still Scheduled"
+   },
+   "countedBy": "setter"
+  },
+  {
+   "contactId": 570165320435,
+   "company": "Metro Flow Plumbing",
+   "source": "2026 - CertainPath Partner Jam",
+   "setOn": "2026-10-14",
+   "setBasis": "set",
+   "created": "2026-10-14",
+   "retargeted": null,
+   "demoScheduled": "2026-10-23",
+   "demo": null,
+   "firstDealIsRenewal": false,
+   "countedBy": "setter",
+   "meeting": {
+    "on": "2026-10-23",
     "outcome": "no-show",
     "shown": "still Scheduled"
    }
@@ -1412,7 +2497,8 @@
     "on": "2026-10-21",
     "outcome": "completed",
     "shown": "Completed"
-   }
+   },
+   "countedBy": "setter"
   },
   {
    "contactId": 565719481042,
@@ -1437,7 +2523,8 @@
     "on": "2026-10-22",
     "outcome": "completed",
     "shown": "Completed"
-   }
+   },
+   "countedBy": "setter"
   },
   {
    "contactId": 565545328317,
@@ -1454,7 +2541,8 @@
     "on": "2026-10-20",
     "outcome": "no-show",
     "shown": "still Scheduled"
-   }
+   },
+   "countedBy": "setter"
   },
   {
    "contactId": 247426927298,
@@ -1474,7 +2562,8 @@
     "on": "2026-10-28",
     "outcome": "no-show",
     "shown": "still Scheduled"
-   }
+   },
+   "countedBy": "setter"
   },
   {
    "contactId": 13357939046,
@@ -1494,7 +2583,8 @@
     "on": "2026-10-15",
     "outcome": "no-show",
     "shown": "still Scheduled"
-   }
+   },
+   "countedBy": "setter"
   },
   {
    "contactId": 319723830996,
@@ -1514,7 +2604,8 @@
     "on": "2026-10-23",
     "outcome": "no-show",
     "shown": "still Scheduled"
-   }
+   },
+   "countedBy": "setter"
   },
   {
    "contactId": 565069841090,
@@ -1531,7 +2622,8 @@
     "on": "2026-10-22",
     "outcome": "no-show",
     "shown": "still Scheduled"
-   }
+   },
+   "countedBy": "setter"
   },
   {
    "contactId": 565263258325,
@@ -1556,7 +2648,8 @@
     "on": "2026-10-16",
     "outcome": "completed",
     "shown": "Completed"
-   }
+   },
+   "countedBy": "setter"
   },
   {
    "contactId": 565089950428,
@@ -1571,9 +2664,10 @@
    "firstDealIsRenewal": false,
    "meeting": {
     "on": "2026-12-15",
-    "outcome": "upcoming",
-    "shown": "Scheduled"
-   }
+    "outcome": "no-show",
+    "shown": "still Scheduled"
+   },
+   "countedBy": "setter"
   },
   {
    "contactId": 564233421549,
@@ -1590,7 +2684,8 @@
     "on": "2026-10-15",
     "outcome": "no-show",
     "shown": "No show"
-   }
+   },
+   "countedBy": "setter"
   },
   {
    "contactId": 21884055180,
@@ -1610,7 +2705,8 @@
     "on": "2026-10-05",
     "outcome": "cancelled",
     "shown": "booking removed from HubSpot"
-   }
+   },
+   "countedBy": "setter"
   },
   {
    "contactId": 564279645885,
@@ -1635,7 +2731,8 @@
     "on": "2026-10-15",
     "outcome": "completed",
     "shown": "Completed"
-   }
+   },
+   "countedBy": "setter"
   },
   {
    "contactId": 349339525818,
@@ -1665,7 +2762,8 @@
     "on": "2026-10-13",
     "outcome": "completed",
     "shown": "Completed (upsell demo)"
-   }
+   },
+   "countedBy": "setter"
   },
   {
    "contactId": 564691058401,
@@ -1682,7 +2780,8 @@
     "on": "2026-10-14",
     "outcome": "no-show",
     "shown": "still Scheduled"
-   }
+   },
+   "countedBy": "setter"
   },
   {
    "contactId": 564481470163,
@@ -1699,7 +2798,8 @@
     "on": "2026-10-14",
     "outcome": "no-show",
     "shown": "still Scheduled"
-   }
+   },
+   "countedBy": "setter"
   },
   {
    "contactId": 564233994966,
@@ -1724,7 +2824,8 @@
     "on": "2026-10-12",
     "outcome": "completed",
     "shown": "Completed"
-   }
+   },
+   "countedBy": "setter"
   },
   {
    "contactId": 138829733796,
@@ -1744,7 +2845,8 @@
     "on": "2026-11-19",
     "outcome": "cancelled",
     "shown": "the 19 Nov meeting is no longer in HubSpot; no deal"
-   }
+   },
+   "countedBy": "setter"
   },
   {
    "contactId": 563758114496,
@@ -1761,7 +2863,8 @@
     "on": "2026-10-14",
     "outcome": "no-show",
     "shown": "No show (on a duplicate record)"
-   }
+   },
+   "countedBy": "setter"
   },
   {
    "contactId": 561876604645,
@@ -1773,7 +2876,8 @@
    "retargeted": null,
    "demoScheduled": null,
    "demo": null,
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 561171181247,
@@ -1793,7 +2897,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 559876215489,
@@ -1813,7 +2918,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 561100298942,
@@ -1825,7 +2931,8 @@
    "retargeted": null,
    "demoScheduled": null,
    "demo": null,
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 561224527578,
@@ -1845,7 +2952,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 560913123023,
@@ -1857,7 +2965,8 @@
    "retargeted": null,
    "demoScheduled": null,
    "demo": null,
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 557931706074,
@@ -1877,7 +2986,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 516365749952,
@@ -1889,7 +2999,8 @@
    "retargeted": null,
    "demoScheduled": null,
    "demo": null,
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 511853136604,
@@ -1910,7 +3021,8 @@
     "laterWonDealId": null
    },
    "firstDealIsRenewal": false,
-   "fieldPulse": "FieldPulse referral, counted as his channel whoever HubSpot names as Setter"
+   "fieldPulse": "FieldPulse referral, counted as his channel whoever HubSpot names as Setter",
+   "countedBy": "FieldPulse"
   },
   {
    "contactId": 508042532598,
@@ -1930,7 +3042,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 492556486388,
@@ -1943,7 +3056,8 @@
    "demoScheduled": null,
    "demo": null,
    "firstDealIsRenewal": false,
-   "fieldPulse": "FieldPulse referral, counted as his channel whoever HubSpot names as Setter"
+   "fieldPulse": "FieldPulse referral, counted as his channel whoever HubSpot names as Setter",
+   "countedBy": "FieldPulse"
   },
   {
    "contactId": 492026768062,
@@ -1956,7 +3070,8 @@
    "demoScheduled": null,
    "demo": null,
    "firstDealIsRenewal": false,
-   "fieldPulse": "FieldPulse referral, counted as his channel whoever HubSpot names as Setter"
+   "fieldPulse": "FieldPulse referral, counted as his channel whoever HubSpot names as Setter",
+   "countedBy": "FieldPulse"
   },
   {
    "contactId": 469019811556,
@@ -1968,7 +3083,8 @@
    "retargeted": null,
    "demoScheduled": "2026-04-28",
    "demo": null,
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 451442379482,
@@ -1980,7 +3096,8 @@
    "retargeted": null,
    "demoScheduled": "2026-04-24",
    "demo": null,
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 468991317698,
@@ -1992,7 +3109,8 @@
    "retargeted": null,
    "demoScheduled": "2026-04-21",
    "demo": null,
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 469033173726,
@@ -2004,7 +3122,8 @@
    "retargeted": null,
    "demoScheduled": "2026-04-20",
    "demo": null,
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 469039103697,
@@ -2016,7 +3135,8 @@
    "retargeted": null,
    "demoScheduled": "2026-04-16",
    "demo": null,
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 464470915813,
@@ -2028,7 +3148,8 @@
    "retargeted": null,
    "demoScheduled": "2026-04-16",
    "demo": null,
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 455955785420,
@@ -2048,7 +3169,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 455813325505,
@@ -2060,7 +3182,8 @@
    "retargeted": null,
    "demoScheduled": "2026-04-16",
    "demo": null,
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 469028820702,
@@ -2072,7 +3195,8 @@
    "retargeted": null,
    "demoScheduled": "2026-04-15",
    "demo": null,
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 468985677511,
@@ -2084,7 +3208,8 @@
    "retargeted": null,
    "demoScheduled": "2026-04-15",
    "demo": null,
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 104047488902,
@@ -2096,7 +3221,8 @@
    "retargeted": null,
    "demoScheduled": "2026-04-14",
    "demo": null,
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 469010533068,
@@ -2116,7 +3242,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 86464232106,
@@ -2136,7 +3263,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 470553678556,
@@ -2156,7 +3284,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 455962098383,
@@ -2168,7 +3297,8 @@
    "retargeted": null,
    "demoScheduled": "2026-04-13",
    "demo": null,
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 469045417694,
@@ -2180,7 +3310,8 @@
    "retargeted": null,
    "demoScheduled": null,
    "demo": null,
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 464364856051,
@@ -2192,7 +3323,8 @@
    "retargeted": null,
    "demoScheduled": "2026-04-09",
    "demo": null,
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 464416781030,
@@ -2212,7 +3344,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 463131465414,
@@ -2225,7 +3358,8 @@
    "demoScheduled": null,
    "demo": null,
    "firstDealIsRenewal": false,
-   "fieldPulse": "FieldPulse referral, counted as his channel whoever HubSpot names as Setter"
+   "fieldPulse": "FieldPulse referral, counted as his channel whoever HubSpot names as Setter",
+   "countedBy": "FieldPulse"
   },
   {
    "contactId": 468211076803,
@@ -2237,7 +3371,8 @@
    "retargeted": null,
    "demoScheduled": "2026-03-27",
    "demo": null,
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 455354973883,
@@ -2249,7 +3384,8 @@
    "retargeted": null,
    "demoScheduled": null,
    "demo": null,
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 454676996834,
@@ -2261,7 +3397,8 @@
    "retargeted": null,
    "demoScheduled": null,
    "demo": null,
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 454649076424,
@@ -2273,7 +3410,8 @@
    "retargeted": null,
    "demoScheduled": null,
    "demo": null,
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 426169436888,
@@ -2285,7 +3423,8 @@
    "retargeted": null,
    "demoScheduled": "2026-03-03",
    "demo": null,
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 25410522747,
@@ -2297,7 +3436,8 @@
    "retargeted": null,
    "demoScheduled": "2026-03-03",
    "demo": null,
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 84662,
@@ -2309,7 +3449,8 @@
    "retargeted": null,
    "demoScheduled": "2026-02-26",
    "demo": null,
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 102658308886,
@@ -2329,7 +3470,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 25427427634,
@@ -2341,7 +3483,8 @@
    "retargeted": null,
    "demoScheduled": "2026-02-25",
    "demo": null,
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 425725404918,
@@ -2353,7 +3496,8 @@
    "retargeted": null,
    "demoScheduled": "2026-02-25",
    "demo": null,
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 427539235567,
@@ -2365,7 +3509,8 @@
    "retargeted": null,
    "demoScheduled": "2026-02-25",
    "demo": null,
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 402142283499,
@@ -2385,7 +3530,8 @@
     "amount": 1250,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 426144551647,
@@ -2397,7 +3543,8 @@
    "retargeted": null,
    "demoScheduled": "2026-02-19",
    "demo": null,
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 425724519144,
@@ -2409,7 +3556,8 @@
    "retargeted": null,
    "demoScheduled": "2026-02-18",
    "demo": null,
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 25427463704,
@@ -2429,7 +3577,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 425684442873,
@@ -2441,7 +3590,30 @@
    "retargeted": null,
    "demoScheduled": "2026-02-17",
    "demo": null,
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
+  },
+  {
+   "contactId": 431576666841,
+   "company": "Coast to Coast Restoration",
+   "source": "FieldPulse",
+   "setOn": "2026-02-17",
+   "setBasis": "set",
+   "created": "2026-02-17",
+   "retargeted": null,
+   "demoScheduled": null,
+   "demo": {
+    "dealId": 300639819495,
+    "on": "2026-02-17",
+    "ranBy": "Blake Fenn",
+    "outcome": "won",
+    "closedOn": "2026-02-24",
+    "amount": 2250,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false,
+   "countedBy": "FieldPulse",
+   "fieldPulse": "FieldPulse referral, counted as his channel whoever HubSpot names as Setter"
   },
   {
    "contactId": 427549942492,
@@ -2453,7 +3625,8 @@
    "retargeted": null,
    "demoScheduled": null,
    "demo": null,
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 427560615659,
@@ -2465,7 +3638,8 @@
    "retargeted": null,
    "demoScheduled": null,
    "demo": null,
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 427550953188,
@@ -2477,7 +3651,8 @@
    "retargeted": null,
    "demoScheduled": null,
    "demo": null,
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 401761396460,
@@ -2489,7 +3664,8 @@
    "retargeted": null,
    "demoScheduled": "2026-02-10",
    "demo": null,
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 423001049826,
@@ -2502,7 +3678,8 @@
    "demoScheduled": null,
    "demo": null,
    "firstDealIsRenewal": false,
-   "fieldPulse": "FieldPulse referral, counted as his channel whoever HubSpot names as Setter"
+   "fieldPulse": "FieldPulse referral, counted as his channel whoever HubSpot names as Setter",
+   "countedBy": "FieldPulse"
   },
   {
    "contactId": 401753982684,
@@ -2514,7 +3691,8 @@
    "retargeted": null,
    "demoScheduled": "2026-02-09",
    "demo": null,
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 404401109721,
@@ -2534,7 +3712,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 404426922690,
@@ -2546,7 +3725,8 @@
    "retargeted": null,
    "demoScheduled": "2026-02-06",
    "demo": null,
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 25427174975,
@@ -2566,7 +3746,8 @@
     "amount": 1500,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 102345910405,
@@ -2578,7 +3759,8 @@
    "retargeted": null,
    "demoScheduled": "2025-12-29",
    "demo": null,
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 122853757104,
@@ -2590,7 +3772,8 @@
    "retargeted": null,
    "demoScheduled": "2025-12-19",
    "demo": null,
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 346634215138,
@@ -2602,7 +3785,8 @@
    "retargeted": null,
    "demoScheduled": null,
    "demo": null,
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 98380795149,
@@ -2626,7 +3810,8 @@
     "laterWonDealId": null
    },
    "firstDealIsRenewal": false,
-   "fieldPulse": "FieldPulse referral, counted as his channel whoever HubSpot names as Setter"
+   "fieldPulse": "FieldPulse referral, counted as his channel whoever HubSpot names as Setter",
+   "countedBy": "FieldPulse"
   },
   {
    "contactId": 267328585458,
@@ -2646,7 +3831,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 333926772443,
@@ -2667,7 +3853,8 @@
     "laterWonDealId": null
    },
    "firstDealIsRenewal": false,
-   "fieldPulse": "FieldPulse referral, counted as his channel whoever HubSpot names as Setter"
+   "fieldPulse": "FieldPulse referral, counted as his channel whoever HubSpot names as Setter",
+   "countedBy": "FieldPulse"
   },
   {
    "contactId": 63345332061,
@@ -2686,7 +3873,8 @@
     "amount": 1000,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "deal setter"
   },
   {
    "contactId": 319319698146,
@@ -2706,7 +3894,8 @@
     "amount": 699,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 293900835554,
@@ -2726,7 +3915,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 81914285669,
@@ -2746,7 +3936,8 @@
     "amount": 850,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 12660485685,
@@ -2758,7 +3949,8 @@
    "retargeted": null,
    "demoScheduled": "2025-10-31",
    "demo": null,
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 25426863511,
@@ -2776,9 +3968,11 @@
     "outcome": "later won",
     "closedOn": "2026-01-26",
     "amount": 899,
-    "laterWonDealId": "275199159996"
+    "laterWonDealId": "275199159996",
+    "laterWonAmount": 850
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 113246715817,
@@ -2798,7 +3992,8 @@
     "amount": 899,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 268323021520,
@@ -2818,7 +4013,8 @@
     "amount": 899,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 105860509112,
@@ -2838,7 +4034,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 25427152800,
@@ -2858,7 +4055,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 118026640821,
@@ -2878,7 +4076,8 @@
     "amount": 899,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 247430521545,
@@ -2898,7 +4097,8 @@
     "amount": 899,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 267048531698,
@@ -2918,7 +4118,8 @@
     "amount": 1000,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 455958629085,
@@ -2938,7 +4139,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 64721692024,
@@ -2953,12 +4155,14 @@
     "dealId": "169758978795",
     "on": "2025-09-25",
     "ranBy": "Colton Lingmann",
-    "outcome": "lost",
+    "outcome": "later won",
     "closedOn": "2026-01-27",
     "amount": 899,
-    "laterWonDealId": null
+    "laterWonDealId": 316626234077,
+    "laterWonAmount": 1250
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 455959822010,
@@ -2970,7 +4174,8 @@
    "retargeted": null,
    "demoScheduled": "2025-10-15",
    "demo": null,
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 109729694823,
@@ -2990,7 +4195,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 455954265836,
@@ -3010,7 +4216,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 259963502298,
@@ -3030,7 +4237,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 260706899644,
@@ -3042,7 +4250,8 @@
    "retargeted": null,
    "demoScheduled": null,
    "demo": null,
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 259958676155,
@@ -3062,7 +4271,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 259955792629,
@@ -3082,7 +4292,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 252016020208,
@@ -3102,7 +4313,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 250893741780,
@@ -3122,7 +4334,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 249963807460,
@@ -3142,7 +4355,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 247455892180,
@@ -3162,7 +4376,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 250896956098,
@@ -3174,7 +4389,8 @@
    "retargeted": null,
    "demoScheduled": "2025-10-20",
    "demo": null,
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 250917904074,
@@ -3194,7 +4410,8 @@
     "amount": 899,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 249974967025,
@@ -3214,7 +4431,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 249910280922,
@@ -3234,7 +4452,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 236681478866,
@@ -3246,7 +4465,8 @@
    "retargeted": null,
    "demoScheduled": "2025-09-23",
    "demo": null,
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 106119341338,
@@ -3266,7 +4486,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 25428346995,
@@ -3286,7 +4507,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 249826688745,
@@ -3306,7 +4528,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 113901,
@@ -3326,7 +4549,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 91927419246,
@@ -3346,7 +4570,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 236570532584,
@@ -3366,7 +4591,8 @@
     "amount": 1500,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 234545126132,
@@ -3386,7 +4612,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 235597109983,
@@ -3406,7 +4633,8 @@
     "amount": 799,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 234284481266,
@@ -3426,7 +4654,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 234476310231,
@@ -3446,7 +4675,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 138850391914,
@@ -3466,7 +4696,8 @@
     "amount": 650,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 233215189713,
@@ -3486,7 +4717,8 @@
     "amount": 600,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 215468280507,
@@ -3506,7 +4738,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 215459456727,
@@ -3526,7 +4759,8 @@
     "amount": 499,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 215454298841,
@@ -3546,7 +4780,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 215464337129,
@@ -3566,7 +4801,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 216292150994,
@@ -3586,7 +4822,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 216294152922,
@@ -3606,7 +4843,8 @@
     "amount": 699,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 132347204926,
@@ -3625,7 +4863,8 @@
     "amount": 699,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "deal setter"
   },
   {
    "contactId": 379401,
@@ -3644,7 +4883,8 @@
     "amount": 650,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "deal setter"
   },
   {
    "contactId": 120065382496,
@@ -3664,7 +4904,8 @@
     "amount": 650,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 105052921205,
@@ -3684,7 +4925,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 71999547766,
@@ -3704,7 +4946,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 116201440090,
@@ -3723,7 +4966,8 @@
     "amount": 780,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "deal setter"
   },
   {
    "contactId": 112534505573,
@@ -3743,7 +4987,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 112469693962,
@@ -3763,7 +5008,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 112683460502,
@@ -3783,7 +5029,8 @@
     "amount": 850,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 71981086528,
@@ -3803,7 +5050,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 112501447096,
@@ -3823,7 +5071,8 @@
     "amount": 850,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 111113554343,
@@ -3843,7 +5092,8 @@
     "amount": 650,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 111030885714,
@@ -3863,7 +5113,8 @@
     "amount": 850,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 112681793933,
@@ -3883,7 +5134,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 110718736488,
@@ -3903,7 +5155,8 @@
     "amount": 650,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 112751805486,
@@ -3915,7 +5168,8 @@
    "retargeted": null,
    "demoScheduled": null,
    "demo": null,
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 112535183104,
@@ -3935,7 +5189,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 111121343568,
@@ -3955,7 +5210,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 112517480622,
@@ -3975,7 +5231,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 112470134838,
@@ -3995,7 +5252,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 112556402551,
@@ -4007,7 +5265,8 @@
    "retargeted": null,
    "demoScheduled": null,
    "demo": null,
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 111335164475,
@@ -4027,7 +5286,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 111034530688,
@@ -4047,7 +5307,8 @@
     "amount": 650,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 110467871119,
@@ -4067,7 +5328,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 110456816723,
@@ -4087,7 +5349,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 110447526302,
@@ -4107,7 +5370,8 @@
     "amount": 350,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 109714356313,
@@ -4127,7 +5391,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 69403689064,
@@ -4146,7 +5411,8 @@
     "amount": 850,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "deal setter"
   },
   {
    "contactId": 104012389228,
@@ -4166,7 +5432,8 @@
     "amount": 350,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 104203546422,
@@ -4185,7 +5452,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "deal setter"
   },
   {
    "contactId": 104161417856,
@@ -4203,9 +5471,11 @@
     "outcome": "later won",
     "closedOn": "2025-06-06",
     "amount": null,
-    "laterWonDealId": 326058480368
+    "laterWonDealId": 326058480368,
+    "laterWonAmount": 1250
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 104204974244,
@@ -4225,7 +5495,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 103792857418,
@@ -4245,7 +5516,8 @@
     "amount": 300,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 102697765810,
@@ -4265,7 +5537,8 @@
     "amount": 650,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 102722206083,
@@ -4285,7 +5558,8 @@
     "amount": 850,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 102697964157,
@@ -4305,7 +5579,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 102703332779,
@@ -4325,7 +5600,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 102700489104,
@@ -4345,7 +5621,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 102702370198,
@@ -4365,7 +5642,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 102209720431,
@@ -4385,7 +5663,8 @@
     "amount": 350,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 101232774273,
@@ -4404,7 +5683,8 @@
     "amount": 552.5,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "deal setter"
   },
   {
    "contactId": 73641033391,
@@ -4424,7 +5704,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 25429854856,
@@ -4443,7 +5724,8 @@
     "amount": 650,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "deal setter"
   },
   {
    "contactId": 94951978354,
@@ -4463,7 +5745,8 @@
     "amount": 850,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 94703793664,
@@ -4483,7 +5766,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 92339908369,
@@ -4503,7 +5787,8 @@
     "amount": 850,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 92326832290,
@@ -4523,7 +5808,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 92189989560,
@@ -4535,7 +5821,8 @@
    "retargeted": null,
    "demoScheduled": null,
    "demo": null,
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 92129137431,
@@ -4555,7 +5842,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 82700748217,
@@ -4574,7 +5862,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "deal setter"
   },
   {
    "contactId": 82717831030,
@@ -4593,7 +5882,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "deal setter"
   },
   {
    "contactId": 82680191005,
@@ -4612,7 +5902,8 @@
     "amount": 650,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "deal setter"
   },
   {
    "contactId": 82577622106,
@@ -4629,9 +5920,11 @@
     "outcome": "later won",
     "closedOn": "2025-10-01",
     "amount": 699,
-    "laterWonDealId": 33996681989
+    "laterWonDealId": 33996681989,
+    "laterWonAmount": 750
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "deal setter"
   },
   {
    "contactId": 82615255674,
@@ -4650,7 +5943,8 @@
     "amount": 650,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "deal setter"
   },
   {
    "contactId": 82700732193,
@@ -4669,7 +5963,8 @@
     "amount": 500,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "deal setter"
   },
   {
    "contactId": 82491499638,
@@ -4688,7 +5983,8 @@
     "amount": 350,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "deal setter"
   },
   {
    "contactId": 82509153373,
@@ -4707,7 +6003,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "deal setter"
   },
   {
    "contactId": 82496753325,
@@ -4726,7 +6023,8 @@
     "amount": 850,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "deal setter"
   },
   {
    "contactId": 82534957326,
@@ -4745,7 +6043,8 @@
     "amount": 650,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "deal setter"
   },
   {
    "contactId": 82543456124,
@@ -4764,7 +6063,8 @@
     "amount": 650,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "deal setter"
   },
   {
    "contactId": 82321553454,
@@ -4783,7 +6083,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "deal setter"
   },
   {
    "contactId": 80088165796,
@@ -4795,7 +6096,8 @@
    "retargeted": null,
    "demoScheduled": null,
    "demo": null,
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 79622783904,
@@ -4814,7 +6116,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "deal setter"
   },
   {
    "contactId": 79322985908,
@@ -4834,19 +6137,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
-  },
-  {
-   "contactId": 71988168220,
-   "company": "Horns Heating and Cooling",
-   "source": "FieldEdge",
-   "setOn": "2024-10-25",
-   "setBasis": "contact created",
-   "created": "2024-10-25",
-   "retargeted": null,
-   "demoScheduled": null,
-   "demo": null,
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 71987813519,
@@ -4866,19 +6158,8 @@
     "amount": 850,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
-  },
-  {
-   "contactId": 71985821052,
-   "company": "Reliable Tech",
-   "source": "FieldEdge",
-   "setOn": "2024-10-25",
-   "setBasis": "contact created",
-   "created": "2024-10-25",
-   "retargeted": null,
-   "demoScheduled": null,
-   "demo": null,
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 71981086473,
@@ -4898,7 +6179,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 455870058232,
@@ -4918,7 +6200,8 @@
     "amount": 650,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 69384501933,
@@ -4938,7 +6221,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 25428569491,
@@ -4958,7 +6242,8 @@
     "amount": 850,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 25424059971,
@@ -4978,7 +6263,8 @@
     "amount": 1500,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 31921712516,
@@ -4998,7 +6284,8 @@
     "amount": 850,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 313351,
@@ -5018,7 +6305,8 @@
     "amount": 650,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 455468128966,
@@ -5030,7 +6318,8 @@
    "retargeted": null,
    "demoScheduled": null,
    "demo": null,
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 25429028895,
@@ -5050,7 +6339,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 449878042344,
@@ -5070,7 +6360,8 @@
     "amount": 650,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 25428599221,
@@ -5090,7 +6381,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 455954276057,
@@ -5110,7 +6402,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 21884055180,
@@ -5130,7 +6423,8 @@
     "amount": 699,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 21266394942,
@@ -5150,7 +6444,8 @@
     "amount": 650,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   },
   {
    "contactId": 13357939046,
@@ -5170,23 +6465,8 @@
     "amount": null,
     "laterWonDealId": null
    },
-   "firstDealIsRenewal": false
-  }
- ],
- "leftOut": [
-  {
-   "contactId": 578028071647,
-   "company": "Solid Structures",
-   "source": "2026 - HSF Freedom",
-   "setOn": "2026-10-27",
-   "why": "Home Service Freedom 2026 (2026-10-26): Ryan Peterson is not on its attendee list"
-  },
-  {
-   "contactId": 570165320435,
-   "company": "Metro Flow Plumbing",
-   "source": "2026 - CertainPath Partner Jam",
-   "setOn": "2026-10-15",
-   "why": "not booked by Ryan: no booking at Partner Jam; Ky Decker booked it on his own link a week later (22 Oct)"
+   "firstDealIsRenewal": false,
+   "countedBy": "setter"
   }
  ]
 }
