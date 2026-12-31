@@ -12,7 +12,7 @@
  ],
  "totals": {
   "2026 Q4": {
-   "sets": 118,
+   "sets": 119,
    "held": 76,
    "won": 25,
    "wonAmount": 28947
@@ -2946,6 +2946,27 @@
     "on": "2026-10-14",
     "outcome": "no-show",
     "shown": "No show (on a duplicate record)"
+   },
+   "countedBy": "setter"
+  },
+  {
+   "contactId": 102702370198,
+   "company": "Strickland Plumbing hvac & electric",
+   "source": "2026 - Pantheon",
+   "setOn": "2026-10-05",
+   "setBasis": "retargeted",
+   "created": "2025-02-27",
+   "retargeted": {
+    "event": "2026 - Pantheon",
+    "how": "Pantheon form on 5 Oct with him still the setter after it, and a booking on the Pantheon scheduler a minute later"
+   },
+   "demoScheduled": null,
+   "demo": null,
+   "firstDealIsRenewal": false,
+   "meeting": {
+    "on": "2026-10-09",
+    "outcome": "no-show",
+    "shown": "still Scheduled"
    },
    "countedBy": "setter"
   },
