@@ -22,7 +22,7 @@ hold and leave-out correct a mistake: they take a FieldEdge company off the
 count because the proof was wrong, and refuse one that names Ryan as setter,
 since his name on the contact or the deal always counts (Josh, 31 Dec 2026).
 
-A deal posted to Slack with FieldEdge as its source counts too, unless another
+From Q4 2026 a deal posted to Slack with FieldEdge as its source counts, unless another
 setter or another source is named (Josh, 31 Dec 2026).
 
 The script does not read HubSpot. A refresh still needs a read of contacts

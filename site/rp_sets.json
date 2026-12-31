@@ -5,7 +5,7 @@
  "note": "Changed only through scripts/rp_sets.py, which holds the list to these rules. Each demo is the first new-business deal on the contact, which HubSpot opens once the demo is held. Company names and record ids only.",
  "rules": [
   "Every contact or deal whose Setter in HubSpot is Ryan Peterson, from any source, rebookings included. His name on either one is enough.",
-  "Every demo FieldEdge sent us, and every deal posted to Slack with FieldEdge as its source, unless another setter or source is named. A company that only uses FieldEdge does not count.",
+  "Every demo FieldEdge sent us, and from Q4 2026 every deal posted to Slack with FieldEdge as its source, unless another setter or source is named. A company that only uses FieldEdge does not count.",
   "Every FieldPulse referral, whoever HubSpot names as Setter.",
   "An older contact counts again only when it comes back through an event, a partner or a new booking. Two contacts booked into one meeting are one set.",
   "A past meeting still marked Scheduled with no deal is a no-show."
@@ -18,10 +18,10 @@
    "wonAmount": 28947
   },
   "2026 Q3": {
-   "sets": 10,
-   "held": 6,
-   "won": 2,
-   "wonAmount": 3000
+   "sets": 9,
+   "held": 5,
+   "won": 1,
+   "wonAmount": 1500
   },
   "2026 Q2": {
    "sets": 22,
@@ -93,6 +93,13 @@
    "source": "FieldEdge",
    "setOn": "2026-10-29",
    "why": "came from our own Facebook ad, not from FieldEdge"
+  },
+  {
+   "contactId": 540662226679,
+   "company": "Wheeling Heating",
+   "source": "FieldEdge",
+   "setOn": "2026-08-25",
+   "why": "a Q3 deal; FieldEdge deals from Slack count from Q4 2026"
   }
  ],
  "sets": [
@@ -3064,28 +3071,6 @@
    },
    "firstDealIsRenewal": false,
    "countedBy": "setter"
-  },
-  {
-   "contactId": 540662226679,
-   "company": "Wheeling Heating",
-   "source": "FieldEdge",
-   "setOn": "2026-08-25",
-   "setBasis": "set",
-   "created": "2026-08-25",
-   "retargeted": null,
-   "demoScheduled": null,
-   "demo": {
-    "dealId": 344127407824,
-    "on": "2026-08-25",
-    "ranBy": "Colton Lingmann",
-    "outcome": "won",
-    "closedOn": "2026-09-01",
-    "amount": 1500,
-    "laterWonDealId": null
-   },
-   "firstDealIsRenewal": false,
-   "countedBy": "FieldEdge sent",
-   "sentBy": "deal source is FieldEdge, posted to Slack as a partner deal"
   },
   {
    "contactId": 516365749952,
