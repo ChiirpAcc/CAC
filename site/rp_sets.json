@@ -5,23 +5,23 @@
  "note": "Changed only through scripts/rp_sets.py, which holds the list to these rules. Each demo is the first new-business deal on the contact, which HubSpot opens once the demo is held. Company names and record ids only.",
  "rules": [
   "Every contact or deal whose Setter in HubSpot is Ryan Peterson, from any source, rebookings included. His name on either one is enough.",
-  "Every demo FieldEdge sent us, whoever HubSpot names as Setter. A company that only uses FieldEdge does not count.",
+  "Every demo FieldEdge sent us, and every deal posted to Slack with FieldEdge as its source, unless another setter or source is named. A company that only uses FieldEdge does not count.",
   "Every FieldPulse referral, whoever HubSpot names as Setter.",
   "An older contact counts again only when it comes back through an event, a partner or a new booking. Two contacts booked into one meeting are one set.",
   "A past meeting still marked Scheduled with no deal is a no-show."
  ],
  "totals": {
   "2026 Q4": {
-   "sets": 111,
-   "held": 69,
-   "won": 19,
-   "wonAmount": 20322
+   "sets": 118,
+   "held": 76,
+   "won": 25,
+   "wonAmount": 28947
   },
   "2026 Q3": {
-   "sets": 9,
-   "held": 5,
-   "won": 1,
-   "wonAmount": 1500
+   "sets": 10,
+   "held": 6,
+   "won": 2,
+   "wonAmount": 3000
   },
   "2026 Q2": {
    "sets": 22,
@@ -78,114 +78,24 @@
    "wonAmount": 2150
   }
  },
- "waiting": [
+ "waiting": [],
+ "leftOut": [
   {
-   "contactId": 591145054969,
-   "company": "Central Heating Consultants",
+   "contactId": 581760138999,
+   "company": "White Glove Home Improvement",
    "source": "FieldEdge",
-   "setOn": "2026-11-23",
-   "setBasis": "set",
-   "created": "2026-11-23",
-   "retargeted": null,
-   "demoScheduled": null,
-   "demo": {
-    "dealId": 377237869243,
-    "on": "2026-11-30",
-    "ranBy": "Blake Fenn",
-    "outcome": "won",
-    "closedOn": "2026-12-02",
-    "amount": 2000,
-    "laterWonDealId": null
-   },
-   "firstDealIsRenewal": false,
-   "countedBy": null,
-   "meeting": {
-    "on": "2026-11-30",
-    "outcome": "completed",
-    "shown": "Completed"
-   }
+   "setOn": "2026-10-30",
+   "why": "came from our own Facebook ad, not from FieldEdge"
   },
   {
-   "contactId": 584882689769,
-   "company": "Argus Air Systems",
+   "contactId": 580259639028,
+   "company": "SOS Cooling",
    "source": "FieldEdge",
-   "setOn": "2026-11-04",
-   "setBasis": "set",
-   "created": "2026-11-04",
-   "retargeted": null,
-   "demoScheduled": null,
-   "demo": {
-    "dealId": 368303228641,
-    "on": "2026-11-13",
-    "ranBy": "Blake Fenn",
-    "outcome": "won",
-    "closedOn": "2026-12-04",
-    "amount": 1000,
-    "laterWonDealId": null
-   },
-   "firstDealIsRenewal": false,
-   "countedBy": null,
-   "meeting": {
-    "on": "2026-11-13",
-    "outcome": "completed",
-    "shown": "Completed"
-   }
-  },
-  {
-   "contactId": 586064864975,
-   "company": "Kirby Heating & Air",
-   "source": "FieldEdge",
-   "setOn": "2026-11-10",
-   "setBasis": "set",
-   "created": "2026-11-10",
-   "retargeted": null,
-   "demoScheduled": null,
-   "demo": {
-    "dealId": 366629117658,
-    "on": "2026-11-11",
-    "ranBy": "Colton Lingmann",
-    "outcome": "won",
-    "closedOn": "2026-11-20",
-    "amount": 1500,
-    "laterWonDealId": null
-   },
-   "firstDealIsRenewal": false,
-   "countedBy": null,
-   "meeting": {
-    "on": "2026-11-11",
-    "outcome": "completed",
-    "shown": "Completed"
-   }
-  },
-  {
-   "contactId": 71987930977,
-   "company": "Modern Air Solutions",
-   "source": "FieldEdge",
-   "setOn": "2026-12-15",
-   "setBasis": "retargeted",
-   "created": "2024-10-25",
-   "retargeted": {
-    "event": "our website",
-    "how": "first booking ever, 15 Dec; held 16 Dec"
-   },
-   "demoScheduled": null,
-   "demo": {
-    "dealId": 382593797857,
-    "on": "2026-12-16",
-    "ranBy": "Colton Lingmann",
-    "outcome": "won",
-    "closedOn": "2026-12-28",
-    "amount": 1500,
-    "laterWonDealId": null
-   },
-   "firstDealIsRenewal": false,
-   "countedBy": null,
-   "meeting": {
-    "on": "2026-12-16",
-    "outcome": "completed",
-    "shown": "Completed"
-   }
-  },
+   "setOn": "2026-10-29",
+   "why": "came from our own Facebook ad, not from FieldEdge"
+  }
+ ],
+ "sets": [
   {
    "contactId": 71987770683,
    "company": "AC & Heat Solutions",
@@ -208,78 +118,14 @@
     "laterWonDealId": null
    },
    "firstDealIsRenewal": false,
-   "countedBy": null,
+   "countedBy": "FieldEdge sent",
    "meeting": {
     "on": "2026-12-28",
     "outcome": "completed",
     "shown": "Completed"
-   }
-  },
-  {
-   "contactId": 540662226679,
-   "company": "Wheeling Heating",
-   "source": "FieldEdge",
-   "setOn": "2026-08-25",
-   "setBasis": "set",
-   "created": "2026-08-25",
-   "retargeted": null,
-   "demoScheduled": null,
-   "demo": {
-    "dealId": 344127407824,
-    "on": "2026-08-25",
-    "ranBy": "Colton Lingmann",
-    "outcome": "won",
-    "closedOn": "2026-09-01",
-    "amount": 1500,
-    "laterWonDealId": null
    },
-   "firstDealIsRenewal": false,
-   "countedBy": null
+   "sentBy": "deal source is FieldEdge, posted to Slack as a partner deal"
   },
-  {
-   "contactId": 573010858703,
-   "company": "A-1 Heating & Air Conditioning Services",
-   "source": "FieldEdge",
-   "setOn": "2026-10-19",
-   "setBasis": "set",
-   "created": "2026-10-19",
-   "retargeted": null,
-   "demoScheduled": null,
-   "demo": {
-    "dealId": 356394038975,
-    "on": "2026-10-20",
-    "ranBy": "Blake Fenn",
-    "outcome": "won",
-    "closedOn": "2026-10-22",
-    "amount": 1500,
-    "laterWonDealId": null
-   },
-   "firstDealIsRenewal": false,
-   "countedBy": null,
-   "meeting": {
-    "on": "2026-10-20",
-    "outcome": "completed",
-    "shown": "Completed"
-   }
-  }
- ],
- "leftOut": [
-  {
-   "contactId": 581760138999,
-   "company": "White Glove Home Improvement",
-   "source": "FieldEdge",
-   "setOn": "2026-10-30",
-   "why": "came from our own Facebook ad, not from FieldEdge"
-  },
-  {
-   "contactId": 580259639028,
-   "company": "SOS Cooling",
-   "source": "FieldEdge",
-   "setOn": "2026-10-29",
-   "why": "came from our own Facebook ad, not from FieldEdge"
-  }
- ],
- "sets": [
   {
    "contactId": 625611189965,
    "company": "H & H Plumbing & Heating",
@@ -324,6 +170,36 @@
     "shown": "Completed"
    },
    "sentBy": "on the FieldEdge user list loaded 13 Nov 2026"
+  },
+  {
+   "contactId": 71987930977,
+   "company": "Modern Air Solutions",
+   "source": "FieldEdge",
+   "setOn": "2026-12-15",
+   "setBasis": "retargeted",
+   "created": "2024-10-25",
+   "retargeted": {
+    "event": "our website",
+    "how": "first booking ever, 15 Dec; held 16 Dec"
+   },
+   "demoScheduled": null,
+   "demo": {
+    "dealId": 382593797857,
+    "on": "2026-12-16",
+    "ranBy": "Colton Lingmann",
+    "outcome": "won",
+    "closedOn": "2026-12-28",
+    "amount": 1500,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false,
+   "countedBy": "FieldEdge sent",
+   "meeting": {
+    "on": "2026-12-16",
+    "outcome": "completed",
+    "shown": "Completed"
+   },
+   "sentBy": "deal source is FieldEdge, posted to Slack as a partner deal"
   },
   {
    "contactId": 624307470042,
@@ -376,6 +252,33 @@
    "countedBy": "setter",
    "meeting": {
     "on": "2026-12-28",
+    "outcome": "completed",
+    "shown": "Completed"
+   }
+  },
+  {
+   "contactId": 607832510163,
+   "company": "Jordan & Sons Plumbing and Electrical",
+   "source": "FieldEdge",
+   "setOn": "2026-12-11",
+   "setBasis": "set",
+   "created": "2026-12-11",
+   "retargeted": null,
+   "demoScheduled": null,
+   "demo": {
+    "dealId": 383051620046,
+    "on": "2026-12-17",
+    "ranBy": "Blake Fenn",
+    "outcome": "open",
+    "closedOn": null,
+    "amount": null,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false,
+   "countedBy": "FieldEdge sent",
+   "sentBy": "came from our FieldEdge partner page",
+   "meeting": {
+    "on": "2026-12-17",
     "outcome": "completed",
     "shown": "Completed"
    }
@@ -1061,6 +964,33 @@
    "sentBy": "on the FieldEdge user list loaded 13 Nov 2026"
   },
   {
+   "contactId": 591145054969,
+   "company": "Central Heating Consultants",
+   "source": "FieldEdge",
+   "setOn": "2026-11-23",
+   "setBasis": "set",
+   "created": "2026-11-23",
+   "retargeted": null,
+   "demoScheduled": null,
+   "demo": {
+    "dealId": 377237869243,
+    "on": "2026-11-30",
+    "ranBy": "Blake Fenn",
+    "outcome": "won",
+    "closedOn": "2026-12-02",
+    "amount": 2000,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false,
+   "countedBy": "FieldEdge sent",
+   "meeting": {
+    "on": "2026-11-30",
+    "outcome": "completed",
+    "shown": "Completed"
+   },
+   "sentBy": "deal source is FieldEdge, posted to Slack as a partner deal"
+  },
+  {
    "contactId": 603782891228,
    "company": "Uncle Dads",
    "source": "FieldEdge",
@@ -1682,6 +1612,33 @@
    }
   },
   {
+   "contactId": 586064864975,
+   "company": "Kirby Heating & Air",
+   "source": "FieldEdge",
+   "setOn": "2026-11-10",
+   "setBasis": "set",
+   "created": "2026-11-10",
+   "retargeted": null,
+   "demoScheduled": null,
+   "demo": {
+    "dealId": 366629117658,
+    "on": "2026-11-11",
+    "ranBy": "Colton Lingmann",
+    "outcome": "won",
+    "closedOn": "2026-11-20",
+    "amount": 1500,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false,
+   "countedBy": "FieldEdge sent",
+   "meeting": {
+    "on": "2026-11-11",
+    "outcome": "completed",
+    "shown": "Completed"
+   },
+   "sentBy": "deal source is FieldEdge, posted to Slack as a partner deal"
+  },
+  {
    "contactId": 589522646724,
    "company": "Airstream Plumbing & Heating",
    "source": "FieldEdge",
@@ -1816,6 +1773,33 @@
     "shown": "Completed"
    },
    "countedBy": "setter"
+  },
+  {
+   "contactId": 584882689769,
+   "company": "Argus Air Systems",
+   "source": "FieldEdge",
+   "setOn": "2026-11-04",
+   "setBasis": "set",
+   "created": "2026-11-04",
+   "retargeted": null,
+   "demoScheduled": null,
+   "demo": {
+    "dealId": 368303228641,
+    "on": "2026-11-13",
+    "ranBy": "Blake Fenn",
+    "outcome": "won",
+    "closedOn": "2026-12-04",
+    "amount": 1000,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false,
+   "countedBy": "FieldEdge sent",
+   "meeting": {
+    "on": "2026-11-13",
+    "outcome": "completed",
+    "shown": "Completed"
+   },
+   "sentBy": "deal source is FieldEdge, posted to Slack as a partner deal"
   },
   {
    "contactId": 138830432876,
@@ -2286,6 +2270,33 @@
     "shown": "Completed"
    },
    "countedBy": "setter"
+  },
+  {
+   "contactId": 573010858703,
+   "company": "A-1 Heating & Air Conditioning Services",
+   "source": "FieldEdge",
+   "setOn": "2026-10-19",
+   "setBasis": "set",
+   "created": "2026-10-19",
+   "retargeted": null,
+   "demoScheduled": null,
+   "demo": {
+    "dealId": 356394038975,
+    "on": "2026-10-20",
+    "ranBy": "Blake Fenn",
+    "outcome": "won",
+    "closedOn": "2026-10-22",
+    "amount": 1500,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false,
+   "countedBy": "FieldEdge sent",
+   "meeting": {
+    "on": "2026-10-20",
+    "outcome": "completed",
+    "shown": "Completed"
+   },
+   "sentBy": "deal source is FieldEdge, posted to Slack as a partner deal"
   },
   {
    "contactId": 21630948954,
@@ -3053,6 +3064,28 @@
    },
    "firstDealIsRenewal": false,
    "countedBy": "setter"
+  },
+  {
+   "contactId": 540662226679,
+   "company": "Wheeling Heating",
+   "source": "FieldEdge",
+   "setOn": "2026-08-25",
+   "setBasis": "set",
+   "created": "2026-08-25",
+   "retargeted": null,
+   "demoScheduled": null,
+   "demo": {
+    "dealId": 344127407824,
+    "on": "2026-08-25",
+    "ranBy": "Colton Lingmann",
+    "outcome": "won",
+    "closedOn": "2026-09-01",
+    "amount": 1500,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false,
+   "countedBy": "FieldEdge sent",
+   "sentBy": "deal source is FieldEdge, posted to Slack as a partner deal"
   },
   {
    "contactId": 516365749952,

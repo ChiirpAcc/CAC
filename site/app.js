@@ -4884,8 +4884,8 @@ function rpConfidence(x) {
   if (x.countedBy === 'setter') return { level: 'high', reasons: ['Ryan is the setter on the contact'] };
   if (x.countedBy === 'deal setter') return { level: 'high', reasons: ['Ryan is the setter on the deal'] };
   if (x.countedBy === 'FieldPulse') return { level: 'high', reasons: ['a FieldPulse referral'] };
-  // A name on a list FieldEdge gave us is weaker than a booking that came from FieldEdge.
-  return { level: /user list/.test(x.sentBy || '') ? 'medium' : 'high', reasons: [x.sentBy] };
+  // A name on a list, or a source a rep picked at closing, is weaker than a booking that came from FieldEdge.
+  return { level: /user list|deal source/.test(x.sentBy || '') ? 'medium' : 'high', reasons: [x.sentBy] };
 }
 const rpState = { kind: 'quarter', quarter: null, months: 6 };
 function renderRP() {
