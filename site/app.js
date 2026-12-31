@@ -4878,6 +4878,15 @@ let rpSets = null;
 const loadRpSets = () => fetch('rp_sets.json', { cache: 'no-store' }).then(r => (r.ok ? r.json() : null)).catch(() => null);
 const quarterNow = () => { const d = new Date(); return `${d.getFullYear()} Q${Math.floor(d.getMonth() / 3) + 1}`; };
 const quarterOfDay = d => (d ? `${d.slice(0, 4)} Q${Math.floor((Number(d.slice(5, 7)) - 1) / 3) + 1}` : null);
+// How sure it is that a set is Ryan's, from the rule that counts it. His name as
+// setter settles it, on the contact or the deal, rebookings included (Josh, 31 Dec 2026).
+function rpConfidence(x) {
+  if (x.countedBy === 'setter') return { level: 'high', reasons: ['Ryan is the setter on the contact'] };
+  if (x.countedBy === 'deal setter') return { level: 'high', reasons: ['Ryan is the setter on the deal'] };
+  if (x.countedBy === 'FieldPulse') return { level: 'high', reasons: ['a FieldPulse referral'] };
+  // A name on a list FieldEdge gave us is weaker than a booking that came from FieldEdge.
+  return { level: /user list/.test(x.sentBy || '') ? 'medium' : 'high', reasons: [x.sentBy] };
+}
 const rpState = { kind: 'quarter', quarter: null, months: 6 };
 function renderRP() {
   if (!$('rp-sets')) return;
@@ -4898,8 +4907,8 @@ function renderRP() {
     $('rp-months').addEventListener('change', () => { st.months = Number($('rp-months').value) || 6; renderRP(); });
     $('rp-download').addEventListener('click', () => {
       const cell = v => (v === null || v === undefined ? '' : /[",\n]/.test(String(v)) ? `"${String(v).replace(/"/g, '""')}"` : String(v));
-      const text = ['set_on,set_date_from,company,source,counted_by,hubspot_contact,demo_completed_on,ran_by,outcome,hubspot_deal,demo_check']
-        .concat(all.map(x => [x.setOn, x.setBasis, x.company, x.source, [x.countedBy, x.sentBy].filter(Boolean).join(': '), hubspotContactUrl(x.contactId), x.demo ? x.demo.on : '',
+      const text = ['set_on,set_date_from,company,source,counted_by,confidence,hubspot_contact,demo_completed_on,ran_by,outcome,hubspot_deal,demo_check']
+        .concat(all.map(x => [x.setOn, x.setBasis, x.company, x.source, [x.countedBy, x.sentBy].filter(Boolean).join(': '), rpConfidence(x).level, hubspotContactUrl(x.contactId), x.demo ? x.demo.on : '',
           x.demo ? x.demo.ranBy : '', x.demo ? x.demo.outcome : '', x.demo && x.demo.dealId ? hubspotDealUrl(x.demo.dealId) : '', x.sitCheck || (x.demo && x.demo.note) || ''].map(cell).join(','))).join('\n');
       const url = URL.createObjectURL(new Blob([text], { type: 'text/csv;charset=utf-8' }));
       const a = document.createElement('a');
@@ -4955,8 +4964,8 @@ function renderRP() {
   const dateCell = x => `${x.setOn || '–'}${x.countWhy ? `<br><span class="muted">${x.countWhy}</span>` : ''}${x.retargeted ? `<br><span class="muted">older contact, retargeted at ${x.retargeted.event}: ${x.retargeted.how}</span>`
     : x.setBasis === 'deal setter' ? '<br><span class="muted">demo date; the deal names him as setter</span>' : ''}`;
   $('rp-sets').innerHTML = !sets.length ? '<tbody><tr><td class="muted">No sets in this period.</td></tr></tbody>'
-    : '<thead><tr><th>Set</th><th>Company (HubSpot contact)</th><th>Source</th><th>Demo completed</th><th>Outcome</th></tr></thead><tbody>'
-      + sets.map(x => `<tr><td>${dateCell(x)}</td><td>${company(x)}</td><td>${x.source || '<span class="muted">not recorded</span>'}${x.sentBy ? `<br><span class="muted">${x.sentBy}</span>` : ''}</td>`
+    : '<thead><tr><th>Set</th><th>Company (HubSpot contact)</th><th>Confidence it is Ryan’s</th><th>Source</th><th>Demo completed</th><th>Outcome</th></tr></thead><tbody>'
+      + sets.map(x => `<tr><td>${dateCell(x)}</td><td>${company(x)}</td><td>${confidenceChip(rpConfidence(x))}<br><span class="muted">${rpConfidence(x).reasons[0]}</span></td><td>${x.source || '<span class="muted">not recorded</span>'}</td>`
         + `<td>${x.demo ? (x.demo.dealId ? extLink(hubspotDealUrl(x.demo.dealId), x.demo.on) : `${x.demo.on}${x.demo.note ? `<br><span class="muted">${x.demo.note}</span>` : ''}`)
           : x.meeting ? `<span class="muted">${x.meeting.outcome === 'no-show' ? `no-show: meeting on ${x.meeting.on}, ${x.meeting.shown}`
             : x.meeting.outcome === 'cancelled' ? `cancelled: ${x.meeting.shown}` : `booked for ${x.meeting.on}${x.meeting.shown !== 'Scheduled' ? `; ${x.meeting.shown}` : ''}`}</span>`

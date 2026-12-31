@@ -4,24 +4,24 @@
  "portal": "23947290",
  "note": "Changed only through scripts/rp_sets.py, which holds the list to these rules. Each demo is the first new-business deal on the contact, which HubSpot opens once the demo is held. Company names and record ids only.",
  "rules": [
-  "Every contact or deal whose Setter in HubSpot is Ryan Peterson, from any source.",
+  "Every contact or deal whose Setter in HubSpot is Ryan Peterson, from any source, rebookings included. His name on either one is enough.",
   "Every demo FieldEdge sent us, whoever HubSpot names as Setter. A company that only uses FieldEdge does not count.",
   "Every FieldPulse referral, whoever HubSpot names as Setter.",
-  "A set made from an event counts only if Ryan was at it. An older contact counts again only when it comes back through an event, a partner or a new booking.",
+  "An older contact counts again only when it comes back through an event, a partner or a new booking. Two contacts booked into one meeting are one set.",
   "A past meeting still marked Scheduled with no deal is a no-show."
  ],
  "totals": {
   "2026 Q4": {
-   "sets": 110,
-   "held": 68,
+   "sets": 111,
+   "held": 69,
    "won": 19,
-   "wonAmount": 21467
+   "wonAmount": 20322
   },
   "2026 Q3": {
-   "sets": 8,
-   "held": 4,
-   "won": 0,
-   "wonAmount": 0
+   "sets": 9,
+   "held": 5,
+   "won": 1,
+   "wonAmount": 1500
   },
   "2026 Q2": {
    "sets": 22,
@@ -42,8 +42,8 @@
    "wonAmount": 3599
   },
   "2025 Q3": {
-   "sets": 40,
-   "held": 36,
+   "sets": 41,
+   "held": 37,
    "won": 4,
    "wonAmount": 3498
   },
@@ -54,8 +54,8 @@
    "wonAmount": 1430
   },
   "2025 Q1": {
-   "sets": 23,
-   "held": 22,
+   "sets": 24,
+   "held": 23,
    "won": 6,
    "wonAmount": 3652.5
   },
@@ -235,15 +235,48 @@
    },
    "firstDealIsRenewal": false,
    "countedBy": null
+  },
+  {
+   "contactId": 573010858703,
+   "company": "A-1 Heating & Air Conditioning Services",
+   "source": "FieldEdge",
+   "setOn": "2026-10-19",
+   "setBasis": "set",
+   "created": "2026-10-19",
+   "retargeted": null,
+   "demoScheduled": null,
+   "demo": {
+    "dealId": 356394038975,
+    "on": "2026-10-20",
+    "ranBy": "Blake Fenn",
+    "outcome": "won",
+    "closedOn": "2026-10-22",
+    "amount": 1500,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false,
+   "countedBy": null,
+   "meeting": {
+    "on": "2026-10-20",
+    "outcome": "completed",
+    "shown": "Completed"
+   }
   }
  ],
  "leftOut": [
   {
-   "contactId": 578028071647,
-   "company": "Solid Structures",
-   "source": "2026 - HSF Freedom",
-   "setOn": "2026-10-27",
-   "why": "Home Service Freedom 2026 (2026-10-26): Ryan Peterson is not on its attendee list"
+   "contactId": 581760138999,
+   "company": "White Glove Home Improvement",
+   "source": "FieldEdge",
+   "setOn": "2026-10-30",
+   "why": "came from our own Facebook ad, not from FieldEdge"
+  },
+  {
+   "contactId": 580259639028,
+   "company": "SOS Cooling",
+   "source": "FieldEdge",
+   "setOn": "2026-10-29",
+   "why": "came from our own Facebook ad, not from FieldEdge"
   }
  ],
  "sets": [
@@ -597,6 +630,35 @@
    "countedBy": "setter"
   },
   {
+   "contactId": 534148316896,
+   "company": "Safe Electric & Plumbing",
+   "source": "2026 - Build It To Sell It",
+   "setOn": "2026-12-08",
+   "setBasis": "retargeted",
+   "created": "2026-08-11",
+   "retargeted": {
+    "event": "2026 - Build It To Sell It",
+    "how": "upsell form naming him, 8 Dec; an existing customer"
+   },
+   "demoScheduled": null,
+   "demo": {
+    "dealId": 379978027708,
+    "on": "2026-12-10",
+    "ranBy": "Colton Lingmann",
+    "outcome": "won",
+    "closedOn": "2026-12-10",
+    "amount": 355,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false,
+   "countedBy": "setter",
+   "meeting": {
+    "on": "2026-12-10",
+    "outcome": "completed",
+    "shown": "sold before the booked meeting"
+   }
+  },
+  {
    "contactId": 615146510047,
    "company": "Alpha Roofing & Siding Inc",
    "source": "2026 - Build It To Sell It",
@@ -817,6 +879,35 @@
     "shown": "Completed"
    },
    "sentBy": "on the FieldEdge user list loaded 13 Nov 2026"
+  },
+  {
+   "contactId": 64720512137,
+   "company": "RainMaster",
+   "source": "2026 - Home Service Freedom",
+   "setOn": "2026-12-02",
+   "setBasis": "retargeted",
+   "created": "2024-10-04",
+   "retargeted": {
+    "event": "2026 - Home Service Freedom",
+    "how": "his own scheduling form, 2 Dec; an existing customer"
+   },
+   "demoScheduled": null,
+   "demo": {
+    "dealId": 379364935356,
+    "on": "2026-12-04",
+    "ranBy": null,
+    "outcome": "open",
+    "closedOn": null,
+    "amount": null,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false,
+   "countedBy": "setter",
+   "meeting": {
+    "on": "2026-12-04",
+    "outcome": "completed",
+    "shown": "Completed"
+   }
   },
   {
    "contactId": 610948388551,
@@ -1570,6 +1661,27 @@
    }
   },
   {
+   "contactId": 104012389228,
+   "company": "Bratcher Heating and A/C Inc",
+   "source": "FieldEdge",
+   "setOn": "2026-11-10",
+   "setBasis": "retargeted",
+   "created": "2025-03-05",
+   "retargeted": {
+    "event": "FieldEdge",
+    "how": "FieldEdge Partner Form naming him, 10 Nov"
+   },
+   "demoScheduled": null,
+   "demo": null,
+   "firstDealIsRenewal": false,
+   "countedBy": "setter",
+   "meeting": {
+    "on": "2026-11-16",
+    "outcome": "no-show",
+    "shown": "still Scheduled"
+   }
+  },
+  {
    "contactId": 589522646724,
    "company": "Airstream Plumbing & Heating",
    "source": "FieldEdge",
@@ -1787,33 +1899,6 @@
    "countedBy": "setter"
   },
   {
-   "contactId": 581760138999,
-   "company": "White Glove Home Improvement",
-   "source": "FieldEdge",
-   "setOn": "2026-10-30",
-   "setBasis": "set",
-   "created": "2026-10-30",
-   "retargeted": null,
-   "demoScheduled": null,
-   "demo": {
-    "dealId": 360634741436,
-    "on": "2026-10-30",
-    "ranBy": null,
-    "outcome": "open",
-    "closedOn": null,
-    "amount": null,
-    "laterWonDealId": null
-   },
-   "firstDealIsRenewal": false,
-   "countedBy": "FieldEdge sent",
-   "meeting": {
-    "on": "2026-10-30",
-    "outcome": "completed",
-    "shown": "Completed"
-   },
-   "sentBy": "booked on our FieldEdge partner page"
-  },
-  {
    "contactId": 581345054396,
    "company": "ET&M REFRIGERATION",
    "source": "FieldEdge",
@@ -1838,25 +1923,6 @@
     "shown": "Completed"
    },
    "countedBy": "setter"
-  },
-  {
-   "contactId": 580259639028,
-   "company": "SOS Cooling",
-   "source": "FieldEdge",
-   "setOn": "2026-10-29",
-   "setBasis": "set",
-   "created": "2026-10-29",
-   "retargeted": null,
-   "demoScheduled": "2026-11-03",
-   "demo": null,
-   "firstDealIsRenewal": false,
-   "countedBy": "FieldEdge sent",
-   "meeting": {
-    "on": "2026-11-03",
-    "outcome": "no-show",
-    "shown": "still Scheduled"
-   },
-   "sentBy": "booked on our FieldEdge partner page"
   },
   {
    "contactId": 579769882322,
@@ -2143,6 +2209,32 @@
    "countedBy": "setter"
   },
   {
+   "contactId": 578028071647,
+   "company": "Solid Structures",
+   "source": "2026 - HSF Freedom",
+   "setOn": "2026-10-27",
+   "setBasis": "contact created",
+   "created": "2026-10-27",
+   "retargeted": null,
+   "demoScheduled": null,
+   "demo": {
+    "dealId": 362432531170,
+    "on": "2026-11-04",
+    "ranBy": null,
+    "outcome": "open",
+    "closedOn": null,
+    "amount": null,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false,
+   "countedBy": "setter",
+   "meeting": {
+    "on": "2026-11-04",
+    "outcome": "completed",
+    "shown": "Completed"
+   }
+  },
+  {
    "contactId": 575922341585,
    "company": "Blue Ridge Heating and Air",
    "source": "FieldEdge",
@@ -2194,33 +2286,6 @@
     "shown": "Completed"
    },
    "countedBy": "setter"
-  },
-  {
-   "contactId": 573010858703,
-   "company": "A-1 Heating & Air Conditioning Services",
-   "source": "FieldEdge",
-   "setOn": "2026-10-19",
-   "setBasis": "set",
-   "created": "2026-10-19",
-   "retargeted": null,
-   "demoScheduled": null,
-   "demo": {
-    "dealId": 356394038975,
-    "on": "2026-10-20",
-    "ranBy": "Blake Fenn",
-    "outcome": "won",
-    "closedOn": "2026-10-22",
-    "amount": 1500,
-    "laterWonDealId": null
-   },
-   "firstDealIsRenewal": false,
-   "countedBy": "FieldEdge sent",
-   "meeting": {
-    "on": "2026-10-20",
-    "outcome": "completed",
-    "shown": "Completed"
-   },
-   "sentBy": "booked four days after the FieldEdge webinar; deal marked as a partner deal"
   },
   {
    "contactId": 21630948954,
@@ -3001,6 +3066,27 @@
    "demo": null,
    "firstDealIsRenewal": false,
    "countedBy": "setter"
+  },
+  {
+   "contactId": 511033943776,
+   "company": "Eric's Plumbing and Drain Cleaning",
+   "source": "2026 - CertainPath Partner Jam",
+   "setOn": "2026-07-09",
+   "setBasis": "deal setter",
+   "created": "2026-06-29",
+   "retargeted": null,
+   "demoScheduled": null,
+   "demo": {
+    "dealId": 372354172604,
+    "on": "2026-07-09",
+    "ranBy": "Ky Decker",
+    "outcome": "won",
+    "closedOn": "2026-11-18",
+    "amount": 1500,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false,
+   "countedBy": "deal setter"
   },
   {
    "contactId": 511853136604,
@@ -4721,6 +4807,27 @@
    "countedBy": "setter"
   },
   {
+   "contactId": 234115776186,
+   "company": "Lavergne Plumbing & Heating",
+   "source": "2025 - Pantheon",
+   "setOn": "2025-09-03",
+   "setBasis": "deal setter",
+   "created": "2025-09-03",
+   "retargeted": null,
+   "demoScheduled": null,
+   "demo": {
+    "dealId": 155210810045,
+    "on": "2025-09-03",
+    "ranBy": "Korth Rushdi",
+    "outcome": "lost",
+    "closedOn": "2026-01-14",
+    "amount": null,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false,
+   "countedBy": "deal setter"
+  },
+  {
    "contactId": 215468280507,
    "company": "Nomadic Home Service",
    "source": "2025 - The Huge Convention",
@@ -5409,6 +5516,27 @@
     "outcome": "lost",
     "closedOn": "2025-10-16",
     "amount": 850,
+    "laterWonDealId": null
+   },
+   "firstDealIsRenewal": false,
+   "countedBy": "deal setter"
+  },
+  {
+   "contactId": 109693425521,
+   "company": "Five Guys Roofing",
+   "source": null,
+   "setOn": "2025-03-28",
+   "setBasis": "deal setter",
+   "created": "2025-03-28",
+   "retargeted": null,
+   "demoScheduled": null,
+   "demo": {
+    "dealId": 35191342627,
+    "on": "2025-03-28",
+    "ranBy": "Colton Lingmann",
+    "outcome": "lost",
+    "closedOn": "2025-05-12",
+    "amount": 650,
     "laterWonDealId": null
    },
    "firstDealIsRenewal": false,

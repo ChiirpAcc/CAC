@@ -9,6 +9,8 @@ through this script, which refuses one that breaks them.
     python scripts/rp_sets.py check
     python scripts/rp_sets.py apply updates.json
     python scripts/rp_sets.py confirm CONTACT_ID "how FieldEdge sent them"
+    python scripts/rp_sets.py hold CONTACT_ID
+    python scripts/rp_sets.py leave-out CONTACT_ID "why it does not count"
 
 apply takes {"checked": "YYYY-MM-DD", "records": [...]}. A record whose
 contactId is already on the list is merged into that contact's latest set, and
@@ -16,6 +18,9 @@ a new one is added whole. "again": true adds a second set for a contact already
 listed, for one that came back. Nothing on the list can be dropped this way: HubSpot's Setter and
 source fields are edited after the fact, and a set that counted once keeps
 counting. confirm moves a company off the waiting list once there is proof.
+hold and leave-out correct a mistake: they take a FieldEdge company off the
+count because the proof was wrong, and refuse one that names Ryan as setter,
+since his name on the contact or the deal always counts (Josh, 31 Dec 2026).
 
 The script does not read HubSpot. A refresh still needs a read of contacts
 AND deals whose Setter is Ryan Peterson, plus the FieldEdge and FieldPulse
@@ -137,6 +142,7 @@ def main(args):
                 book["sets"][book["sets"].index(latest)] = merge(latest, r)
             else:
                 book["sets"].append(r)
+                book["leftOut"] = [s for s in book["leftOut"] if s["contactId"] != r["contactId"]]
         print(f"{len(book['sets']) - before} added, {before} already listed")
         book["checked"] = update["checked"]
         return save(book)
@@ -147,6 +153,21 @@ def main(args):
             return 1
         book["waiting"].remove(found[0])
         book["sets"].append({**found[0], "countedBy": "FieldEdge sent", "sentBy": args[2].strip()})
+        return save(book)
+    if (args[:1] == ["hold"] and len(args) == 2) or (args[:1] == ["leave-out"] and len(args) == 3 and args[2].strip()):
+        found = [s for s in book["sets"] if s["contactId"] == int(args[1])]
+        if len(found) != 1:
+            print(f"That contact has {len(found)} sets on the list, so there is not one to move.")
+            return 1
+        if found[0]["countedBy"] != "FieldEdge sent":
+            print("Ryan is the setter, or FieldPulse sent them, so it counts.")
+            return 1
+        book["sets"].remove(found[0])
+        if args[0] == "hold":
+            book["waiting"].append({k: v for k, v in found[0].items() if k != "sentBy"} | {"countedBy": None})
+        else:
+            book["leftOut"].append({k: found[0][k] for k in ("contactId", "company", "source", "setOn")}
+                                   | {"why": args[2].strip()})
         return save(book)
     print(__doc__)
     return 2
